@@ -2,4 +2,4 @@ Remote Desktop Connection is an app in windows that allows you to connect to oth
 
 To do so, you need to do the following:
 
-* burger
+* Search "Remote Desktop Connection" on the Windows search bar.
