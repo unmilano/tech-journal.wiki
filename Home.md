@@ -2,7 +2,7 @@
 
 ## Course Journal
 
-* [SYS-140-02]
+* [[SYS-140-02]]
 
 ***
 
