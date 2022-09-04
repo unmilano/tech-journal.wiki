@@ -45,4 +45,31 @@ The important things for setting up PFSense in the fw01 VM are as follows:
 
 ### Step 2: Windows
 
-* 
+* Changing the hostname
+
+> * Open File Explorer
+> * Right-click on “This PC”
+> * Click “Properties”
+> * Click on “Change Settings”
+> * Click “Change” next to “To rename this computer…”
+> * Then type: wks01-yourfirstname
+> * Check “firstname” to your real first name.
+
+* Adding a new local administrative user
+
+> * Go into the Start menu and type lusrmgr.msc
+> * Click users
+> * Add your user to the local administrator's group
+> * Logout and Login again
+
+* Configuring pfsense
+
+**Skip over the wizard and leave the setting checked to override the DNS server on PPP/WAN**
+> * System Wizard: General Information
+> > * Hostname: fw1-yourfirstname
+> > * Domain: yourfirstname.local
+> > * Primary DNS: 8.8.8.8
+> * System Wizard:  Configure WAN Interface
+> > * RFC1918 Networks:  Uncheck "Block private networks from entering via WAN"
+> * System / User Manager:  Set Root Password
+> > * Up to you. If you set it, then you need to remember it!
