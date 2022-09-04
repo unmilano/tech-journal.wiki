@@ -62,7 +62,7 @@ The important things for setting up PFSense in the fw01 VM are as follows:
 > * Add your user to the local administrator's group
 > * Logout and Login again
 
-* Configuring pfsense
+### Configuring pfsense
 
 **Skip over the wizard and leave the setting checked to override the DNS server on PPP/WAN**
 > * System Wizard: General Information
