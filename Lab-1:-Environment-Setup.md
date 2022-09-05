@@ -17,7 +17,6 @@
 * [[tracert]]
 * [[whoami]]
 * [[ping]]
-* [[]]
 
 ## Environment Setup
 
