@@ -12,6 +12,12 @@
 * [[Virtual Machine]]
 * [[WAN]]
 * [[LAN]]
+* [[Powershell]]
+
+* [[tracert]]
+* [[whoami]]
+* [[ping]]
+* [[]]
 
 ## Environment Setup
 
