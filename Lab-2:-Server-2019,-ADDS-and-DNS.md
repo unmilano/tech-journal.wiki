@@ -18,4 +18,4 @@
 
 Before turning on the virtual machine, make sure that the network adapter is the LAN selection with your name on it.
 
-* ****Host and Network Configuration
+* **Host and Network Configuration**
