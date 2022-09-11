@@ -12,3 +12,10 @@
 * [[ADDP]]
 * [[Windows Server 2019]]
 
+## The Lab
+
+### Step 1: Server 2019 Configuration
+
+Before turning on the virtual machine, make sure that the network adapter is the LAN selection with your name on it.
+
+* ****Host and Network Configuration
