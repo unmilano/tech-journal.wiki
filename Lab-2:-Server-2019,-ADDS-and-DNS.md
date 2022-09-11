@@ -33,5 +33,6 @@ Before turning on the virtual machine, make sure that the network adapter is the
 
 * **Step 3: Promotion**
 
-
+> * After installing ADDS, click the flag with the warning sign on it, then go to promote this server to a domain controller.
+> > * Make sure you have set the hostname before moving forward with promoting this system.
 
