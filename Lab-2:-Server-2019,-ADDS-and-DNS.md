@@ -39,5 +39,21 @@ Before turning on the virtual machine, make sure that the network adapter is the
 > * Add a DSRM password and proceed as usual, selecting through the defaults
 > > * Save this password. It will be very important if everything went horribly wrong.
 
-*
+* **Step 4: Adding DNS**
 
+> * Go into the Ethernet settings and readjust the DNS, it will be 127.0.0.1, which will redirect connections directly back to the computer, which we don't want.
+> * Go into DNS manager (in server manager, go into the DNS tab and select DNS manager)
+> * Go to the Forward Lookup Zone Tab (on your own device; AD01)
+> * Go to the forest you made (firstname.local in our case)
+> * Right-click the folder and select New Host (A or AAAA)
+> * Add a host, their IP address, and select create associated (PTR) record
+
+* Its a similar process for Reverse DNS:
+> * First right click on Reverse lookup zones
+> * click New Zone
+> * Go through the wizard, select defaults / primary zone
+> * type in the proper network id (the network you're currently in; 10.0.5.xxx)
+> * add PTRs for Reverse DNS (add host, IP, create PTR)
+
+* **Step 5: Creating Domain Users**
+> * 
