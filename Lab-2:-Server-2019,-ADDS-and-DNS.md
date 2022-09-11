@@ -14,8 +14,24 @@
 
 ## The Lab
 
-### Step 1: Server 2019 Configuration
+### Server 2019 Configuration
 
 Before turning on the virtual machine, make sure that the network adapter is the LAN selection with your name on it.
 
-* **Host and Network Configuration**
+* **Step 1: Host and Network Configuration**
+> * Turn on server manager (type in server manager in windows search)
+> * make sure to set your IP address, network mask, default gateway, and the DNS
+> * go into powershell and test if you are able to ping something
+
+* **Step 2: Installing ADDS and DNS**
+
+> * Open server manager, go to the manage menu, then select add roles and features
+> * Use the default configuration until you reach Server Roles
+> * Select Active Directory Domain Services
+> * Proceed through the wizard as usual
+> * Select the restart destination server option, and select yes no the confirmation dialog
+
+* **Step 3: Promotion**
+
+
+
