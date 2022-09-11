@@ -56,4 +56,28 @@ Before turning on the virtual machine, make sure that the network adapter is the
 > * add PTRs for Reverse DNS (add host, IP, create PTR)
 
 * **Step 5: Creating Domain Users**
-> * 
+
+> * In server manager, right-click on your server name, and select Active Directory Users and Computers
+> * go to your domain user's folder, and right click on the Users folder.
+> * click new > user
+> * Add their first and last name, full name, user logon name, their domain, and password
+> > * Uncheck user must change password at next login
+
+* Making a domain user an admin
+> * right click the user and click add to a group
+> * on the bottom text box type in Domain Admins and click Check Names
+> * then select Ok
+
+* **Step 6: Preparing and joining a device into a domain**
+* Preparing a device to add to a domain
+> * go into that workstation and change the DNS into the the DNS address of the domain (in our case 10.0.5.5)
+> * test this by pinging the hostname, and the firewall
+
+* Joining a device into a domain:
+> * On the workstation, go into control panel
+> * go into system and security, then click the icon
+> * Click system properties on the right hand side
+> * click change in the computer name tab
+> * In Member Of, change the domain to the name of your domain
+> * Log in with the credentials of the user account you made earlier
+
