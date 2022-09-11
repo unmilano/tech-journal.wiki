@@ -35,4 +35,9 @@ Before turning on the virtual machine, make sure that the network adapter is the
 
 > * After installing ADDS, click the flag with the warning sign on it, then go to promote this server to a domain controller.
 > > * Make sure you have set the hostname before moving forward with promoting this system.
+> * In the deployment configuration wizard, we are going to begin by creating a new forest, and changing our name to whatever we want it to be
+> * Add a DSRM password and proceed as usual, selecting through the defaults
+> > * Save this password. It will be very important if everything went horribly wrong.
+
+*
 
