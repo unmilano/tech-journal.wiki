@@ -1,0 +1,13 @@
+# **Lab 3: Linux Configuration**
+
+## Goals:
+
+* Configure a Linux machine
+* Learn how to network a Linux machine
+* Learn how to navigate a Linux machine
+
+## Things to know:
+
+* [[Setting a Static IP Address]]
+* filler
+* filler
