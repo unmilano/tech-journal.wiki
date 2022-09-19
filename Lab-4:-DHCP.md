@@ -1,4 +1,4 @@
-# **Lab 3: DHCP Configuration**
+# **Lab 4: DHCP Configuration**
 
 ## Goals:
 
