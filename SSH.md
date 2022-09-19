@@ -1,0 +1,1 @@
+SSH, known as Secure Shell Protocol, is the network protocol used to remotely use a machine from another machine. The key portion to SSH is that it is encrypted; meaning that the connection is secure, which is why it isn't a **shell protocol,** its a **secure** shell protocol. 
