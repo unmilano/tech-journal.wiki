@@ -16,3 +16,5 @@
 ### **Linux Configuration**
 
 * **Step 1: Networking the Linux machine (CentOS; nmtui method)**
+> * Prerequisites: Make sure everything is plugged in
+> * Step 1: Log in as a sudo user (root is fine here, but you should eventually make a new account)
