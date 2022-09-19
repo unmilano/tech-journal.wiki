@@ -13,6 +13,6 @@
 
 ## The Lab
 
-### Linux Configuration
+### **Linux Configuration**
 
-Networking the linux machine (CentOS)
+* **Step 1: Networking the Linux machine (CentOS)**
