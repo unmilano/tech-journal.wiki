@@ -9,5 +9,8 @@
 ## Things to know:
 
 * [[Setting a Static IP Address]]
-* filler
-* filler
+* [[History and bash_history]]
+
+## The Lab
+
+### Linux Configuration
