@@ -9,3 +9,4 @@ In order to "SSH" into another machine in windows you can do the following:
 
 Notes:
 * The device you're sshing into is required to be within your network.
+* This is very dangerous if you allow someone to do this to your device without trust and permission, because they can install bad things, or configure settings to make your device's experience worse. 
