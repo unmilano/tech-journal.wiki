@@ -10,6 +10,7 @@
 
 * [[Setting a Static IP Address]]
 * [[History and bash_history]]
+* [[SSH]]
 
 ## The Lab
 
