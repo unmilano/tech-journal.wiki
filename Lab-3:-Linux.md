@@ -14,3 +14,5 @@
 ## The Lab
 
 ### Linux Configuration
+
+Networking the linux machine (CentOS)
