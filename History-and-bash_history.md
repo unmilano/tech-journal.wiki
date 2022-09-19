@@ -1,3 +1,3 @@
-In Linux, the history of all shell commands used are saved in a file called history, or bash_history in some cases. The command to open that file is typing "history" in the Linux CLI. You can specify the amount of commands you see by typing in n -# of commands you want to see, or | tail for the last ten commands. You can use grep to specify what type of command you're interested in looking at.
+In Linux, the history of all shell commands used is saved in a file called history, or bash_history in some cases. The command to open that file is typing "history" in the Linux CLI. You can specify the number of commands you see by typing in n -<# of commands> you want to see, or | tail for the last ten commands. You can use grep to specify what type of command you're interested in looking at.
 
-An important part of history, 
+An important part of history is that you can see if someone that isn't you is typing in commands that could be malicious to your computer. You can also clear history using -c, or if you want to specify, you can use -d <line number>.
