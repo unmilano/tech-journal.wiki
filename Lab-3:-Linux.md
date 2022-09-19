@@ -15,4 +15,4 @@
 
 ### **Linux Configuration**
 
-* **Step 1: Networking the Linux machine (CentOS)**
+* **Step 1: Networking the Linux machine (CentOS; nmtui method)**
