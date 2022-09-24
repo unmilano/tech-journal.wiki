@@ -11,5 +11,6 @@
 * [[filler]]
 * [[filler]]
 * [[filler]]
+* Bonus: [[Linux File Permissions]]
 
 ## The Lab
