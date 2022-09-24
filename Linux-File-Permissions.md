@@ -16,3 +16,7 @@
 > * you combine these numbers using binary logic (513 means that the owner can read and execute, the group can only execute, and the world can read and write.  
 
 ## How to adjust file permissions for groups and users
+
+* You can use different commands for groups and users, respectively
+* To change the ownership of a file or a directory to a specific group, then type in "chgrp group fileordirectory"
+* To change the ownership of a file or a directory to a specific user, thentype in "chown username fileordirectory"
