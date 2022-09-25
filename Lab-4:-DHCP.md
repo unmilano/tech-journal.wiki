@@ -14,8 +14,8 @@
 * Bonus: [[Linux File Permissions]]
 * Bonus: [[Securing SSH]]
 * Deliverable 5:
-> * [[filler]]
-> * [[filler]]
-> * [[filler]]
+> * [[Transaction ID]]
+> * [[Bootp Flags]]
+> * [[The 4 Key DHCP Messages]]
 
 ## The Lab
