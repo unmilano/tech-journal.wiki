@@ -8,8 +8,8 @@
 ## Things to know:
 
 * [[SSH]]
-* [[filler]]
-* [[filler]]
+* [[DHCP]]
+* [[DHCP Lease]]
 * Bonus: [[Linux File Permissions]]
 * Bonus: [[Securing SSH]]
 * Deliverable 5:
