@@ -4,7 +4,7 @@ Essentially, it ensures that the server and client are looking to achieve the sa
 
 
 
-__ “What Is the Function of a Transaction ID in a DHCP Packet?” _Quora,_ https://www.quora.com/What-is-the-function-of-a-transaction-ID-in-a-DHCP-packet. __
+“What Is the Function of a Transaction ID in a DHCP Packet?” _Quora,_ https://www.quora.com/What-is-the-function-of-a-transaction-ID-in-a-DHCP-packet. __
 
 
 
