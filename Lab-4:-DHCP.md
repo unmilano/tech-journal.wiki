@@ -2,13 +2,12 @@
 
 ## Goals:
 
-* filler
-* filler
-* filler
+* Learn how to manually configure a DHCP server
+* Learn how to install and use SSH software
 
 ## Things to know:
 
-* [[filler]]
+* [[SSH]]
 * [[filler]]
 * [[filler]]
 * Bonus: [[Linux File Permissions]]
