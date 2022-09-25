@@ -14,7 +14,7 @@
 * Bonus: [[Securing SSH]]
 * Deliverable 5:
 > * [[Transaction ID]]
-> * [[Bootp Flags]]
+> * [[Broadcast Flags]]
 > * [[The 4 Key DHCP Messages]]
 
 ## The Lab
