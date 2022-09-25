@@ -12,5 +12,10 @@
 * [[filler]]
 * [[filler]]
 * Bonus: [[Linux File Permissions]]
+* Bonus: [[Securing SSH]]
+* Deliverable 5:
+> * [[filler]]
+> * [[filler]]
+> * [[filler]]
 
 ## The Lab
