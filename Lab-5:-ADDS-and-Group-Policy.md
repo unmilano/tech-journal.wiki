@@ -13,7 +13,7 @@
 * [[Group Policy]]
 * [[Computer Settings v. User Settings]]
 * Deliverable 4:
-> * [[Assessment Plan]]
+> * **[[Assessment Plan]]**
 
 ## The Lab
 
