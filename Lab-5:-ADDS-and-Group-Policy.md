@@ -40,3 +40,7 @@ Adding users to a group
 
 
 ### Group Policy Structure
+
+Creating a GPO
+
+* Right click
