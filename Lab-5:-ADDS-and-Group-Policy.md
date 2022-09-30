@@ -8,10 +8,10 @@
 
 ## Things to know:
 
-* Active Directory
-* Organizational Unit
-* Group Policy
-* Computer Settings v. User Settings
+* [[Active Directory]]
+* [[Organizational Unit]]
+* [[Group Policy]]
+* [[Computer Settings v. User Settings]]
 * Deliverable 4:
 * [[Assessment Plan]]
 
