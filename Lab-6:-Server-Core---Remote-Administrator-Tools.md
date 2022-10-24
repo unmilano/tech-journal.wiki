@@ -14,3 +14,13 @@
 * [[Shares (Windows Server)]]
 * Deliverable 5:
 > * **[[Mapping The S:/ Drive]]**
+
+## The Lab
+
+### FS01 Network Config
+
+### Using RSAT to Manage FS01 via AD02
+
+### Creating a share in the server manager
+
+###
