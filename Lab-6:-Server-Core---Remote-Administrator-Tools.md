@@ -8,7 +8,7 @@
 
 ## Things to know:
 
-* [sconfig]]
+* [[sconfig]]
 * [[RSAT]]
 * [[netsh]]
 * [[Shares (Windows Server)]]
