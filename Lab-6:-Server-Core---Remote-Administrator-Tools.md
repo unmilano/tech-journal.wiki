@@ -1,4 +1,4 @@
-# **Lab 5: Server Core / Remote Administrator Tools**
+# **Lab 6: Server Core / Remote Administrator Tools**
 
 ## Goals:
 
