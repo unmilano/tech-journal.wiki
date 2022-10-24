@@ -1,5 +1,7 @@
 ## We need to configure DHCP on a server that needs to provide dhcp (on windows).
 
+Prerequisites: Enterprise Admin account, one active directory server, one open windows server (already "inside" the ADDP server)
+
 ### Step 1. Install DHCP on your server of choice.
 
 * In server manager, go into add roles and features
