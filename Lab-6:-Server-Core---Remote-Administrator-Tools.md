@@ -1,16 +1,16 @@
-# **Lab 5: ADDS and Group Policy**
+# **Lab 5: Server Core / Remote Administrator Tools**
 
 ## Goals:
 
-* Create an organizational unit (OU) in our domain.
-* Create a group policy that enforces various options.
-* Apply settings to the groups and computers in the newly created OU.
+* Setup a Windows 2019 Server Core machine to act as a file server.  Use the command line to perform usual local tasks (change the IP, change the server name, etc).  
+* Connect to the new server FS01 from AD02 using RSAT and add File Services.
+
 
 ## Things to know:
 
-* [[Active Directory]]
-* [[Organizational Unit]]
-* [[Group Policy]]
-* [[Computer Settings v. User Settings]]
+* [sconfig]]
+* [[RSAT]]
+* [[netsh]]
+* [[Shares (Windows Server)]]
 * Deliverable 5:
 > * **[[Mapping The S:/ Drive]]**
