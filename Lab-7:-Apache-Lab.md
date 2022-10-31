@@ -7,6 +7,6 @@
 * Configure httpd
 * Join web01 to AD domain
 
-## Things to know
+## Things to know:
 * [[Linux Domain Join]]
 * [[Apache and firewall-cmd installation]]
