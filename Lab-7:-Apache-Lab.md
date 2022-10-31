@@ -33,7 +33,7 @@ This is a security measure meant to prevent remote logins as root.
 * install using yum as usual
 * start, enable and restart
 
-###Linux Domain Join
+### Linux Domain Join
 
 * using yum install realmd 
 > * sudo yum install -y realmd samba samba-common oddjob oddjob-mkhomedir sssd
