@@ -8,4 +8,4 @@
 
 ## The Lab
 
-Step 1: Entering pfsense
+### Step 1: Entering pfsense
