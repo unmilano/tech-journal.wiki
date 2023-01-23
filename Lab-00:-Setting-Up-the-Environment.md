@@ -22,10 +22,26 @@ Things go just as usual.
 * go through pfsense as usual
 
 ### vwks01: the workstation
-* Assign IPv4 address, default gateway, and 
-
-### ad01: The domain
+* Assign IPv4 address, default gateway, and default gateway
+* Assign hostname
 
 
 ### ad01: The Domain Server
+We are now working in server core, which changes a little bit, not alot
+* In sconfig, assign IP, DNS, and default gateway
+* * enter "sconfig" in CLI
+* * press "8" then enter
+* * things will make more sense after
+* To install AD services, type in "Install-WindowsFeature AD-Domain-Servies -IncludeManagementTools"
+* To install ADDS forest services, type in "Install-ADDSForest -DomainName DOMAINNAME
+* * HOSTNAME can be changed to whatever you call your domain name.
 
+### mgmt01: The Management Server
+* In sconfig, assign IP, DNS, and default gateway
+* * If that doesn't work (this time it did) use this solution:
+* * Assign IP, DNS and default gateway by "normal" method
+* * Go to settings, then go to wifi then go to change adapter settings
+* * right click the router / ethernet device, and click properties
+* * Scroll down and double click "Ipv4 address"
+* * assign as usual, then make sure to click "ok" twice.
+*
