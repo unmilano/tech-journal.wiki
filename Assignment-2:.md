@@ -19,4 +19,6 @@
 
 ### Deliverable 3
 
+* query snmp information using the command. no notes here just type it in as shown
+
 ### Deliverable 4
