@@ -23,3 +23,6 @@
 * snmpwalk -Os -c SYS-265 -v2c ad01-anthony system
 
 ### Deliverable 4
+
+* type in tcpdump -i ens192 port 161 -c10 -AAA to begin tcpdump session
+* all you need to find is SYS265 in there. "Remember, anyone in a position to grab packets between nmon01 and the target can see this string."
