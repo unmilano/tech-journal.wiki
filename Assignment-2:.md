@@ -10,6 +10,13 @@
 
 ### Deliverable 2
 
+* in a new configuration file in /etc/snmp/snmpd.conf input the following:
+** com2sec myNetwork 10.0.5.0/24 SYS265
+** group myROGroup v2c myNetwork
+** view all included .1 80
+** access myROGroup "" any noauth exact all none none
+* using the same command from deliverable 1 see what happens
+
 ### Deliverable 3
 
 ### Deliverable 4
