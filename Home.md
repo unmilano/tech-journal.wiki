@@ -2,6 +2,8 @@
 
 ## Course Journal
 
+(update up to SEC-350-02 with updated syntax and formatting)
+
 * [[SYS-140-02]]
 
 * [[SYS-255-01]]
@@ -11,6 +13,9 @@
 * [[SYS-265-01 THE REMIX]]
 
 * [[SEC-350-02]]
+
+* [[
+
 
 ***
 
