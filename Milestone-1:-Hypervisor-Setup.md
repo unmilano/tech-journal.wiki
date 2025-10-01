@@ -10,4 +10,4 @@
 
 * Begin your tech journal. Cool!
 * Relevant Resources to Remember
-** asdsqad
+* * asdsqad
