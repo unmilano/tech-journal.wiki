@@ -12,7 +12,7 @@
 * Relevant Resources to Remember:
     * [SYS350 Network Assignments](https://docs.google.com/spreadsheets/d/1k7VWVWzJVGOepuEVMNOV_6CoB2tBt4fOKAb3C6KyGyQ/edit?gid=0#gid=0)
     * SuperMicro **main** IP: **192.168.3.151**
-    * SuperMicro **management** IP: **192.168.3.201 **
+    * SuperMicro **management** IP: **192.168.3.201**
 
 let's begin!
 
