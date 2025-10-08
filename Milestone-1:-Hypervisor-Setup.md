@@ -17,3 +17,4 @@ Simple and basic exercise. Gets us into the rhythm of things.
 let's begin!
 
 ## ESXi Install
+* To install EXSI on our systems
