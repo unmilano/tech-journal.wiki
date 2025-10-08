@@ -20,4 +20,5 @@ let's begin!
 * To install EXSI on our systems we will need the following:
     * A bootable ESXI usb with the RUFUS and ESXI iso
     * A spot in the SuperMicro server rack to install from (declared in email)
-* First, plug the usb into  
+* First, plug the usb into the Super
+* Access your Super server in your browser
