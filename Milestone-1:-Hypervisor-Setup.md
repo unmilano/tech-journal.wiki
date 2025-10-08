@@ -47,3 +47,15 @@ let's begin!
 ## pfSense Webconfig
 
 ## Issues I Ran Into
+
+### Once I completed the lab, I was not able to do deliverable 4, which is a ping to google, proving that not only the firewall was connected to the DNS, which connects me to the internet, but also that the MGMT box is connected properly to the firewall.
+
+* I tried to go into the pfSense webconfig general setup, and changed **dns resolution behavior to use remote DNS servers, ignoring Local DNS
+    * I also switch that setting back to local DNS, falling back to remote DNS Servers. **Neither** of these options worked.
+* I tried to change the ipv4 gateway to **192.168.3.250** (allowed the firewall to ping google, which is good!)
+* I tried to edit the **/etc/resolv.conf** file on the **mgmt machine**, which didn't change anything. (could be good for future issues regarding mgmt network config)
+* used nmcli (just showed the ports)
+* went back into webconfig and turned both dnsforwarder and dns resolver on and off (nothing happened)
+* turned on dns resolver, enabled forwarding mode (nothing happened)
+* went into the webconfigurator, and was told that the LAN **interface did not need an upstream gateway**, and removed it. (This is because this interface connects machines in the local network together, and only needs to have a gateway to the outside world, in this case, would be our WAN interface **192.168.3.11**)
+* 
