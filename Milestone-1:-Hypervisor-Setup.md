@@ -21,4 +21,5 @@ let's begin!
     * A bootable ESXI usb with the RUFUS and ESXI iso
     * A spot in the SuperMicro server rack to install from (declared in email)
 * First, plug the usb into the Super
-* Access your Super server in your browser
+* Access your Super server in your browser using the assigned ip address (**Mine is 192.168.3.151**
+<img width="931" height="639" alt="image" src="https://github.com/user-attachments/assets/134de4d5-1d64-4cde-85ec-ec5d712b5031" />
