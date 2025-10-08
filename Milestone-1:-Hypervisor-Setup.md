@@ -22,7 +22,7 @@ let's begin!
     * A spot in the SuperMicro server rack to install from (declared in email)
 * First, plug the usb into the Super
 * Access your Super server in your browser using the assigned ip address (**Mine is 192.168.3.151**, this will be important for later)
-<img width="931" height="639" alt="image" src="https://github.com/user-attachments/assets/134de4d5-1d64-4cde-85ec-ec5d712b5031" />
+<img width="491" height="523" alt="image" src="https://github.com/user-attachments/assets/034644ac-97cd-4c97-aad9-4d660d9781ad" />
 
 * use the iKVM (virtual machine) to boot into your server, and mash F11 to boot into the usb.
 <img width="679" height="360" alt="EXSI INSTALL2" src="https://github.com/user-attachments/assets/0ae9d962-a318-4601-a024-51fae8bb8b49" />
