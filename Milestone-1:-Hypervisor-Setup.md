@@ -48,7 +48,7 @@ let's begin!
 
 ## Issues I Ran Into
 
-### Once I completed the lab, I was not able to do deliverable 4, which is a ping to google, proving that not only the firewall was connected to the DNS, which connects me to the internet, but also that the MGMT box is connected properly to the firewall.
+### Once I completed the lab, I was not able to deliverable 4, which is a ping to Google, proving that not only was the firewall(pfSense vm) connected to the DNS, which connects me to the internet, but also that the MGMT box is connected properly to the firewall.
 
 * I tried to go into the pfSense webconfig general setup, and changed **dns resolution behavior to use remote DNS servers, ignoring Local DNS
     * I also switch that setting back to local DNS, falling back to remote DNS Servers. **Neither** of these options worked.
