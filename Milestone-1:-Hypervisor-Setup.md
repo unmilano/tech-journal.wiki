@@ -45,6 +45,12 @@ let's begin!
 
 ## pfSense Webconfig
 
+***
+
+# General Reflection
+
+
+
 ## Issues I Ran Into
 
 ### Once I completed the lab, I was not able to deliverable 4, which is a ping to Google, proving that not only was the firewall(pfSense vm) connected to the DNS, which connects me to the internet, but also that the MGMT box is connected properly to the firewall.
