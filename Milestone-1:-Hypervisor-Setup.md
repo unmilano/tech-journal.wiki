@@ -49,7 +49,7 @@ let's begin!
 
 # General Reflection
 
-As I went through the lab, I had a good time. The instructions made sense, there were plenty of places to screenshot important parts of each deliverable, and small hiccups in the lab were resolved in a couple of minutes. I think the
+As I went through the lab, I had a good time. The instructions made sense, there were plenty of places to screenshot important parts of each deliverable, and small hiccups in the lab were resolved in a couple of minutes. I think the 
 
 ## Issues I Ran Into
 
