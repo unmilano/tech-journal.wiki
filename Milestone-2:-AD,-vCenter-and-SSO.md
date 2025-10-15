@@ -1,0 +1,31 @@
+# Milestone 2: AD, vCenter, and SSO
+
+### Goal: Introduce more functionality to our environment.
+
+"This module we are going to augment our environment with vCenter.  VMWare's vCenter is used to manage multiple virtualization hosts like your superX.  Even though we only have 1 super server, the management interface provided by vCenter is worth the time needed to install and update it. It will provide us with certain features within the GUI that aren't possible within ESXI alone."
+
+***
+
+# Prerequisites
+
+* Complete Lab 1.
+* Create Snapshots of all VMs for a safety net for this milestone (we do not want to do milestone 1 again)
+* Relevant Resources to Remember:
+    * [SYS350 Network Assignments](https://docs.google.com/spreadsheets/d/1k7VWVWzJVGOepuEVMNOV_6CoB2tBt4fOKAb3C6KyGyQ/edit?gid=0#gid=0)
+    * SuperMicro **main** IP: **192.168.3.151**
+    * SuperMicro **management** IP: **192.168.3.201**
+    * NET user: **root** password: <!-- 1.Cyber.Local!! -->
+    * MGMT user: **champuser** password: <!-- password -->
+
+
+let's begin!
+
+## Add Server 19 and VCSA ISOs to DataStore 2
+
+## Configure DC1-350
+
+## vCenter Installation
+
+***
+
+## General Reflection
