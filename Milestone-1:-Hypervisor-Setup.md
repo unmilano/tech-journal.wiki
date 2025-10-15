@@ -51,10 +51,15 @@ let's begin!
 <img width="600" height="400" alt="net install 4" src="https://github.com/user-attachments/assets/809a3583-f715-4160-9387-cd44467e2ef4" />
 <img width="600" height="400" alt="net install 5" src="https://github.com/user-attachments/assets/d2c104d4-3b6e-45fd-90ce-f267baae4e99" />
 <img width="600" height="400" alt="net install 6" src="https://github.com/user-attachments/assets/040dab08-0488-40d1-8b3a-0ce51b3cf2c5" />
+<img width="600" height="400" alt="net install 8" src="https://github.com/user-attachments/assets/d93d1468-9159-4f7b-a4f8-d21973044fee" />
 
+### We are now complete with our first deliverable!
 
+<img width="1256" height="959" alt="1" src="https://github.com/user-attachments/assets/8187dec4-b5eb-4b75-afde-d5cbff2625c7" />
 
 ## Datastores Config
+
+
 
 ### vSwitch Creation
 
