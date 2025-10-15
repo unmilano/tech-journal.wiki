@@ -42,6 +42,7 @@ let's begin!
 ## NET Install
 
 * Login using the password you created. The username will be root.
+    * When pressing **F2**, use the virtual keyboard. It is so much better than a real keyboard.
 <img width="583" height="274" alt="net install 1" src="https://github.com/user-attachments/assets/b96c92d0-892d-4da2-9d0f-1bcd7235cbe6" />
 
 * Using the network and hypervisor assignments spreadsheet, assign the corresponding IPv4, DNS, and hostname information to the system. **Don't forget to save everything once you're done.**
