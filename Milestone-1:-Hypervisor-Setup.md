@@ -97,7 +97,7 @@ let's begin!
 
 ## pfSense and MGMT VM Install
 
-### pfSense
+### pfSense VM  + Default Config
 
 * To install pfSense VM, go to the virtual machines tab in Vcenter, then click create / register VM
 <img width="1134" height="730" alt="pfsense 1" src="https://github.com/user-attachments/assets/1c7c8e9b-a37b-4442-99dd-a74c500a5693" />
@@ -113,6 +113,33 @@ let's begin!
 <img width="945" height="593" alt="pfsense 4a" src="https://github.com/user-attachments/assets/f867f991-d4c5-48e0-bfd5-7150ee9feb6d" />
 
 * Confirm everything and install!
+
+### Pfsense setup / configuration
+
+to prepare base snapshot, click the vm (pf-1), then click actions
+click edit settings, then set the CD/DVD drive to host device
+click actions (this may take a couple tries, then click snapshots, then take snapshot
+(make sure to insert the .iso and connect before booting to install)
+
+installing pfsense
+enter through
+The first time you see the interface
+
+
+* set ips for interfaces
+* wan (vmx0): 192.168.3.11; lan (vmx1): 10.0.17.2
+
+
+### MGMT VM
+
+* very similar process to installing the VM itself
+    * click register vm
+    * name mgmt-01; esxi 7 compatibility, guest os other, guest os FreeBSD 12+ 64
+    * install on datastore2
+    * set to 2 cpu, 5 gb, 30gb
+    * set only to vm network for installation
+
+<img width="1070" height="661" alt="mgmt 1" src="https://github.com/user-attachments/assets/5607f568-a267-41f7-a4da-ec5be26178ca" />
 
 ## MGMT Installation 
 
