@@ -116,10 +116,10 @@ let's begin!
 
 ### Pfsense setup / configuration
 
-to prepare base snapshot, click the vm (pf-1), then click actions
-click edit settings, then set the CD/DVD drive to host device
-click actions (this may take a couple tries, then click snapshots, then take snapshot
-(make sure to insert the .iso and connect before booting to install)
+* to prepare base snapshot, click the vm (pf-1), then click actions
+* click edit settings, then set the CD/DVD drive to host device
+* click actions (this may take a couple tries, then click snapshots, then take snapshot)
+    * (make sure to insert the .iso and connect before booting to install)
 
 installing pfsense
 enter through
