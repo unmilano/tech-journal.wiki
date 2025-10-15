@@ -119,11 +119,14 @@ let's begin!
 * to prepare base snapshot, click the vm (pf-1), then click actions
 * click edit settings, then set the CD/DVD drive to host device
 * click actions (this may take a couple tries, then click snapshots, then take snapshot)
-    * (make sure to insert the .iso and connect before booting to install)
+    * (make sure to insert the .iso and connect before booting to install. )
+<img width="560" height="416" alt="pfsensea 3a" src="https://github.com/user-attachments/assets/3a98fec9-8fd4-40c5-afde-c171da93411e" />
+<img width="487" height="622" alt="pfsensea 3" src="https://github.com/user-attachments/assets/609d0ce1-bd34-47ca-be17-9ba47d228520" />
 
 * installing pfsense
-* enter through
-* The first time you see the interface
+* enter through, all base configurations
+<img width="860" height="476" alt="pfsenseb 2" src="https://github.com/user-attachments/assets/219dfc25-e814-42d4-9692-f82bcc91015f" />
+<img width="749" height="463" alt="pfsenseb 1" src="https://github.com/user-attachments/assets/28930df7-464d-4780-a2d1-53fe5bce5240" />
 
 
 * set ips for interfaces
