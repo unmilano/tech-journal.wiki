@@ -88,6 +88,12 @@ let's begin!
 <img width="1028" height="228" alt="datastores 9" src="https://github.com/user-attachments/assets/daa449fa-0610-4ed7-a0d6-e001ef2ffd9a" />
 <img width="810" height="359" alt="datastores 10" src="https://github.com/user-attachments/assets/dd64153d-6f5e-46d0-92cf-4cc7afc1b9c2" />
 
+* Go to the port group tab and add a new port group
+   * rename, and also add our newly added virtual switch to the port group
+<img width="590" height="224" alt="image" src="https://github.com/user-attachments/assets/aae58140-3d63-428e-9f80-a965bef001b1" />
+<img width="1010" height="253" alt="datastores 11" src="https://github.com/user-attachments/assets/cdf7ee38-8033-4bd8-8e97-9fe81087b122" />
+
+
 
 ## pfSense and mgmt vm install
 
