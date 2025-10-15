@@ -69,6 +69,12 @@ let's begin!
 <img width="521" height="378" alt="datastores 2" src="https://github.com/user-attachments/assets/d3ca0b49-31cd-435c-a830-bbbaa624f779" />
 <img width="611" height="277" alt="datastores 3" src="https://github.com/user-attachments/assets/fd52c7ce-bc82-41b3-943e-cbdef49ac72f" />
 
+* To add and store the isos we will need to setup the lab , right click the the datastore with the most storage, click create directory, then click upload
+<img width="476" height="365" alt="datastores 4" src="https://github.com/user-attachments/assets/8ed188e0-7a50-426a-b968-f94fc7e97d24" />
+<img width="1077" height="540" alt="datastores 5" src="https://github.com/user-attachments/assets/091df3a6-7435-4a98-b839-e833ac34edd9" />
+<img width="562" height="284" alt="datastores 6" src="https://github.com/user-attachments/assets/21bec4d7-6638-4864-aabe-be40a3c0b03b" />
+<img width="571" height="288" alt="datastores 7 5" src="https://github.com/user-attachments/assets/34501e4b-3ee6-47bd-b471-b07fd9f6e30a" />
+<img width="1745" height="694" alt="datastores 7" src="https://github.com/user-attachments/assets/20142658-94b9-4d4d-9774-eb468aec6ded" />
 
 
 ### vSwitch Creation
