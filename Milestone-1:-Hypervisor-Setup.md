@@ -98,11 +98,19 @@ let's begin!
 ## pfSense and MGMT VM Install
 
 * To install pfSense VM, go to the virtual machines tab in Vcenter, then click create / register VM
+<img width="1134" height="730" alt="pfsense 1" src="https://github.com/user-attachments/assets/1c7c8e9b-a37b-4442-99dd-a74c500a5693" />
+
 * In your configuration, name the VM "PF-X", where X is your assigned "super" number (1), then set the compatibility to ESXi 7.0, the Guest OS Family to Other, then the guest OS version to FreeBSD 11 (64-bit)
+<img width="951" height="600" alt="pfsense 2" src="https://github.com/user-attachments/assets/a6b0ecb6-1f38-491d-942c-e4cef72e6f12" />
+
 * Select the datastore with the smaller storage of the two (In my case, it was datastore2)
-* Select the 2nd datastore to install the ISO
+<img width="981" height="611" alt="pfsense 4" src="https://github.com/user-attachments/assets/b57d12cb-587e-4930-9043-34b0dbe5008a" />
+
 * Set the virtual hardware to 1 CPU, 2 GB of RAM, 8GB of storage, and remember to set the disk provisioning to thin provisioned, 2 network adapters; one to the VM network and one to 350-internal
-* Confirm everything and install
+<img width="973" height="618" alt="pfsense 5" src="https://github.com/user-attachments/assets/407933ad-15a6-46ba-8bfa-63df0fdb988c" />
+<img width="945" height="593" alt="pfsense 4a" src="https://github.com/user-attachments/assets/f867f991-d4c5-48e0-bfd5-7150ee9feb6d" />
+
+* Confirm everything and install!
 
 ## MGMT Installation 
 
