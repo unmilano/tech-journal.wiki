@@ -97,6 +97,8 @@ let's begin!
 
 ## pfSense and MGMT VM Install
 
+### pfSense
+
 * To install pfSense VM, go to the virtual machines tab in Vcenter, then click create / register VM
 <img width="1134" height="730" alt="pfsense 1" src="https://github.com/user-attachments/assets/1c7c8e9b-a37b-4442-99dd-a74c500a5693" />
 
