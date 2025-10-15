@@ -109,8 +109,8 @@ let's begin!
 <img width="981" height="611" alt="pfsense 4" src="https://github.com/user-attachments/assets/b57d12cb-587e-4930-9043-34b0dbe5008a" />
 
 * Set the virtual hardware to 1 CPU, 2 GB of RAM, 8GB of storage, and remember to set the disk provisioning to thin provisioned, 2 network adapters; one to the VM network and one to 350-internal
-<img width="973" height="618" alt="pfsense 5" src="https://github.com/user-attachments/assets/407933ad-15a6-46ba-8bfa-63df0fdb988c" />
 <img width="945" height="593" alt="pfsense 4a" src="https://github.com/user-attachments/assets/f867f991-d4c5-48e0-bfd5-7150ee9feb6d" />
+<img width="973" height="618" alt="pfsense 5" src="https://github.com/user-attachments/assets/407933ad-15a6-46ba-8bfa-63df0fdb988c" />
 
 * Confirm everything and install!
 
@@ -120,17 +120,16 @@ let's begin!
 * click edit settings, then set the CD/DVD drive to host device
 * click actions (this may take a couple tries, then click snapshots, then take snapshot)
     * (make sure to insert the .iso and connect before booting to install. )
-<img width="560" height="416" alt="pfsensea 3a" src="https://github.com/user-attachments/assets/3a98fec9-8fd4-40c5-afde-c171da93411e" />
 <img width="487" height="622" alt="pfsensea 3" src="https://github.com/user-attachments/assets/609d0ce1-bd34-47ca-be17-9ba47d228520" />
+<img width="560" height="416" alt="pfsensea 3a" src="https://github.com/user-attachments/assets/3a98fec9-8fd4-40c5-afde-c171da93411e" />
 
 * installing pfsense
 * enter through, all base configurations
-<img width="860" height="476" alt="pfsenseb 2" src="https://github.com/user-attachments/assets/219dfc25-e814-42d4-9692-f82bcc91015f" />
 <img width="749" height="463" alt="pfsenseb 1" src="https://github.com/user-attachments/assets/28930df7-464d-4780-a2d1-53fe5bce5240" />
-
 
 * set ips for interfaces
 * wan (vmx0): 192.168.3.11; lan (vmx1): 10.0.17.2
+<img width="860" height="476" alt="pfsenseb 2" src="https://github.com/user-attachments/assets/219dfc25-e814-42d4-9692-f82bcc91015f" />
 
 
 ### MGMT VM
@@ -147,6 +146,11 @@ let's begin!
 ## MGMT Installation 
 
 ## pfSense Webconfig
+
+
+<img width="1268" height="884" alt="pfsensec 1" src="https://github.com/user-attachments/assets/032d6a18-034c-40fb-80f5-3f64a18bc7fe" />
+<img width="829" height="645" alt="pfsensec 2" src="https://github.com/user-attachments/assets/d86e87da-94d8-4c6a-b42b-7d82af8357eb" />
+<img width="1011" height="517" alt="pfsensec 3" src="https://github.com/user-attachments/assets/a693429f-b88d-4a63-bdf1-4eb5848e8660" />
 
 ***
 
