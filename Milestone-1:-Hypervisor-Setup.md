@@ -73,8 +73,8 @@ let's begin!
 <img width="476" height="365" alt="datastores 4" src="https://github.com/user-attachments/assets/8ed188e0-7a50-426a-b968-f94fc7e97d24" />
 <img width="1077" height="540" alt="datastores 5" src="https://github.com/user-attachments/assets/091df3a6-7435-4a98-b839-e833ac34edd9" />
 <img width="562" height="284" alt="datastores 6" src="https://github.com/user-attachments/assets/21bec4d7-6638-4864-aabe-be40a3c0b03b" />
-<img width="571" height="288" alt="datastores 7 5" src="https://github.com/user-attachments/assets/34501e4b-3ee6-47bd-b471-b07fd9f6e30a" />
 <img width="1745" height="694" alt="datastores 7" src="https://github.com/user-attachments/assets/20142658-94b9-4d4d-9774-eb468aec6ded" />
+<img width="571" height="288" alt="datastores 7 5" src="https://github.com/user-attachments/assets/34501e4b-3ee6-47bd-b471-b07fd9f6e30a" />
 
 
 ### vSwitch Creation
