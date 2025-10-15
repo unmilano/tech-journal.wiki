@@ -6,27 +6,27 @@ Simple and basic exercise. Gets us into the rhythm of things.
 
 ***
 
-# Prerequesites
+# Prerequisites
 
 * Begin your tech journal.
 * Relevant Resources to Remember:
     * [SYS350 Network Assignments](https://docs.google.com/spreadsheets/d/1k7VWVWzJVGOepuEVMNOV_6CoB2tBt4fOKAb3C6KyGyQ/edit?gid=0#gid=0)
     * SuperMicro **main** IP: **192.168.3.151**
     * SuperMicro **management** IP: **192.168.3.201**
-    * NET user: root, NET password: <!-- 1.Cyber.Local!!. -->
+    * NET user: **root** password: <!-- 1.Cyber.Local!! -->
 
 
 let's begin!
 
 ## ESXi Install
-* To install EXSI on our systems we will need the following:
-    * A bootable ESXI usb with the RUFUS and ESXI iso
+* To install EXSI on our systems, we will need the following:
+    * A bootable ESXI usb with RUFUS and ESXI iso
     * A spot in the SuperMicro server rack to install from (declared in email)
-* First, plug the usb into the Super
+* First, plug the USB into the Super
 * Access your Super server in your browser using the assigned ip address (**Mine is 192.168.3.151**), this will be important for later)
 <img width="491" height="523" alt="image" src="https://github.com/user-attachments/assets/034644ac-97cd-4c97-aad9-4d660d9781ad" />
 
-* use the iKVM (virtual machine) to boot into your server, and mash F11 to boot into the usb.
+* Use the iKVM (virtual machine) to boot into your server, and mash F11 to boot into the usb.
     * This next screen should show after a little while, it takes a bit to proccess everything.
 <img width="600" height="400" alt="EXSI INSTALL2" src="https://github.com/user-attachments/assets/0ae9d962-a318-4601-a024-51fae8bb8b49" />
 
@@ -60,8 +60,12 @@ let's begin!
 ## Datastores Config
 
 * In order to access the datastores, go to Vsphere, which will be the same IP address we assigned to the ESXi machine. (Should be 192.168.3.201, in this case)
+* Log in using the credentials we created in the NET machine, then click storage on the right-hand side, below virtual machines
 
+<img width="538" height="113" alt="datastores 0 5" src="https://github.com/user-attachments/assets/b5afb50d-baa8-4486-ab0d-89af0f1b71c1" />
+<img width="238" height="248" alt="datastores 1" src="https://github.com/user-attachments/assets/0a1b1122-0baf-4770-bf3b-53495ac2fe83" />
 
+* 
 
 ### vSwitch Creation
 
