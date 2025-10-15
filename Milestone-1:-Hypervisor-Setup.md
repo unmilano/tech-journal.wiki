@@ -26,14 +26,14 @@ let's begin!
 
 * use the iKVM (virtual machine) to boot into your server, and mash F11 to boot into the usb.
     * This next screen should show after a little while, it takes a bit to proccess everything.
-<img width="679" height="360" alt="EXSI INSTALL2" src="https://github.com/user-attachments/assets/0ae9d962-a318-4601-a024-51fae8bb8b49" />
+<img width="600" height="400" alt="EXSI INSTALL2" src="https://github.com/user-attachments/assets/0ae9d962-a318-4601-a024-51fae8bb8b49" />
 
 * 
 
 
 ## NET Install
 
-* Lorem
+* 
 
 ## Datastores Config
 
