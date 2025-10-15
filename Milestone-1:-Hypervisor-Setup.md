@@ -31,7 +31,10 @@ let's begin!
 * Pick defaults as you go through
 * Once you are prompted to choose a disk in EXsi, choose the smaller of the two. **Create a strong root password. This will be important.**
 * Unplug the virtual media when complete, then reboot the box.
+<img width="600" height="400" alt="EXSI INSTALL8" src="https://github.com/user-attachments/assets/72d01459-0a62-4eb2-9428-8a96c595c85b" />
+
 * Once completed, the box should pick up an ip address attached to machine, in this case, the Freeman room DHCP.
+<img width="431" height="288" alt="image" src="https://github.com/user-attachments/assets/ed173775-0ae9-47d7-9d57-399da133dab4" />
 
 
 ## NET Install
