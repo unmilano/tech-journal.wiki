@@ -14,6 +14,7 @@ Simple and basic exercise. Gets us into the rhythm of things.
     * SuperMicro **main** IP: **192.168.3.151**
     * SuperMicro **management** IP: **192.168.3.201**
     * NET user: **root** password: <!-- 1.Cyber.Local!! -->
+    * MGMT user: **champuser** password: <!-- password -->
 
 
 let's begin!
@@ -145,8 +146,27 @@ let's begin!
 
 ## MGMT Installation 
 
+* enter through once vm gets through (enter/space is fine)
+    * (make sure to insert the .iso before booting to install)
+* press install ubuntu
+* click install xubuntu, then English
+* minimal installation
+* New York time zone (est)
+* name: Anthony, hostname:anthony-mgmt-01, set username and password
+<img width="1070" height="661" alt="mgmt 1" src="https://github.com/user-attachments/assets/86c648c6-7ff0-4c74-9a2f-0fad1679c403" />
+<img width="877" height="672" alt="mgmt 2" src="https://github.com/user-attachments/assets/db96a516-6484-4292-a21c-8c9d7939bc7d" />
+<img width="853" height="693" alt="mgmt 3" src="https://github.com/user-attachments/assets/4d84781e-ce1d-4cfe-bc87-2b50daf035ce" />
+<img width="764" height="540" alt="mgmt 4" src="https://github.com/user-attachments/assets/b2f0f50a-16c2-4fc1-b326-9c0d17fd338f" />
+<img width="836" height="641" alt="mgmt 5" src="https://github.com/user-attachments/assets/ff7ae9e7-9250-44f0-8e18-7cab0c0bc135" />
+<img width="675" height="555" alt="mgmt 6" src="https://github.com/user-attachments/assets/ed8798c6-91b4-42fe-a173-da6f1cd4c859" />
+
 ## pfSense Webconfig
 
+* default user name and password (admin and pfsense respectively)
+* hostname: pf-1, domain: home.arpa, DNS 8.8.8.8; 8.8.4.4
+* default time server
+* update upstream gateway for wan to be default gateway 10.0.17.2
+* Uncheck rfc1918 private networks
 
 <img width="1268" height="884" alt="pfsensec 1" src="https://github.com/user-attachments/assets/032d6a18-034c-40fb-80f5-3f64a18bc7fe" />
 <img width="829" height="645" alt="pfsensec 2" src="https://github.com/user-attachments/assets/d86e87da-94d8-4c6a-b42b-7d82af8357eb" />
@@ -156,7 +176,7 @@ let's begin!
 
 # General Reflection
 
-As I went through the lab, I had a good time. The instructions made sense, there were plenty of places to screenshot important parts of each deliverable, and small hiccups in the lab were resolved in a couple of minutes. I think the 
+As I went through the lab, I had a good time. The instructions made sense, there were plenty of places to screenshot important parts of each deliverable, and small hiccups in the lab were resolved in a couple of minutes.
 
 ## Issues I Ran Into
 
