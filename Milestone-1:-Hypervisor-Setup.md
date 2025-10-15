@@ -95,7 +95,14 @@ let's begin!
 
 * we are done!
 
-## pfSense and mgmt vm install
+## pfSense and MGMT VM Install
+
+* To install pfSense VM, go to the virtual machines tab in Vcenter, then click create / register VM
+* In your configuration, name the VM "PF-X", where X is your assigned "super" number (1), then set the compatibility to ESXi 7.0, the Guest OS Family to Other, then the guest OS version to FreeBSD 11 (64-bit)
+* Select the datastore with the smaller storage of the two (In my case, it was datastore2)
+* Select the 2nd datastore to install the ISO
+* Set the virtual hardware to 1 CPU, 2 GB of RAM, 8GB of storage, and remember to set the disk provisioning to thin provisioned, 2 network adapters; one to the VM network and one to 350-internal
+* Confirm everything and install
 
 ## MGMT Installation 
 
