@@ -65,7 +65,11 @@ let's begin!
 <img width="538" height="113" alt="datastores 0 5" src="https://github.com/user-attachments/assets/b5afb50d-baa8-4486-ab0d-89af0f1b71c1" />
 <img width="238" height="248" alt="datastores 1" src="https://github.com/user-attachments/assets/0a1b1122-0baf-4770-bf3b-53495ac2fe83" />
 
-* 
+* Right-click the datastore in question and then rename to **datastore1-super1**, and **datastore2-super2**.
+<img width="521" height="378" alt="datastores 2" src="https://github.com/user-attachments/assets/d3ca0b49-31cd-435c-a830-bbbaa624f779" />
+<img width="611" height="277" alt="datastores 3" src="https://github.com/user-attachments/assets/fd52c7ce-bc82-41b3-943e-cbdef49ac72f" />
+
+
 
 ### vSwitch Creation
 
