@@ -76,8 +76,18 @@ let's begin!
 <img width="1745" height="694" alt="datastores 7" src="https://github.com/user-attachments/assets/20142658-94b9-4d4d-9774-eb468aec6ded" />
 <img width="571" height="288" alt="datastores 7 5" src="https://github.com/user-attachments/assets/34501e4b-3ee6-47bd-b471-b07fd9f6e30a" />
 
+* and you're done!
 
 ### vSwitch Creation
+
+* While in the vsphere client, click the networking tab on the left hand side. 
+<img width="222" height="348" alt="datastores 8" src="https://github.com/user-attachments/assets/49711ca4-b37b-44a3-9b56-b5422def626e" />
+
+* Go to the virtual switch tab, then add standard virtual switch
+   * While configuring rename, then click add.
+<img width="1028" height="228" alt="datastores 9" src="https://github.com/user-attachments/assets/daa449fa-0610-4ed7-a0d6-e001ef2ffd9a" />
+<img width="810" height="359" alt="datastores 10" src="https://github.com/user-attachments/assets/dd64153d-6f5e-46d0-92cf-4cc7afc1b9c2" />
+
 
 ## pfSense and mgmt vm install
 
