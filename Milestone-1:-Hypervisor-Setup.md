@@ -45,11 +45,11 @@ let's begin!
 <img width="583" height="274" alt="net install 1" src="https://github.com/user-attachments/assets/b96c92d0-892d-4da2-9d0f-1bcd7235cbe6" />
 
 * Using the network and hypervisor assignments spreadsheet, assign the corresponding IPv4, DNS, and hostname information to the system. **Don't forget to save everything once you're done.**
-<img width="887" height="787" alt="net install 2" src="https://github.com/user-attachments/assets/d56f5e89-1f2a-4bb1-95e6-b0d0a823f87d" />
-<img width="796" height="280" alt="net install 3" src="https://github.com/user-attachments/assets/da6fe6f0-a4ab-4143-99e4-40318ebb9582" />
-<img width="785" height="471" alt="net install 4" src="https://github.com/user-attachments/assets/809a3583-f715-4160-9387-cd44467e2ef4" />
-<img width="853" height="664" alt="net install 5" src="https://github.com/user-attachments/assets/d2c104d4-3b6e-45fd-90ce-f267baae4e99" />
-<img width="876" height="657" alt="net install 6" src="https://github.com/user-attachments/assets/040dab08-0488-40d1-8b3a-0ce51b3cf2c5" />
+<img width="600" height="400" alt="net install 2" src="https://github.com/user-attachments/assets/d56f5e89-1f2a-4bb1-95e6-b0d0a823f87d" />
+<img width="600" height="400" alt="net install 3" src="https://github.com/user-attachments/assets/da6fe6f0-a4ab-4143-99e4-40318ebb9582" />
+<img width="600" height="400" alt="net install 4" src="https://github.com/user-attachments/assets/809a3583-f715-4160-9387-cd44467e2ef4" />
+<img width="600" height="400" alt="net install 5" src="https://github.com/user-attachments/assets/d2c104d4-3b6e-45fd-90ce-f267baae4e99" />
+<img width="600" height="400" alt="net install 6" src="https://github.com/user-attachments/assets/040dab08-0488-40d1-8b3a-0ce51b3cf2c5" />
 
 
 
