@@ -176,7 +176,7 @@ let's begin!
 
 # General Reflection
 
-As I went through the lab, I had a good time. The instructions made sense, there were plenty of places to screenshot important parts of each deliverable, and small hiccups in the lab were resolved in a couple of minutes.
+As I went through the lab, I had a good time. The instructions made sense, there were plenty of places to screenshot important parts of each deliverable, and small hiccups in the lab were resolved in a couple of minutes. The issues I ran into are documented below.
 
 ## Issues I Ran Into
 
