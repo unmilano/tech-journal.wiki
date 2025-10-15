@@ -13,7 +13,7 @@ Simple and basic exercise. Gets us into the rhythm of things.
     * [SYS350 Network Assignments](https://docs.google.com/spreadsheets/d/1k7VWVWzJVGOepuEVMNOV_6CoB2tBt4fOKAb3C6KyGyQ/edit?gid=0#gid=0)
     * SuperMicro **main** IP: **192.168.3.151**
     * SuperMicro **management** IP: **192.168.3.201**
-    * NET user: root NET password: <!-- mang0BreaksRecords. -->
+    * NET user: root, NET password: <!-- 1.Cyber.Local!!. -->
 
 
 let's begin!
@@ -58,6 +58,8 @@ let's begin!
 <img width="1256" height="959" alt="1" src="https://github.com/user-attachments/assets/8187dec4-b5eb-4b75-afde-d5cbff2625c7" />
 
 ## Datastores Config
+
+* In order to access the datastores, go to Vsphere, which will be the same IP address we assigned to the ESXi machine. (Should be 192.168.3.201, in this case)
 
 
 
