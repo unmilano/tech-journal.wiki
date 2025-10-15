@@ -121,9 +121,9 @@ let's begin!
 * click actions (this may take a couple tries, then click snapshots, then take snapshot)
     * (make sure to insert the .iso and connect before booting to install)
 
-installing pfsense
-enter through
-The first time you see the interface
+* installing pfsense
+* enter through
+* The first time you see the interface
 
 
 * set ips for interfaces
@@ -132,7 +132,7 @@ The first time you see the interface
 
 ### MGMT VM
 
-* very similar process to installing the VM itself
+* very similar process to installing pfSense VM
     * click register vm
     * name mgmt-01; esxi 7 compatibility, guest os other, guest os FreeBSD 12+ 64
     * install on datastore2
