@@ -55,7 +55,7 @@ let's begin!
 * wait to install, then config as usual (should get a DHCP IP from freeman as default)
 <img width="981" height="723" alt="image" src="https://github.com/user-attachments/assets/bce75450-a554-4cb2-9893-eaa817dd04e0" />
 
-* Do control+shift+F3 at the admin password screen (Use onscreen keyboard)
+* Do control+shift+F3 at the admin password screen (Use onscreen keyboard, click shift, control, then fn, then finally F3)
 * The reason we are doing ctrl+shift+F3 is to bypass setting the admin password so we can create a clean Base snapshot without an admin password set, but still be able to configure some settings and sysprep our system. When you restart during the sconfig procedures, you won’t need to be brought back into the admin password set screen, you will just be logged back into the sysprep environment. Ignore the OOBEsysprep pop-up until you’re ready.
 <img width="956" height="675" alt="image" src="https://github.com/user-attachments/assets/04d14ffc-58eb-4ff8-a2a3-4340d8cf4eb5" />
 
