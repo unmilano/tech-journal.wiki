@@ -49,6 +49,13 @@ let's begin!
 * Make sure to click Windows Server **standard evaluation**
     * **Never datacenter.**
 <img width="752" height="547" alt="image" src="https://github.com/user-attachments/assets/5b5b8999-2925-47c6-b41e-344e55fcd3ff" />
+* Keep on clicking through defaults
+* Install the "install" installation of windows (only installs windows)
+<img width="659" height="498" alt="image" src="https://github.com/user-attachments/assets/b0169f26-9c3f-4f06-b2de-3914fe4a0a20" />
+* wait to install, then config as usual (should get a DHCP IP from freeman as default)
+<img width="981" height="723" alt="image" src="https://github.com/user-attachments/assets/bce75450-a554-4cb2-9893-eaa817dd04e0" />
+
+
 
 
 ## vCenter Installation
