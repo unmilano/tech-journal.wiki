@@ -22,9 +22,15 @@ let's begin!
 
 ## Add Server 19 and VCSA ISOs to DataStore 2
 
+
+
 ## Configure DC1-350
 
+
+
 ## vCenter Installation
+
+
 
 ***
 
