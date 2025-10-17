@@ -26,12 +26,29 @@ let's begin!
 
 * Go into the datastore browser, then click on the ISOs folder.
 * Select upload, then navigate to X:\ISOs\F25\SYS350
-* Select and Upload WinServer 2019 (server eval and VCSA isos.
+* Select and Upload WinServer 2019 (server eval and VCSA ISOs.)
 <img width="387" height="514" alt="image" src="https://github.com/user-attachments/assets/d7f7270d-e6ed-49aa-a6e7-63e8807d86d7" />
 <img width="608" height="546" alt="image" src="https://github.com/user-attachments/assets/d28daf4f-0fa7-4362-b835-709eefd915ab" />
 
-### General Installation
+* Make sure to wait before uploading each iso!
+<img width="214" height="90" alt="image" src="https://github.com/user-attachments/assets/90fb4ff5-baf3-4eb4-a361-e5c59e03086d" />
 
+
+### General Installation
+* Like in Milestone 1, we create a new vm, and add the proper amount of hardware and configurations (Set in datastore 2, 2 CPUs, 8 GB RAM,  80GB drive thin provisioned, add to vCDROM)
+* add hostname as well (mine is dc1-Anthony)
+<img width="985" height="635" alt="image" src="https://github.com/user-attachments/assets/8c045586-260f-4f43-8454-949a07d632ee" />
+<img width="485" height="327" alt="image" src="https://github.com/user-attachments/assets/e21783b6-7ec4-4545-9d91-c31ea350913c" />
+
+* When you open the VM for the first time, make sure to mash the keys until the "press keys to load CD" screen is gone.
+    * if you don't see the Windows logo and a loading circle (known as a [throbber](https://en.wikipedia.org/wiki/Throbber)), set the cd to host device and then set it back to the cdrom of Windows server. This will basically unplug and replug the cd into the vm.
+* Open the machine and config
+<img width="628" height="467" alt="image" src="https://github.com/user-attachments/assets/f8ea756e-6f50-4b7b-91cf-4bb8d0fc106f" />
+<img width="1014" height="795" alt="image" src="https://github.com/user-attachments/assets/29523fe0-d778-4cdf-9c17-b71ba30c4a4b" />
+
+* Make sure to click Windows Server **standard evaluation**
+    * **Never datacenter.**
+<img width="752" height="547" alt="image" src="https://github.com/user-attachments/assets/5b5b8999-2925-47c6-b41e-344e55fcd3ff" />
 
 
 ## vCenter Installation
@@ -41,3 +58,5 @@ let's begin!
 ***
 
 ## General Reflection
+
+* accidentally forgot to put thin provision on the dc1 machine
