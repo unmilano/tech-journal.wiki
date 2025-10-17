@@ -20,11 +20,17 @@
 
 let's begin!
 
-## Add Server 19 and VCSA ISOs to DataStore 2
-
-
-
 ## Configure DC1-350
+
+### Add Server 19 and VCSA ISOs to DataStore 2
+
+* Go into the datastore browser, then click on the ISOs folder.
+* Select upload, then navigate to X:\ISOs\F25\SYS350
+* Select and Upload WinServer 2019 (server eval and VCSA isos.
+<img width="387" height="514" alt="image" src="https://github.com/user-attachments/assets/d7f7270d-e6ed-49aa-a6e7-63e8807d86d7" />
+<img width="608" height="546" alt="image" src="https://github.com/user-attachments/assets/d28daf4f-0fa7-4362-b835-709eefd915ab" />
+
+
 
 
 
