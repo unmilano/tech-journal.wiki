@@ -70,7 +70,18 @@ let's begin!
 <img width="948" height="480" alt="image" src="https://github.com/user-attachments/assets/337f718d-90ee-45d7-84f6-f3c7bab76500" />
 <img width="989" height="356" alt="image" src="https://github.com/user-attachments/assets/78f85d53-3de7-4cbd-b761-a665365bfa4f" />
 
-* Quick detour back to vcenter, we will need to install vmware tools before we completely sysprep the system. 
+* Quick detour back to vcenter, we will need to install vmware tools before we completely sysprep the system.
+* First, open the VM.
+* Then, select VM settings then go to guest OS, then click install VMware tools
+<img width="559" height="364" alt="image" src="https://github.com/user-attachments/assets/32e4c797-6094-4d74-ac3f-bd1c3386d09f" />
+* Then go through the wizard. Choose default options.
+<img width="562" height="486" alt="image" src="https://github.com/user-attachments/assets/0651d3aa-c369-430e-bf5b-1e9779bf6ec0" />
+<img width="527" height="420" alt="image" src="https://github.com/user-attachments/assets/aac1d29d-aaa8-4113-88f5-f808f341d83a" />
+<img width="558" height="448" alt="image" src="https://github.com/user-attachments/assets/2217892c-9c6d-4870-8f69-67cd98335075" />
+* **Don't forget to restart!**
+
+
+
 
 
 ## vCenter Installation
