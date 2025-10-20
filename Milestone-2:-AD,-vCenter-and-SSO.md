@@ -82,7 +82,7 @@ let's begin!
 
 * Install SSH and Sysprep the system: [This will be a good script to go off from.](https://raw.githubusercontent.com/gmcyber/480share/master/ssh-prep.ps1)
     * If you can, try to do these commands one by one. It helps recognize if you made a mistake during each step of the sysprep.
-
+    * note: after setting $pw, value for $pw is <-- password -->
 
 
 
@@ -97,4 +97,5 @@ let's begin!
 * accidentally forgot to put thin provision on the dc1 machine, deleted and quickly reconfigured
 * forgot to set internet to vmnetwork to download updates, reconfigured
 * added copy-paste functionality to the AD machine to make inputting commands more tolerable
+    * didn't work, going to input commands the normal way
 <img width="714" height="457" alt="image" src="https://github.com/user-attachments/assets/b7aa02e4-f994-45bc-ae3d-ec3b5dcd6668" />
