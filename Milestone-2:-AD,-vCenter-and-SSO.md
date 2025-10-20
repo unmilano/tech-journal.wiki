@@ -94,6 +94,7 @@ let's begin!
 * Before we start configuring networking info, we need to take a snapshot.
 * We will need to change the device's network to 350-internal, and the cdrom to host device.
 <img width="921" height="785" alt="image" src="https://github.com/user-attachments/assets/a9b58045-a559-4752-9344-7ca4e1b2198f" />
+
 * Take a snapshot, call it something along the lines of base (Mine is Milestone 2 - Base)
 <img width="502" height="385" alt="image" src="https://github.com/user-attachments/assets/2d735108-bc00-479e-873e-2e191f7e86e4" />
 
