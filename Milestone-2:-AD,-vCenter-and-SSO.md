@@ -64,7 +64,11 @@ let's begin!
 <img width="585" height="146" alt="image" src="https://github.com/user-attachments/assets/567bee9f-72b2-4314-bea3-ac7ca9059759" />
 
 * On this screen, you will need to download and install all updates **until there are no more recommended updates available**.
+    * This will be one of many loading screens. Get popcorn.
 * You will also need to set updates to manual, and the time to Eastern Standard Time.
+<img width="948" height="480" alt="image" src="https://github.com/user-attachments/assets/337f718d-90ee-45d7-84f6-f3c7bab76500" />
+<img width="989" height="356" alt="image" src="https://github.com/user-attachments/assets/78f85d53-3de7-4cbd-b761-a665365bfa4f" />
+
 
 
 
