@@ -16,6 +16,7 @@
     * SuperMicro **management** IP: **192.168.3.201**
     * NET user: **root** password: <!-- 1.Cyber.Local!! -->
     * MGMT user: **champuser** password: <!-- password -->
+    * Domain Admin user: **admin** password: <!-- mang0BreaksRecords. -->
 
 
 let's begin!
