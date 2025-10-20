@@ -59,6 +59,13 @@ let's begin!
 * The reason we are doing ctrl+shift+F3 is to bypass setting the admin password so we can create a clean Base snapshot without an admin password set, but still be able to configure some settings and sysprep our system. When you restart during the sconfig procedures, you won’t need to be brought back into the admin password set screen, you will just be logged back into the sysprep environment. Ignore the OOBEsysprep pop-up until you’re ready.
 <img width="956" height="675" alt="image" src="https://github.com/user-attachments/assets/04d14ffc-58eb-4ff8-a2a3-4340d8cf4eb5" />
 
+* Shut down and power on again.
+* go into powershell, then enter sconfig
+<img width="585" height="146" alt="image" src="https://github.com/user-attachments/assets/567bee9f-72b2-4314-bea3-ac7ca9059759" />
+
+* On this screen, you will need to download and install all updates **until there are no more recommended updates available**.
+* You will also need to set updates to manual, and the time to Eastern Standard Time.
+
 
 
 ## vCenter Installation
@@ -69,4 +76,5 @@ let's begin!
 
 ## General Reflection
 
-* accidentally forgot to put thin provision on the dc1 machine
+* accidentally forgot to put thin provision on the dc1 machine, deleted and quickly reconfigured
+* forgot to set internet to vmnetwork to download updates, reconfigured
