@@ -129,3 +129,4 @@ let's begin!
 <img width="714" height="457" alt="image" src="https://github.com/user-attachments/assets/b7aa02e4-f994-45bc-ae3d-ec3b5dcd6668" />
 
 * When setting the password, the minimum requirements for the password is greater than default bad passwords (1234, password, etc)
+* forgot to set password for domain, helped resolve not being able to set a domain for another device.
