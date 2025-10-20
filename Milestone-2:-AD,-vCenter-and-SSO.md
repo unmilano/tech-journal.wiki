@@ -123,4 +123,5 @@ let's begin!
 * added copy-paste functionality to the AD machine to make inputting commands more tolerable
     * didn't work, going to input commands the normal way
 <img width="714" height="457" alt="image" src="https://github.com/user-attachments/assets/b7aa02e4-f994-45bc-ae3d-ec3b5dcd6668" />
+
 * When setting the password, the minimum requirements for the password is greater than default bad passwords (1234, password, etc)
