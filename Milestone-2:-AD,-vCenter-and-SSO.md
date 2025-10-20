@@ -108,7 +108,10 @@ let's begin!
     * Domain Name: Anthony.Local
 * Add ADDS/DNS with Management Tools
 * Create Forest and promote to Domain Controller
-
+* Add a domain admin as a member of Domain Admins **and** Enterprise Admins Group
+    * user's name is anthony-adm
+* Add A and PTR Records for:
+    * 
 
 
 ## vCenter Installation
