@@ -84,6 +84,26 @@ let's begin!
     * If you can, try to do these commands one by one. It helps recognize if you made a mistake during each step of the sysprep.
     * note: after setting $pw, value for $pw is <-- 1.Cyber.Local!! -->
     * There is a user called deployer and the password is $pw (located above)
+    * If the sysprep command doesnt work (has /oobe /generalize), go and install more updates in sconfig, and try the line again.
+    * When the sysprep command finally resolves, the computer will restart. This marks the end of our sysprep!
+
+* Before we start configuring networking info, we need to take a snapshot.
+* We will need to change the device's network to 350-internal, and the cdrom to host device.
+<img width="921" height="785" alt="image" src="https://github.com/user-attachments/assets/a9b58045-a559-4752-9344-7ca4e1b2198f" />
+* Take a snapshot, call it something along the lines of base (Mine is Milestone 2 - Base)
+<img width="502" height="385" alt="image" src="https://github.com/user-attachments/assets/2d735108-bc00-479e-873e-2e191f7e86e4" />
+
+* Now that everything is out of the way, we need to do the following:
+* Set our administrator password
+* Change the following IPv4 settings
+    * IP: 10.0.17.4/24
+    * GW: 10.0.17.2
+    * initial DNS: 10.0.17.2
+    * Hostname: DC1-Anthony
+    * Domain Name: Anthony.Local
+* Add ADDS/DNS with Management Tools
+* Create Forest and promote to Domain Controller
+
 
 
 ## vCenter Installation
