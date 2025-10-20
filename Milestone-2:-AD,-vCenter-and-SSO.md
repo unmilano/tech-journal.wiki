@@ -76,10 +76,12 @@ let's begin!
 * First, open the VM.
 * Then, select VM settings then go to guest OS, then click install VMware tools
 <img width="559" height="364" alt="image" src="https://github.com/user-attachments/assets/32e4c797-6094-4d74-ac3f-bd1c3386d09f" />
+
 * Then go through the wizard. Choose default options.
 <img width="562" height="486" alt="image" src="https://github.com/user-attachments/assets/0651d3aa-c369-430e-bf5b-1e9779bf6ec0" />
 <img width="527" height="420" alt="image" src="https://github.com/user-attachments/assets/aac1d29d-aaa8-4113-88f5-f808f341d83a" />
 <img width="558" height="448" alt="image" src="https://github.com/user-attachments/assets/2217892c-9c6d-4870-8f69-67cd98335075" />
+
 * **Don't forget to restart!**
 
 * Install SSH and Sysprep the system: [This will be a good script to go off from.](https://raw.githubusercontent.com/gmcyber/480share/master/ssh-prep.ps1)
