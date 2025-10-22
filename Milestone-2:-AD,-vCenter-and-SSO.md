@@ -131,6 +131,7 @@ let's begin!
 <img width="543" height="436" alt="image" src="https://github.com/user-attachments/assets/9a1fa0a9-4bf2-46ce-8af1-d7c38c32e968" />
 <img width="425" height="556" alt="image" src="https://github.com/user-attachments/assets/c9acde6f-8b2d-42f4-97f6-a4b67ce36e00" />
 
+* Create a zone for 
 
 * Add A and PTR Records for:
     * fw-01 - 10.0.17.2
@@ -138,6 +139,19 @@ let's begin!
     * dc-01 10.0.17.4
     * superX 192.168.3.201
     * vcenter 10.0.17.3
+
+* First, create a zone for the reverse lookup zones. this will give us a way to tell the server where to look regarding DNS
+    * Primary Zone, to all dns servers running on controllers in domain, IPV4 reverse lookup zone, type 10.0.17 for reverse lookup zone, allow secure dynamic updates, 
+
+<img width="633" height="461" alt="image" src="https://github.com/user-attachments/assets/101a6149-c9e2-4221-b257-696337688bb2" />
+<img width="609" height="473" alt="image" src="https://github.com/user-attachments/assets/86c3f5dd-f59b-4ff0-a92c-656b55c60a29" />
+<img width="507" height="395" alt="image" src="https://github.com/user-attachments/assets/dc953835-0942-4581-af0f-8bf8120a01c8" />
+<img width="579" height="458" alt="image" src="https://github.com/user-attachments/assets/cfd21cab-5d46-403f-8518-12b5398ce818" />
+<img width="549" height="418" alt="image" src="https://github.com/user-attachments/assets/f3703e40-0738-4b43-ba68-ac0eff08f74a" />
+
+* When inputting the reverse lookup zones, you will need to do the following:
+    * 
+
 
 Get to that first deliverable!
 Deliverable 1.  SSH session from mgmt1 to yourname-adm@yourdomain@10.0.17.4.  With your session show the logged in user, their primary ad groups, and the A records for your primary zone similar to the screenshot below
