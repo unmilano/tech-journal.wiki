@@ -119,6 +119,8 @@ let's begin!
     * Directory Services Restore Mode password: <!-- mang0BreaksRecords. -->
 <img width="778" height="558" alt="image" src="https://github.com/user-attachments/assets/1aadbc1f-5e43-46ab-a497-d0ae79bfdc08" />
 
+    * set netbios name: ANTHONY
+<img width="773" height="577" alt="image" src="https://github.com/user-attachments/assets/b75cfb05-b5b0-4b02-92f9-cf20e341a6bb" />
 
 
 * Add a domain admin as a member of Domain Admins **and** Enterprise Admins Group
