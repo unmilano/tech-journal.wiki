@@ -115,6 +115,8 @@ let's begin!
 
 * Create Forest and promote to Domain Controller
 <img width="759" height="599" alt="image" src="https://github.com/user-attachments/assets/e155a0b3-40fe-48e5-817e-b8064900cbd9" />
+    * Directory Services Restore Mode password: <!-- mang0BreaksRecords. -->
+
 
 
 * Add a domain admin as a member of Domain Admins **and** Enterprise Admins Group
