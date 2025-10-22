@@ -122,6 +122,8 @@ let's begin!
     * set netbios name: ANTHONY
 <img width="773" height="577" alt="image" src="https://github.com/user-attachments/assets/b75cfb05-b5b0-4b02-92f9-cf20e341a6bb" />
     * Rest are defaults!
+<img width="764" height="559" alt="image" src="https://github.com/user-attachments/assets/75c22276-ef57-4786-b654-aa1db387e43e" />
+
 
 * Add a domain admin as a member of Domain Admins **and** Enterprise Admins Group
     * user's name is anthony-adm
