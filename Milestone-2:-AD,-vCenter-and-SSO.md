@@ -115,7 +115,9 @@ let's begin!
 
 * Create Forest and promote to Domain Controller
 <img width="759" height="599" alt="image" src="https://github.com/user-attachments/assets/e155a0b3-40fe-48e5-817e-b8064900cbd9" />
+
     * Directory Services Restore Mode password: <!-- mang0BreaksRecords. -->
+<img width="778" height="558" alt="image" src="https://github.com/user-attachments/assets/1aadbc1f-5e43-46ab-a497-d0ae79bfdc08" />
 
 
 
