@@ -102,7 +102,7 @@ let's begin!
 
 * Now that everything is out of the way, we need to do the following:
 * Set our administrator password:
-    * (when running command prompt as administrator) type in ** net user Administrator * **
+    * (when running command prompt as administrator) type in net user Administrator *
     * then type in the password of choice <!-- mang0BreaksRecords. -->
 * Change the following IPv4 settings
     * IP: 10.0.17.4/24
