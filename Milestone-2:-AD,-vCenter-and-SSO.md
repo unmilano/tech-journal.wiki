@@ -17,6 +17,7 @@
     * NET user: **root** password: <!-- 1.Cyber.Local!! -->
     * MGMT user: **champuser** password: <!-- password -->
     * Domain Admin user: **admin** password: <!-- mang0BreaksRecords. -->
+         * Domain User: **deployer** password: <!-- 1.Cyber.Local!! -->
 
 
 let's begin!
