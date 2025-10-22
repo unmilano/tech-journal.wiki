@@ -101,7 +101,9 @@ let's begin!
 <img width="502" height="385" alt="image" src="https://github.com/user-attachments/assets/2d735108-bc00-479e-873e-2e191f7e86e4" />
 
 * Now that everything is out of the way, we need to do the following:
-* Set our administrator password
+* Set our administrator password:
+    * (when running command prompt as administrator) type in **net user Administrator ***
+    * then type in the password of choice <!-- mang0BreaksRecords. -->
 * Change the following IPv4 settings
     * IP: 10.0.17.4/24
     * GW: 10.0.17.2
