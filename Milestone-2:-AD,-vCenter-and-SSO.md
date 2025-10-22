@@ -149,12 +149,21 @@ let's begin!
 <img width="579" height="458" alt="image" src="https://github.com/user-attachments/assets/cfd21cab-5d46-403f-8518-12b5398ce818" />
 <img width="549" height="418" alt="image" src="https://github.com/user-attachments/assets/f3703e40-0738-4b43-ba68-ac0eff08f74a" />
 
-* When inputting the reverse lookup zones, you will need to do the following:
-    * 
+* When inputting the reverse lookup zones (PTR), you will need to do the following:
+    * Add a new PTR
+    * Input the Host IP address
+    * then type in the hostname of the device
+    * Click Allow any authenticated user, then click ok!
+
+* It's a similar process for the lookup zones (A)!
+
+* If inputting an IP out of subnet, create a lookup zone for that subnet! (This includes our superX ip [192.168.3.201])
 
 
 Get to that first deliverable!
 Deliverable 1.  SSH session from mgmt1 to yourname-adm@yourdomain@10.0.17.4.  With your session show the logged in user, their primary ad groups, and the A records for your primary zone similar to the screenshot below
+
+<img width="806" height="457" alt="image" src="https://github.com/user-attachments/assets/93b34b50-77ae-4338-993d-2553b8a784ed" />
 
 
 ## vCenter Installation
