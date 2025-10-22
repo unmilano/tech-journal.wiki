@@ -2,7 +2,7 @@
 
 ### Goal: Introduce more functionality to our environment.
 
-"This module we are going to augment our environment with vCenter.  VMWare's vCenter is used to manage multiple virtualization hosts like your superX.  Even though we only have 1 super server, the management interface provided by vCenter is worth the time needed to install and update it. It will provide us with certain features within the GUI that aren't possible within ESXI alone."
+"In this module we are going to augment our environment with vCenter.  VMWare's vCenter is used to manage multiple virtualization hosts like your superX.  Even though we only have 1 super server, the management interface provided by vCenter is worth the time needed to install and update it. It will provide us with certain features within the GUI that aren't possible within ESXI alone."
 
 ***
 
@@ -121,14 +121,26 @@ let's begin!
 
     * set netbios name: ANTHONY
 <img width="773" height="577" alt="image" src="https://github.com/user-attachments/assets/b75cfb05-b5b0-4b02-92f9-cf20e341a6bb" />
-    * Rest are defaults!
+    * Rest are defaults! Don't forget to restart once configuration is complete!
 <img width="764" height="559" alt="image" src="https://github.com/user-attachments/assets/75c22276-ef57-4786-b654-aa1db387e43e" />
 
 
 * Add a domain admin as a member of Domain Admins **and** Enterprise Admins Group
-    * user's name is anthony-adm
+    * user's name is anthony-adm, password is <!-- mang0BreaksRecords. -->
+<img width="776" height="551" alt="image" src="https://github.com/user-attachments/assets/445f8dab-b639-4865-87cc-010438c6a63d" />
+<img width="543" height="436" alt="image" src="https://github.com/user-attachments/assets/9a1fa0a9-4bf2-46ce-8af1-d7c38c32e968" />
+<img width="425" height="556" alt="image" src="https://github.com/user-attachments/assets/c9acde6f-8b2d-42f4-97f6-a4b67ce36e00" />
+
+
 * Add A and PTR Records for:
-    * 
+    * fw-01 - 10.0.17.2
+    * mgmt-01 10.0.17.100
+    * dc-01 10.0.17.4
+    * superX 192.168.3.201
+    * vcenter 10.0.17.3
+
+Get to that first deliverable!
+Deliverable 1.  SSH session from mgmt1 to yourname-adm@yourdomain@10.0.17.4.  With your session show the logged in user, their primary ad groups, and the A records for your primary zone similar to the screenshot below
 
 
 ## vCenter Installation
