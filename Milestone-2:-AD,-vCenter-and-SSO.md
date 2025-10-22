@@ -113,8 +113,10 @@ let's begin!
 * Add ADDS/DNS with Management Tools
 <img width="809" height="594" alt="image" src="https://github.com/user-attachments/assets/f16c4615-9b34-4ce8-afaa-01465d0cbbca" />
 
-
 * Create Forest and promote to Domain Controller
+<img width="759" height="599" alt="image" src="https://github.com/user-attachments/assets/e155a0b3-40fe-48e5-817e-b8064900cbd9" />
+
+
 * Add a domain admin as a member of Domain Admins **and** Enterprise Admins Group
     * user's name is anthony-adm
 * Add A and PTR Records for:
