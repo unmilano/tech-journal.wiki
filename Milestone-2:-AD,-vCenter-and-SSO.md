@@ -88,7 +88,7 @@ let's begin!
 
 * Install SSH and Sysprep the system: [This will be a good script to go off from.](https://raw.githubusercontent.com/gmcyber/480share/master/ssh-prep.ps1)
     * If you can, try to do these commands one by one. It helps recognize if you made a mistake during each step of the sysprep.
-    * note: after setting $pw, value for $pw is <-- 1.Cyber.Local!! -->
+    * note: after setting $pw, value for $pw is <!-- 1.Cyber.Local!! -->
     * There is a user called deployer and the password is $pw (located above)
     * If the sysprep command doesnt work (has /oobe /generalize), go and install more updates in sconfig, and try the line again.
     * When the sysprep command finally resolves, the computer will restart. This marks the end of our sysprep!
