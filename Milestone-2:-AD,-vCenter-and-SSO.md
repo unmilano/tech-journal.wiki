@@ -111,6 +111,9 @@ let's begin!
     * Hostname: DC1-Anthony
     * Domain Name: Anthony.Local
 * Add ADDS/DNS with Management Tools
+<img width="809" height="594" alt="image" src="https://github.com/user-attachments/assets/f16c4615-9b34-4ce8-afaa-01465d0cbbca" />
+
+
 * Create Forest and promote to Domain Controller
 * Add a domain admin as a member of Domain Admins **and** Enterprise Admins Group
     * user's name is anthony-adm
