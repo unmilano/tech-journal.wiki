@@ -283,4 +283,5 @@ Deliverable 2.  Provide Screenshots that show:
 * When setting the password, the minimum requirements for the password is greater than default bad passwords (1234, password, etc)
 * forgot to set password for domain, helped resolve not being able to set a domain for another device.
 
-misc note :license for vSphere expires in 11 days, meaning that this all stops working on **Nov 2nd**
+misc note :license for vSphere expires in 11 days, meaning that this all stops working on **Nov 2nd, 2025**
+<img width="489" height="148" alt="image" src="https://github.com/user-attachments/assets/80422e6c-de52-474b-82b8-599a1cca3ba3" />
