@@ -186,7 +186,20 @@ _Deliverable 1.  SSH session from mgmt1 to yourname-adm@yourdomain@10.0.17.4.  W
 
 Begin Installation
 
-* 
+* On mgmt01, mount VCSA ISO and connect to VM
+<img width="909" height="742" alt="image" src="https://github.com/user-attachments/assets/3dfb30cd-0e87-4b0d-af4c-7e559003ed14" />
+
+* Then, in mgmt01, navigate to /media/[username]/VMWare VCSA/vcsa-ui-installer/lin64, then run ./installer
+<img width="701" height="515" alt="image" src="https://github.com/user-attachments/assets/5f008a46-39e5-4fc3-80fd-478c8ec6a7aa" />
+<img width="854" height="694" alt="image" src="https://github.com/user-attachments/assets/d0e7c726-1835-4f7f-9186-764c803526f1" />
+
+* Click install
+<img width="1072" height="860" alt="image" src="https://github.com/user-attachments/assets/4fd9c96d-93bc-4a11-b44d-e358568ca033" />
+
+* Click next and accept terms
+* For deployment target
+    * Input the ip for your EXSi host for the deployment target
+    * then you input the username and password for that host (root and <!-- 1.Cyber.Local!! -->
 
 ### Updating vCenter
 
