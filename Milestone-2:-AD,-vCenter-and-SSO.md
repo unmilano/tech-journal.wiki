@@ -274,21 +274,35 @@ Deliverable 2.  Provide Screenshots that show:
 ## SSO Integration
 
 * Join vCenter to the domain
-    * In windows cmd (run as admin), type in **net stop w32time**
+    * In Windows CMD (run as admin), type in **net stop w32time**
     * Then type in **w32tm /config /syncfromflags:manual /manualpeerlist:"0.pool.ntp.org, 1.pool.ntp.org"**
     * Then type in **w32tm /config /reliable:yes** to verify w32tm as a reliable time source
     * Start the service by typing in **net start w32time**
     * type in **w32tm /config /update** to apply the changes
 
 * Add the anthony.local SSO provider as default
+<img width="981" height="621" alt="image" src="https://github.com/user-attachments/assets/83e54c4c-4bb5-4977-a825-ce373fe6192a" />
 
 * Reboot the vCenter server for the identity source to be added
     * use the interface to reboot!
+<img width="948" height="594" alt="image" src="https://github.com/user-attachments/assets/6c89ca0d-39be-4932-9487-3a1b07cd24bc" />
+<img width="973" height="320" alt="image" src="https://github.com/user-attachments/assets/5917a748-7b89-4b84-8366-25cc7dd83166" />
+
 
 * add anthony.local domain admins to the vCenter Administrators group
+    * after adding the domain in SSO, go to the groups tab in users and groups,
+<img width="985" height="567" alt="image" src="https://github.com/user-attachments/assets/7fd8a6c7-3871-4839-a5b9-bd1485b05203" />
+
+    * click administrators, then add members
+<img width="224" height="233" alt="image" src="https://github.com/user-attachments/assets/a55bcce8-c797-4657-b70b-8f84e1015dbf" />
+
+    * then add named domain user!
+<img width="738" height="451" alt="image" src="https://github.com/user-attachments/assets/d41f3614-5ae6-404f-84b3-aeb358ba5e2e" />
 
 Finally, the last deliverable
 Deliverable 3.  Provide a screenshot showing your named domain administrator login in the upper right of the vCenter UI.
+
+<img width="1199" height="743" alt="image" src="https://github.com/user-attachments/assets/c1150f27-947a-4c76-b40e-2ae2d572e0b6" />
 
 
 ***
