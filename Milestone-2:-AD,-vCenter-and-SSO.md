@@ -257,6 +257,11 @@ Begin Installation
     * login using credentials
 <img width="738" height="381" alt="image" src="https://github.com/user-attachments/assets/1bb2a5ea-be41-4966-92d8-4198236241fb" />
 
+    * lockdown mode disabled
+<img width="561" height="451" alt="image" src="https://github.com/user-attachments/assets/607777ce-a80c-4356-ba28-084fd2b2005b" />
+
+    * should be good!
+<img width="978" height="467" alt="image" src="https://github.com/user-attachments/assets/8960e3b3-dc40-415a-8673-ac0e555be531" />
 
 
 Now get Deliverable 2!
