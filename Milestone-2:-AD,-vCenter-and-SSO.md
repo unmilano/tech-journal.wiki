@@ -273,7 +273,12 @@ Deliverable 2.  Provide Screenshots that show:
 
 ## SSO Integration
 
-* Join vCenter to domain
+* Join vCenter to the domain
+    * In windows cmd (run as admin), type in **net stop w32time**
+    * Then type in **w32tm /config /syncfromflags:manual /manualpeerlist:"0.pool.ntp.org, 1.pool.ntp.org"**
+    * Then type in **w32tm /config /reliable:yes** to verify w32tm as a reliable time source
+    * Start the service by typing in **net start w32time**
+    * type in **w32tm /config /update** to apply the changes
 
 * Add the anthony.local SSO provider as default
 
