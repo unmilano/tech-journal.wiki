@@ -273,6 +273,17 @@ Deliverable 2.  Provide Screenshots that show:
 
 ## SSO Integration
 
+* Join vCenter to domain
+
+* Add the anthony.local SSO provider as default
+
+* Reboot the vCenter server for the identity source to be added
+    * use the interface to reboot!
+
+* add anthony.local domain admins to the vCenter Administrators group
+
+Finally, the last deliverable
+Deliverable 3.  Provide a screenshot showing your named domain administrator login in the upper right of the vCenter UI.
 
 
 ***
