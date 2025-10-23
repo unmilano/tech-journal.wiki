@@ -175,6 +175,7 @@ _Deliverable 1.  SSH session from mgmt1 to yourname-adm@yourdomain@10.0.17.4.  W
 <img width="655" height="545" alt="image" src="https://github.com/user-attachments/assets/f81a34ca-9e04-491d-87d5-568b9109f972" />
 
     * nslookup should resolve the vcenter hostname, which we can do by adding an entry in /etc/hosts (this screenshot is pre-install)
+<img width="681" height="477" alt="image" src="https://github.com/user-attachments/assets/1a796092-4bb2-492b-a799-5fda6c192118" />
 <img width="629" height="163" alt="image" src="https://github.com/user-attachments/assets/aee6971c-526f-4d89-bfa0-d5072e6cea87" />
 
     * We need to create DNS records for vCenter (10.0.7.3), and ESXi (192.168.3.201) (already done)
@@ -200,6 +201,12 @@ Begin Installation
 * For deployment target
     * Input the ip for your EXSi host for the deployment target
     * then you input the username and password for that host (root and <!-- 1.Cyber.Local!! -->
+    * Accept Certificate and move on
+<img width="1033" height="738" alt="image" src="https://github.com/user-attachments/assets/a63dbd2a-07d9-4e80-b233-6ea9f9574b11" />
+
+* Set VM username and password
+    * VM Name: vCenter Server
+    * Pass: <!-- mang0BreaksRecords. -->
 
 ### Updating vCenter
 
