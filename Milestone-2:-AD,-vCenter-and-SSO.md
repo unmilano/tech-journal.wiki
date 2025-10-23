@@ -235,8 +235,40 @@ Begin Installation
 <img width="1003" height="645" alt="image" src="https://github.com/user-attachments/assets/d66dbdcd-4c7f-4141-a6e9-c5780d230f24" />
 <img width="1005" height="675" alt="image" src="https://github.com/user-attachments/assets/b1520011-7346-40db-8988-abe04940c1a9" />
 
-
 ### Updating vCenter
+
+* Access your vCenter management interface
+    * Go into a web browser, and type https://<vCenter_IP_or_Hostname>:5480, where the vCenter IP is your assigned vCenter ip (10.0.17.3)
+    * user is **administrator@vsphere.local**
+    * pass is <!-- 1.Cyber.Local!! -->
+<img width="617" height="541" alt="image" src="https://github.com/user-attachments/assets/ed486189-b6d9-492c-ba39-3d87b13651bd" />
+
+* head to update, stage and update (in my case, I didn't need it[?], when I checked for updates using check cdrom +url it gave a network error so i have no clue)
+    * update will take a long time 10~20 min avg
+    * After updating, you may see “no healthy upstream” for ~10 minutes when attempting to reconnect to the main vSphere and vCenter clients
+<img width="2241" height="391" alt="image" src="https://github.com/user-attachments/assets/babba257-9963-4c40-a325-9e29f07c7902" />
+
+* Create a new datacenter called SYS350 in the vsphere client, This will be in https://10.0.17.3 (no port)
+<img width="1122" height="555" alt="image" src="https://github.com/user-attachments/assets/a92118cc-9a93-42a9-955a-6d4eed6ba499" />
+
+* add the superX as the host to the new datacenter
+<img width="698" height="399" alt="image" src="https://github.com/user-attachments/assets/03cee404-d5b1-4012-9fd6-bb28129b0623" />
+
+    * login using credentials
+<img width="738" height="381" alt="image" src="https://github.com/user-attachments/assets/1bb2a5ea-be41-4966-92d8-4198236241fb" />
+
+
+
+Now get Deliverable 2!
+Deliverable 2.  Provide Screenshots that show:
+* Your current vCenter summary including version (your’s should show an 8.X version)
+
+<img width="1070" height="525" alt="image" src="https://github.com/user-attachments/assets/2623f6c6-f5ff-42f8-81b1-3244c3e80a78" />
+
+
+## SSO Integration
+
+
 
 ***
 
@@ -250,3 +282,5 @@ Begin Installation
 
 * When setting the password, the minimum requirements for the password is greater than default bad passwords (1234, password, etc)
 * forgot to set password for domain, helped resolve not being able to set a domain for another device.
+
+misc note :license for vSphere expires in 11 days, meaning that this all stops working on **Nov 2nd**
