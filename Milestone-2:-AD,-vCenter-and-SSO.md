@@ -170,7 +170,23 @@ _Deliverable 1.  SSH session from mgmt1 to yourname-adm@yourdomain@10.0.17.4.  W
 
 ### Installing vCenter
 
+* Before installing, make sure to do the following:
+    * mgmt01 should use the domain controller as a DNS server with anthony.local as the search domain
+<img width="655" height="545" alt="image" src="https://github.com/user-attachments/assets/f81a34ca-9e04-491d-87d5-568b9109f972" />
 
+    * nslookup should resolve the vcenter hostname, which we can do by adding an entry in /etc/hosts (this screenshot is pre-install)
+<img width="629" height="163" alt="image" src="https://github.com/user-attachments/assets/aee6971c-526f-4d89-bfa0-d5072e6cea87" />
+
+    * We need to create DNS records for vCenter (10.0.7.3), and ESXi (192.168.3.201) (already done)
+    * ESXI host should be sync'd to ntp.org
+        * Host->manage>time & date> NTP Server: pool.ntp.org
+        * Go to services, find NTP service, ensure it is started and set to start/stop with host
+<img width="942" height="544" alt="image" src="https://github.com/user-attachments/assets/92d67df6-d6b9-45be-b7c9-b5d86a802ec9" />
+<img width="796" height="453" alt="image" src="https://github.com/user-attachments/assets/07962903-12fc-4bc1-a6e7-bf10cc1a5989" />
+
+Begin Installation
+
+* 
 
 ### Updating vCenter
 
