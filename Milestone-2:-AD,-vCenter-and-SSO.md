@@ -161,14 +161,18 @@ let's begin!
 
 
 Get to that first deliverable!
-Deliverable 1.  SSH session from mgmt1 to yourname-adm@yourdomain@10.0.17.4.  With your session show the logged in user, their primary ad groups, and the A records for your primary zone similar to the screenshot below
+_Deliverable 1.  SSH session from mgmt1 to yourname-adm@yourdomain@10.0.17.4.  With your session show the logged in user, their primary ad groups, and the A records for your primary zone similar to the screenshot below_
 
 <img width="806" height="457" alt="image" src="https://github.com/user-attachments/assets/93b34b50-77ae-4338-993d-2553b8a784ed" />
 
 
 ## vCenter Installation
 
+### Installing vCenter
 
+
+
+### Updating vCenter
 
 ***
 
