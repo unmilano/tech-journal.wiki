@@ -207,6 +207,34 @@ Begin Installation
 * Set VM username and password
     * VM Name: vCenter Server
     * Pass: <!-- mang0BreaksRecords. -->
+<img width="1005" height="650" alt="image" src="https://github.com/user-attachments/assets/1e37d6b8-7490-4822-b456-a0314d2b2e0d" />
+
+* Set deployment size to **small**, not tiny, and set storage to default
+<img width="1000" height="642" alt="image" src="https://github.com/user-attachments/assets/6ff49def-324f-4a3d-8951-5575340afe5c" />
+
+* I selected the datastore that has all the VMs contained in it, and set the disk to **thin disk**.
+<img width="1012" height="702" alt="image" src="https://github.com/user-attachments/assets/aad82033-6218-4e57-9565-1dceee8c122e" />
+
+* Set networking information, don't forget to set network to internal, it is our lan manager
+<img width="991" height="648" alt="image" src="https://github.com/user-attachments/assets/09327bf4-6537-4af3-8b27-4308b3fffb24" />
+
+* Confirm settings and you should be good! Once the deployment is done move on two stage 2.
+<img width="972" height="477" alt="image" src="https://github.com/user-attachments/assets/7cd5e6d3-a045-4485-89ca-641a8abd69ce" />
+
+* In server configuration:
+    * synchronize time with ESXi host, and activate SSH access, both will be useful
+<img width="1008" height="656" alt="image" src="https://github.com/user-attachments/assets/9750def8-61a8-4b3d-87e0-45127c621b55" />
+
+* **SSO Configuration**
+    * **Domain Name: vsphere.local**
+    * **user: administrator**
+    * **password:** <--! 1.Cyber.Local!! -->
+<img width="1007" height="662" alt="image" src="https://github.com/user-attachments/assets/f496493a-f97c-42f6-abdd-e5c0a42262b2" />
+
+* Join CEIP (shouldn't matter) then complete!
+<img width="1003" height="645" alt="image" src="https://github.com/user-attachments/assets/d66dbdcd-4c7f-4141-a6e9-c5780d230f24" />
+<img width="1005" height="675" alt="image" src="https://github.com/user-attachments/assets/b1520011-7346-40db-8988-abe04940c1a9" />
+
 
 ### Updating vCenter
 
