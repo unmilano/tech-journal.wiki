@@ -21,3 +21,23 @@
     * vCenter local user: administrator@vsphere.local password: <!-- 1.Cyber.Local!! -->
  
 let's begin!
+
+## Adding DMZ and MGMT networks to host
+
+## Creating web01-anthony VM
+
+## Creating Backup01-anthony Server
+
+## Configuring Firewall Settings
+
+Deliverable 1: I. Record a video that shows the following:
+
+### Networks
+* Web01 has an IP on DMZ and can ping the Internet
+* Backup01 and MGMT01 have IPs on MGMT and can ping the Internet
+### Firewall settings
+* Use pings to show DMZ can't connect to LAN/MGMT servers
+* Use curl or browser to show MGMT can get to web01 webpage
+
+## Reflections
+
