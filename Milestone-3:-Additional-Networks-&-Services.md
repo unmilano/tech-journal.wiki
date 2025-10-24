@@ -24,11 +24,19 @@ let's begin!
 
 ## Adding DMZ and MGMT networks to host
 
+
+
 ## Creating web01-anthony VM
+
+
 
 ## Creating Backup01-anthony Server
 
+
+
 ## Configuring Firewall Settings
+
+
 
 Deliverable 1: I. Record a video that shows the following:
 
