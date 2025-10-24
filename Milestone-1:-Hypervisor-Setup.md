@@ -173,6 +173,9 @@ let's begin!
 <img width="1011" height="517" alt="pfsensec 3" src="https://github.com/user-attachments/assets/a693429f-b88d-4a63-bdf1-4eb5848e8660" />
 
 ***
+# Recreation of network diagram
+<img width="768" height="613" alt="image" src="https://github.com/user-attachments/assets/d4ce55cb-c1cf-4141-ac59-aef87b036e5f" />
+
 
 # General Reflection
 
