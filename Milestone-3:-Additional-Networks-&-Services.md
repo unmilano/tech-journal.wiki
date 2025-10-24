@@ -17,6 +17,7 @@
     * MGMT user: **champuser** password: <!-- password -->
     * Domain Admin user: **admin** password: <!-- mang0BreaksRecords. -->
          * Domain User: **deployer** password: <!-- 1.Cyber.Local!! -->
-
-
+         * Domain Admin: **anthony-adm** password: <!-- mang0BreaksRecords. -->
+    * vCenter local user: administrator@vsphere.local password: <!-- 1.Cyber.Local!! -->
+ 
 let's begin!
