@@ -45,11 +45,22 @@ Adding subnets/network addresses, and assigning IPs to new interfaces
 Same process as making other vms
 * define name and OS of VM
 <img width="661" height="274" alt="image" src="https://github.com/user-attachments/assets/62f44e22-0ec4-4b0f-9cc3-542862e8b510" />
+
 * place in datastore where all vms go (in our case, datastore 2)
 <img width="673" height="169" alt="image" src="https://github.com/user-attachments/assets/12d52e1d-91eb-4101-ae0b-f2b2f66d659f" />
 
+* Set hardware settings to same/similar settings to mgmt01 (THIN PROVISIONED)
+<img width="662" height="458" alt="image" src="https://github.com/user-attachments/assets/0845ac04-eb0d-4aea-b002-1e332e4f9cd2" />
+
+### Configuration
+
+
 
 ## Creating Backup01-anthony Server
+
+
+
+### Configuration
 
 
 
