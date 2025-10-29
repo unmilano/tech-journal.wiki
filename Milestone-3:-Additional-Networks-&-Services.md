@@ -69,3 +69,4 @@ Deliverable 1: I. Record a video that shows the following:
 
 ## Things I messed up
 * When configuring network, accidentally assigned freeman network, and 350-internal to eachother instead of the right spot (resolved, use mac addresses, not vmx# to define the network interface.
+<img width="489" height="555" alt="image" src="https://github.com/user-attachments/assets/ce68c33e-a05f-4ba6-a66a-6d4d8d813746" />
