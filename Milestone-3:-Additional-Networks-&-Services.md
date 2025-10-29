@@ -38,7 +38,8 @@ Adding subnets/network addresses, and assigning IPs to new interfaces
 
 * DMZ -> 10.0.18.0/24 subnet
 * MGMT -> 10.0.19.0/24 subnet
-<img width="815" height="508" alt="image" src="https://github.com/user-attachments/assets/963ee76f-366f-4a78-95b7-4823634cbf6b" />
+<img width="800" height="466" alt="image" src="https://github.com/user-attachments/assets/9c178d68-6418-4f02-8573-3943c59fb8df" />
+
 
 
 ## Creating web01-anthony VM
