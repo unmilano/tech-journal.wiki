@@ -34,7 +34,8 @@ Connecting new adapters to networks:
 Adding subnets/network addresses, and assigning IPs to new interfaces
 
 * in pfsense machine, assign the network to the network adapter in the VM's settings
-* 
+* DMZ -> 10.0.18.0/24 subnet
+* MGMT -> 10.0.19.0/24 subnet
 
 ## Creating web01-anthony VM
 
