@@ -86,7 +86,11 @@ In **dc1-anthony**
 We are now good to install!
 <img width="862" height="566" alt="image" src="https://github.com/user-attachments/assets/dbf66116-9993-45c2-8fbf-ddd668a2d757" />
 
-* Assign
+### IP and web page
+
+* Configure Network Settings
+    * 
+
 ## Creating Backup01-anthony Server
 
 * define name and OS of VM
