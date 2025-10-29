@@ -27,7 +27,7 @@ let's begin!
 Connecting new adapters to networks:
 * In exsi, go to networking, then port groups, then add
     * add two port groups, 350-mgmt, and 350-dmz
-    * Connect to 350-internal vswitch
+    * create two vswitches for each group
 <img width="1018" height="390" alt="image" src="https://github.com/user-attachments/assets/c061a5c0-90f0-48f5-af0d-8f6de910fc76" />
 
 
