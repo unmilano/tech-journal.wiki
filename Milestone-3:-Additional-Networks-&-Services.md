@@ -71,6 +71,22 @@ Same process as making other vms
     * user: **anthony** password: <!-- password -->
 <img width="645" height="352" alt="image" src="https://github.com/user-attachments/assets/647fe65d-e12e-4eaf-9cd7-c3a05da4897c" />
 
+In **dc1-anthony**
+
+* add reverse and forward lookup zone for the machine
+* go to server manager, tools, then DNS
+    * primary zone, domain controllers in domain,  IPv4 lookup zone, 10.0.18 network id, allow only secure dynamic updates
+* add reverse lookup zones first
+<img width="805" height="397" alt="image" src="https://github.com/user-attachments/assets/c887cc79-d0b4-4458-bcce-6592d410df09" />
+
+* then forward lookup zones
+<img width="789" height="391" alt="image" src="https://github.com/user-attachments/assets/8a0d7f4d-8181-4ae5-a804-efa8c427f5d6" />
+
+
+We are now good to install!
+<img width="862" height="566" alt="image" src="https://github.com/user-attachments/assets/dbf66116-9993-45c2-8fbf-ddd668a2d757" />
+
+* Assign
 ## Creating Backup01-anthony Server
 
 * define name and OS of VM
