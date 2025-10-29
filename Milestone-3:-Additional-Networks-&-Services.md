@@ -27,10 +27,14 @@ let's begin!
 Connecting new adapters to networks:
 * In exsi, go to networking, then port groups, then add
     * add two port groups, 350-mgmt, and 350-dmz
-    * create two vswitches for each group
-<img width="1018" height="390" alt="image" src="https://github.com/user-attachments/assets/c061a5c0-90f0-48f5-af0d-8f6de910fc76" />
+    * create a vswitch for each group **(DO NOT DISABLE INTERFACES)**
+    * MGMT is vmnic3, DMZ is vmnic2
+<img width="996" height="226" alt="image" src="https://github.com/user-attachments/assets/41ab103c-7426-469a-9f58-d380a5a6af3c" />
 
+Adding subnets/network addresses, and assigning IPs to new interfaces
 
+* in pfsense machine, assign the network to the network adapter in the VM's settings
+* 
 
 ## Creating web01-anthony VM
 
