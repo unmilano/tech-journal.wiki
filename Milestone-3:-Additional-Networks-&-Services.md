@@ -54,10 +54,35 @@ Same process as making other vms
 
 ### Configuration
 
+* click install ubuntu
+<img width="806" height="574" alt="image" src="https://github.com/user-attachments/assets/30f303ab-bd86-4ab2-b78b-fa6b5544853c" />
 
+* then English keyboard (ideally US in our case)
+<img width="770" height="551" alt="image" src="https://github.com/user-attachments/assets/982743fb-f0ff-4e1f-a26a-e7c042c26f63" />
+
+* normal installation
+<img width="972" height="499" alt="image" src="https://github.com/user-attachments/assets/75ae2d20-73bf-40ed-9dcd-8d714b30a09e" />
+
+* Erase disk!
+<img width="675" height="201" alt="image" src="https://github.com/user-attachments/assets/7fd53de8-5a47-4242-b21c-54e37ae78544" />
+
+* New york timezone, hostname and user credentials
+    * hostname: web01-anthony
+    * user: **anthony** password: <!-- password -->
+<img width="645" height="352" alt="image" src="https://github.com/user-attachments/assets/647fe65d-e12e-4eaf-9cd7-c3a05da4897c" />
 
 ## Creating Backup01-anthony Server
 
+* define name and OS of VM
+<img width="679" height="251" alt="image" src="https://github.com/user-attachments/assets/543ab82f-1db9-4d81-baab-5f9b8ece045f" />
+
+
+* place in datastore where all vms go (in our case, datastore 2)
+<img width="688" height="177" alt="image" src="https://github.com/user-attachments/assets/377c0aac-e105-4679-aa93-4641c58a7352" />
+
+
+* Set hardware settings to same/similar settings to mgmt01 (THIN PROVISIONED)
+<img width="661" height="431" alt="image" src="https://github.com/user-attachments/assets/4fe3a2bc-d403-4ba0-80eb-1088c90109b7" />
 
 
 ### Configuration
