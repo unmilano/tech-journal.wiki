@@ -89,7 +89,14 @@ We are now good to install!
 ### IP and web page
 
 * Configure Network Settings
-    * 
+    * IP: 10.0.18.1/24
+    * GW: 10.0.18.2
+    * DNS: 10.0.17.4, 8.8.8.8
+    * Domain: anthony.local
+<img width="754" height="655" alt="image" src="https://github.com/user-attachments/assets/cd5eda5b-6b1c-4ddd-aa7a-bb2a32ae6641" />
+
+* installing webserver
+    * type in sudo apt-get upgrade || sudo apt-get install nginx
 
 ## Creating Backup01-anthony Server
 
@@ -107,7 +114,11 @@ We are now good to install!
 
 ### Configuration
 
-
+* Configure Network Settings
+    * IP: 10.0.19.1/24
+    * GW: 10.0.19.2
+    * DNS: 10.0.17.4, 8.8.8.8
+    * Domain: anthony.local
 
 ## Configuring Firewall Settings
 
@@ -129,3 +140,5 @@ Deliverable 1: I. Record a video that shows the following:
 ## Things I messed up
 * When configuring network, accidentally assigned freeman network, and 350-internal to eachother instead of the right spot (resolved, use mac addresses, not vmx# to define the network interface.
 <img width="489" height="555" alt="image" src="https://github.com/user-attachments/assets/ce68c33e-a05f-4ba6-a66a-6d4d8d813746" />
+
+* Rule 99 Action Accept All accepts all connections (keep this in mind for the future)
