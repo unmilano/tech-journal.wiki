@@ -114,11 +114,42 @@ We are now good to install!
 
 ### Configuration
 
+* click install ubuntu
+<img width="806" height="574" alt="image" src="https://github.com/user-attachments/assets/30f303ab-bd86-4ab2-b78b-fa6b5544853c" />
+
+* then English keyboard (ideally US in our case)
+<img width="770" height="551" alt="image" src="https://github.com/user-attachments/assets/982743fb-f0ff-4e1f-a26a-e7c042c26f63" />
+
+* normal installation
+<img width="972" height="499" alt="image" src="https://github.com/user-attachments/assets/75ae2d20-73bf-40ed-9dcd-8d714b30a09e" />
+
+* Erase disk!
+<img width="675" height="201" alt="image" src="https://github.com/user-attachments/assets/7fd53de8-5a47-4242-b21c-54e37ae78544" />
+
+* New york timezone, hostname and user credentials
+    * hostname: backup01-anthony
+    * user: **anthony** password: <!-- password -->
+<img width="745" height="433" alt="image" src="https://github.com/user-attachments/assets/54fda2ef-f381-4963-bcbe-28730ea5987a" />
+
 * Configure Network Settings
     * IP: 10.0.19.1/24
     * GW: 10.0.19.2
     * DNS: 10.0.17.4, 8.8.8.8
     * Domain: anthony.local
+<img width="789" height="678" alt="image" src="https://github.com/user-attachments/assets/d5c32f33-dc2b-4d9b-8b7d-7f15a7b2ac8c" />
+
+
+In **dc1-anthony**
+
+* add reverse and forward lookup zone for the machine
+* go to server manager, tools, then DNS
+    * primary zone, domain controllers in domain,  IPv4 lookup zone, 10.0.18 network id, allow only secure dynamic updates
+* add reverse lookup zones first
+<img width="806" height="381" alt="image" src="https://github.com/user-attachments/assets/2b65d026-4b40-42e3-9120-2feaec3ebb31" />
+
+* then forward lookup zones
+<img width="824" height="384" alt="image" src="https://github.com/user-attachments/assets/977c70ca-2629-4e07-829c-a8ee0987b219" />
+
 
 ## Configuring Firewall Settings
 
@@ -127,13 +158,17 @@ We are now good to install!
 Deliverable 1: I. Record a video that shows the following:
 
 ### Networks
-* Web01 has an IP on DMZ and can ping the Internet
-* Backup01 and MGMT01 have IPs on MGMT and can ping the Internet
+* Web01 has an IP on DMZ and can ping the Internet (good)
+* Backup01 and MGMT01 have IPs on MGMT and can ping the Internet (good)
 ### Firewall settings
-* Use pings to show DMZ can't connect to LAN/MGMT servers
+* Use pings to show DMZ can't connect to LAN/MGMT servers (good)
 * Use curl or browser to show MGMT can get to web01 webpage
 
+
+
 ## Reflections
+
+
 
 ***
 
@@ -141,4 +176,4 @@ Deliverable 1: I. Record a video that shows the following:
 * When configuring network, accidentally assigned freeman network, and 350-internal to eachother instead of the right spot (resolved, use mac addresses, not vmx# to define the network interface.
 <img width="489" height="555" alt="image" src="https://github.com/user-attachments/assets/ce68c33e-a05f-4ba6-a66a-6d4d8d813746" />
 
-* Rule 99 Action Accept All accepts all connections (keep this in mind for the future)
+* Rule 99 Action Accept All accepts all connections (keep this in mind for the future, to allow a machine to allow all connections during configurations)
