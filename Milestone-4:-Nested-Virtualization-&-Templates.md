@@ -1,6 +1,6 @@
 # Milestone 3: Additional Networks & Services
 
-### Goal: Build out more of our lab to give depth and infrastructure.
+### Goal: Learn and apply concepts and configurations of Nested Virtualization & Templates in our own lab.
 
 
 ***
