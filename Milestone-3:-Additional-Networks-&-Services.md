@@ -204,7 +204,7 @@ Deliverable 1: I. Record a video that shows the following:
 * Use pings to show DMZ can't connect to LAN/MGMT servers (good)
 * Use curl or browser to show MGMT can get to web01 webpage
 
-
+https://github.com/user-attachments/assets/6639d9d7-4c31-40e9-a204-e75dfb040379
 
 ## Reflections
 
