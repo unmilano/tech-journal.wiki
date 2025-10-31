@@ -98,6 +98,23 @@ We are now good to install!
 * installing webserver
     * type in sudo apt-get upgrade || sudo apt-get install nginx
 
+turn on nginx and turn it on during startup
+ * **sudo systemctl start nginx**
+ * **sudo systemctl enable nginx**
+    * verify with **sudo systemctl status nginx**
+
+make sure the firewall works with connections relating to nginx
+* **sudo ufw allow 'Nginx HTTP'**
+
+Create a place to store the website on the machine, then create html file (populate!)
+* **sudo mkdir -p /var/www/mywebsite/html**
+* **sudo nano /var/www/mywebsite/html/index.html**
+    * what my index.html file looks like:
+<img width="367" height="349" alt="image" src="https://github.com/user-attachments/assets/742c3f07-b9eb-4334-9f0d-f923dd45531f" />
+
+
+
+
 ## Creating Backup01-anthony Server
 
 * define name and OS of VM
