@@ -95,8 +95,10 @@ We are now good to install!
     * Domain: anthony.local
 <img width="754" height="655" alt="image" src="https://github.com/user-attachments/assets/cd5eda5b-6b1c-4ddd-aa7a-bb2a32ae6641" />
 
-* installing webserver
-    * type in sudo apt-get upgrade || sudo apt-get install nginx
+### installing webserver
+
+nginx install   
+ * type in sudo apt-get upgrade || sudo apt-get install nginx
 
 turn on nginx and turn it on during startup
  * **sudo systemctl start nginx**
@@ -112,7 +114,23 @@ Create a place to store the website on the machine, then create html file (popul
     * what my index.html file looks like:
 <img width="367" height="349" alt="image" src="https://github.com/user-attachments/assets/742c3f07-b9eb-4334-9f0d-f923dd45531f" />
 
+**Configuring Nginx to display the website**
+create a server block
+* **sudo nano /etc/nginx/sites-available/mywebsite**
+    * this will be our configuration
+<img width="761" height="411" alt="image" src="https://github.com/user-attachments/assets/2915057f-5575-47dc-a303-d021d21607d4" />
 
+enable server block
+* **sudo ln -s /etc/nginx/sites-available/mywebsite /etc/nginx/sites-enabled/**
+
+test config
+* **sudo nginx -t**
+<img width="729" height="87" alt="image" src="https://github.com/user-attachments/assets/818fb5ab-02e8-4cea-9916-6fca061a7be8" />
+
+restart and check on any other interface!
+* **sudo systemctl restart nginx**
+
+<img width="1221" height="362" alt="image" src="https://github.com/user-attachments/assets/219d9825-d3f0-4c97-b0a4-67fb32eb0261" />
 
 
 ## Creating Backup01-anthony Server
@@ -168,8 +186,13 @@ In **dc1-anthony**
 <img width="824" height="384" alt="image" src="https://github.com/user-attachments/assets/977c70ca-2629-4e07-829c-a8ee0987b219" />
 
 
-## Configuring Firewall Settings
+## Configuring Firewall Settings (UPDATE LATER)
 
+make the settings look like this in pfsense
+
+<img width="908" height="441" alt="image" src="https://github.com/user-attachments/assets/b75f2d48-1ff8-416e-9f07-21a24843d9f5" />
+
+<img width="900" height="266" alt="image" src="https://github.com/user-attachments/assets/2233c743-c0a5-4834-bd7b-1aab3d1f676e" />
 
 
 Deliverable 1: I. Record a video that shows the following:
@@ -185,7 +208,7 @@ Deliverable 1: I. Record a video that shows the following:
 
 ## Reflections
 
-
+Only issues was learning how to configure nginx, and learning how to rules interface works in the pfsense webconfigurator. Very smoove sailing during this lab.
 
 ***
 
