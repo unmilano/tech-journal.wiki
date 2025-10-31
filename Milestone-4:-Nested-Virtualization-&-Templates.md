@@ -46,3 +46,9 @@ let's begin!
 ### Create New VM from Template
 
 ## Create 2nd New VM -> Template -> Cloned VM
+
+***
+
+## Reflections
+
+## Misc
