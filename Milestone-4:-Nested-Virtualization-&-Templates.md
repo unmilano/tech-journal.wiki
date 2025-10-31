@@ -8,7 +8,7 @@
 # Prerequisites
 
 * Complete Lab 3.
-* Create Snapshots of all VMs for a safety net for this milestone (we do not want to do milestone 2 again)
+* Create Snapshots of all VMs for a safety net for this milestone (we do not want to do milestone 3 again)
 * Relevant Resources to Remember:
     * [SYS350 Network Assignments](https://docs.google.com/spreadsheets/d/1k7VWVWzJVGOepuEVMNOV_6CoB2tBt4fOKAb3C6KyGyQ/edit?gid=0#gid=0)
     * SuperMicro **main** IP: **192.168.3.151**
@@ -20,3 +20,9 @@
          * Domain Admin: **anthony-adm** password: <!-- mang0BreaksRecords. -->
     * vCenter local user: administrator@vsphere.local password: <!-- 1.Cyber.Local!! -->
     * BACKUP/WEB user: **anthony** password: <!-- password -->
+
+let's begin!
+
+## Lorem
+
+ipsum onj the bashasjda asd:
