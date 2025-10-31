@@ -23,6 +23,26 @@
 
 let's begin!
 
-## Lorem
+# Nested Virtualization
 
-ipsum onj the bashasjda asd:
+## DNS Entries on Domain Controller
+
+## ESXi Auto-Start
+
+## ESXi Virtual Applicances
+
+### Adding Nested 1, 2, and 3 to sys350 Datacenter
+
+# Templates
+
+## Configure DHCP on AD or pfSense
+
+## Create new VM for templating
+
+### Create the VM we’ll be using to make into a template in your vCenter (not on the nested ESXi VMs for this, more on those later)
+
+## Conversion of VM to template
+
+### Create New VM from Template
+
+## Create 2nd New VM -> Template -> Cloned VM
