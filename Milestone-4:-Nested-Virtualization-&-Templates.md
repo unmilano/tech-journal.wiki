@@ -1,4 +1,4 @@
-# Milestone 3: Additional Networks & Services
+# Milestone 4: Nested Virtualization & Templates
 
 ### Goal: Learn and apply concepts and configurations of Nested Virtualization & Templates in our own lab.
 
