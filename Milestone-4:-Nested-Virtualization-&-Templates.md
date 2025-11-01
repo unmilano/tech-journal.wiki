@@ -198,11 +198,38 @@ Similar process as before, but all on vCenter Server
 <img width="729" height="333" alt="image" src="https://github.com/user-attachments/assets/96cacfa4-38a9-44e6-919f-4f2ab0aa449e" />
 
 * did sudo apt update, also sudo apt upgrade
+* installed vmware tools
+    * did **sudo apt install open-vm-tools**
 
+* Left machine powered down, and set CD to host device
+<img width="795" height="696" alt="image" src="https://github.com/user-attachments/assets/dbf44bed-1b0d-4ae1-882b-f2feae2f5fc5" />
+
+*Took a snapshot called base!
 
 ## Conversion of VM to template
 
+* in vCenter Server, go into the VMs and Templates view
+<img width="808" height="414" alt="image" src="https://github.com/user-attachments/assets/7cad1c1d-3424-40d2-8b46-ff1841a2621f" />
+
+* Right-click the VM and select Template > convert to Template
+<img width="683" height="137" alt="image" src="https://github.com/user-attachments/assets/f57e2717-0632-405e-985b-e02f5e96dd34" />
+
+* now that the VM has a new logo, we have a template we can use!
+<img width="259" height="238" alt="image" src="https://github.com/user-attachments/assets/4fbf85ef-349d-4bc9-8b43-554db473b05c" />
+
 ### Create New VM from Template
+
+* Go into shortcuts and find VM Customizations Specifications, then create a new spec called ubuntu Specification
+    * Enter Computer name in Clone/Deploy Wizard, domain -> anthony.local
+    * US area, Eastern location, clock set to UTC
+    * no customization script
+    * custom network config, prompt user
+    * DNS IP is 10.0.17.4, DNS Search path is anthony.local
+<img width="776" height="283" alt="image" src="https://github.com/user-attachments/assets/1a0fbb2b-b54e-4274-90e3-87a3b5bc8daa" />
+<img width="1160" height="505" alt="image" src="https://github.com/user-attachments/assets/21e4c52c-064e-4abe-b360-6dd1b09fe85f" />
+<img width="1121" height="596" alt="image" src="https://github.com/user-attachments/assets/22950a2f-aece-4f2f-b670-53a2a5b304e1" />
+<img width="1119" height="585" alt="image" src="https://github.com/user-attachments/assets/d5202399-6f83-427e-923f-c6c7e5c3b8fe" />
+<img width="1072" height="424" alt="image" src="https://github.com/user-attachments/assets/88597050-559e-4b63-8aaf-a5cee9be682f" />
 
 ## Create 2nd New VM -> Template -> Cloned VM
 
