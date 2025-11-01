@@ -36,6 +36,9 @@ Create DNS and PTR Records for the following systems
 <img width="920" height="485" alt="image" src="https://github.com/user-attachments/assets/cc072c2a-2594-436a-ab9a-8ebb8c0d3e49" />
 <img width="917" height="494" alt="image" src="https://github.com/user-attachments/assets/9f87637f-a9c5-49e6-a252-e2d4a256b823" />
 
+Deliverable 1. Provide a screenshot showing the A records for nested 1-3 similar to the one below.
+<img width="907" height="432" alt="image" src="https://github.com/user-attachments/assets/4498f53b-24d4-49f9-a0a9-b293280dd98e" />
+
 
 ## ESXi Auto-Start
 
