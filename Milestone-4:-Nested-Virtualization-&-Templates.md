@@ -281,6 +281,10 @@ Deliverable 3.  Find the Cloning Task in the vCenter Task Console and provide a 
     * same business as other one
 <img width="941" height="625" alt="image" src="https://github.com/user-attachments/assets/58e4a67b-46c7-4c91-bf21-bc13bd3921e6" />
 
+Deliverable 4.  Create another VM and Custom specification for Rocky 8.  
+Deploy the template with a custom IP address.  Provide a screenshot of both the cloning task as seen in Deliverable 3.  As well as a screenshot of the VMs powered on IP address that should match the one entered during New VM Creation.
+
+
 ***
 
 ## Reflections
@@ -293,3 +297,6 @@ This lab was hard. I was in the dark on pratically everything and google gemini 
     * installed remote services on Windows Server
     * created firewall rules to allow DHCP relay on
     * created two scopes for dhcp, one for internal (17.101-17.150) and mgmt (19.10-19.50)
+
+* messed up kali linux i think during the install i deleted something very important, had to reinstall VM
+    * next time dont choose installer in boot just choose live 
