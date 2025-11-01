@@ -171,6 +171,29 @@ Deliverable 2.  Provide a screenshot that shows your 4 hypervisors (the nested o
 ### Create the VM we’ll be using to make into a template in your vCenter (not on the nested ESXi VMs for this, more on those later)
 Similar process as before, but all on vCenter Server
 
+* Like earlier, we will have to download the file on mgmt, then upload it to the vcenter server.
+<img width="1258" height="418" alt="image" src="https://github.com/user-attachments/assets/4f432943-4899-4e7b-bac3-195345701301" />
+
+* Then, right-click your super (super1.anthony.local in my case) and create a virtual machine
+<img width="482" height="302" alt="image" src="https://github.com/user-attachments/assets/e0fa1eac-b992-49ce-be10-448f18de7c70" />
+
+* The process to build is just the same as usual, just a couple of things to clarify during install:
+    * VMName: UbuntuTemplateBase
+    * Location: Super1.anthony.local
+    * stored in datastore2
+    * compatible with ESXi 8.0 and later
+    * guest OS: ubuntu linux 64 bit
+    * hardware: everything as shown (thin provisoned)
+<img width="796" height="557" alt="image" src="https://github.com/user-attachments/assets/bcf656cf-36d3-4af1-8f8a-5504db32e530" />
+
+* Attach iso to CD setting before boot, and install ubuntu!
+    * defaults all the way through
+    * credentials user: **deployer** password: <!-- password-->
+        * give admin perms to deployer
+    * hostname template-anthony
+<img width="1137" height="759" alt="image" src="https://github.com/user-attachments/assets/6716e429-c06e-40b6-9daf-caba23c76a00" />
+<img width="765" height="609" alt="image" src="https://github.com/user-attachments/assets/d7d98dbe-185d-47ab-a22a-7374fd3c90c3" />
+
 
 ## Conversion of VM to template
 
