@@ -41,7 +41,7 @@ Deliverable 1. Provide a screenshot showing the A records for nested 1-3 similar
 
 
 ## ESXi Auto-Start
-
+Using the 
 ## ESXi Virtual Applicances
 
 ### Adding Nested 1, 2, and 3 to sys350 Datacenter
