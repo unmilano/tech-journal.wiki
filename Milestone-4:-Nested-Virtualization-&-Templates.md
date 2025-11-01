@@ -267,10 +267,24 @@ Deliverable 3.  Find the Cloning Task in the vCenter Task Console and provide a 
 
 ## Create 2nd New VM -> Template -> Cloned VM
 
+* Create a rocky VM
+    * same business, install iso on mgmt, install in vcenter server
+    * thinly provisoned!!
+    * user: deployer password: <!-- password -->
+         * must be admin
+    * install vm-tools and perl
+    * at the very end power down, create base snapshot, prepare for conversion
+<img width="654" height="557" alt="image" src="https://github.com/user-attachments/assets/1afec845-e783-49d7-95b1-a76c82293d1b" />
+
+* Conversion
+    * create kali specficiation
+    * same business as other one
+<img width="941" height="625" alt="image" src="https://github.com/user-attachments/assets/58e4a67b-46c7-4c91-bf21-bc13bd3921e6" />
+
 ***
 
 ## Reflections
-
+This lab was hard. I was in the dark on pratically everything and google gemini (from Furkan's advice) was a great addition to my troubleshooting! Definitely a long lab to deal with.
 ## Misc
 * forgot to run as administrator using powershell, caused this issue
 <img width="1033" height="313" alt="image" src="https://github.com/user-attachments/assets/f5cfb078-9ffc-474b-868b-e6ff3387c2b6" />
