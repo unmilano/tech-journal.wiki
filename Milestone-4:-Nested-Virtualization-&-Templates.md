@@ -74,7 +74,7 @@ Deploying OVF Template
 <img width="1129" height="519" alt="image" src="https://github.com/user-attachments/assets/46b0ee14-3321-4aa9-889d-df3ca81d1eb1" />
 
 * Network Config should look like this, do two more times for nested 2 and 3, only changing IP to match dns records we just created
-    * New root user for all nested machines user: **root** password: <!-- mang0BreaksRecords. -->
+    * New root user for all nested machines user: **root** password: <!-- VMware1! -->
 <img width="804" height="518" alt="image" src="https://github.com/user-attachments/assets/24d43a56-8dc4-444d-877c-0fc9184aa7bc" />
 
 * Change the vSwitch settings for 350-internal to allow for promiscuous mode and forged transmits to be overridden and accepted.
