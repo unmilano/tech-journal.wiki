@@ -83,6 +83,25 @@ Deploying OVF Template
 
 ### Adding Nested 1, 2, and 3 to sys350 Datacenter
 
+* After installing the hypervisors, configure network information (use content created when making machine)
+* To add hypervisors to datacenter:
+    * Right click sys-350, then click add host
+<img width="440" height="170" alt="image" src="https://github.com/user-attachments/assets/8787ee67-e16f-4e8e-ab56-38e353fda374" />
+
+* declare hostname
+<img width="1115" height="542" alt="image" src="https://github.com/user-attachments/assets/968078cf-32d7-4c3f-8d94-e50d91b5ee00" />
+
+* log in using root creditials, then verify certificate
+<img width="1117" height="545" alt="image" src="https://github.com/user-attachments/assets/f0d8d855-82e6-48ed-94b5-57db347c86b6" />
+
+* go through defaults and you'll be good to go!
+<img width="1092" height="536" alt="image" src="https://github.com/user-attachments/assets/38d0f805-7be5-45b5-b3ad-bd744dd9ec49" />
+
+
+Deliverable 2.  Provide a screenshot that shows your 4 hypervisors (the nested ones are virtual)
+
+
+
 # Templates
 
 ## Configure DHCP on AD or pfSense
