@@ -25,7 +25,17 @@ let's begin!
 
 # Nested Virtualization
 
+Create DNS and PTR records for the following systems
+
+
 ## DNS Entries on Domain Controller
+Create DNS and PTR Records for the following systems
+* nested1: 10.0.17.20
+* nested2: 10.0.17.30
+* nested3: 10.0.17.40
+<img width="920" height="485" alt="image" src="https://github.com/user-attachments/assets/cc072c2a-2594-436a-ab9a-8ebb8c0d3e49" />
+<img width="917" height="494" alt="image" src="https://github.com/user-attachments/assets/9f87637f-a9c5-49e6-a252-e2d4a256b823" />
+
 
 ## ESXi Auto-Start
 
@@ -52,3 +62,5 @@ let's begin!
 ## Reflections
 
 ## Misc
+* forgot to run as administrator using powershell, caused this issue
+<img width="1033" height="313" alt="image" src="https://github.com/user-attachments/assets/f5cfb078-9ffc-474b-868b-e6ff3387c2b6" />
