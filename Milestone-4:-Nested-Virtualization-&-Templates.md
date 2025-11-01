@@ -194,6 +194,11 @@ Similar process as before, but all on vCenter Server
 <img width="1137" height="759" alt="image" src="https://github.com/user-attachments/assets/6716e429-c06e-40b6-9daf-caba23c76a00" />
 <img width="765" height="609" alt="image" src="https://github.com/user-attachments/assets/d7d98dbe-185d-47ab-a22a-7374fd3c90c3" />
 
+* VM gets DHCP IP
+<img width="729" height="333" alt="image" src="https://github.com/user-attachments/assets/96cacfa4-38a9-44e6-919f-4f2ab0aa449e" />
+
+* did sudo apt update, also sudo apt upgrade
+
 
 ## Conversion of VM to template
 
@@ -208,3 +213,8 @@ Similar process as before, but all on vCenter Server
 ## Misc
 * forgot to run as administrator using powershell, caused this issue
 <img width="1033" height="313" alt="image" src="https://github.com/user-attachments/assets/f5cfb078-9ffc-474b-868b-e6ff3387c2b6" />
+
+* had to do a separate setup for DHCP and added rules in pfSense just to make the correct adjustments
+    * installed remote services on Windows Server
+    * created firewall rules to allow DHCP relay on
+    * created two scopes for dhcp, one for internal (17.101-17.150) and mgmt (19.10-19.50)
