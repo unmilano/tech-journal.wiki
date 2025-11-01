@@ -194,6 +194,8 @@ Similar process as before, but all on vCenter Server
 <img width="1137" height="759" alt="image" src="https://github.com/user-attachments/assets/6716e429-c06e-40b6-9daf-caba23c76a00" />
 <img width="765" height="609" alt="image" src="https://github.com/user-attachments/assets/d7d98dbe-185d-47ab-a22a-7374fd3c90c3" />
 
+## Creation of VM to template
+
 * VM gets DHCP IP
 <img width="729" height="333" alt="image" src="https://github.com/user-attachments/assets/96cacfa4-38a9-44e6-919f-4f2ab0aa449e" />
 
@@ -217,8 +219,6 @@ Similar process as before, but all on vCenter Server
 * now that the VM has a new logo, we have a template we can use!
 <img width="259" height="238" alt="image" src="https://github.com/user-attachments/assets/4fbf85ef-349d-4bc9-8b43-554db473b05c" />
 
-### Create New VM from Template
-
 * Go into shortcuts and find VM Customizations Specifications, then create a new spec called ubuntu Specification
     * Enter Computer name in Clone/Deploy Wizard, domain -> anthony.local
     * US area, Eastern location, clock set to UTC
@@ -230,6 +230,40 @@ Similar process as before, but all on vCenter Server
 <img width="1121" height="596" alt="image" src="https://github.com/user-attachments/assets/22950a2f-aece-4f2f-b670-53a2a5b304e1" />
 <img width="1119" height="585" alt="image" src="https://github.com/user-attachments/assets/d5202399-6f83-427e-923f-c6c7e5c3b8fe" />
 <img width="1072" height="424" alt="image" src="https://github.com/user-attachments/assets/88597050-559e-4b63-8aaf-a5cee9be682f" />
+<img width="1110" height="566" alt="image" src="https://github.com/user-attachments/assets/6d8cb10d-e975-4448-add3-fee5619dfd98" />
+
+* complete!
+<img width="603" height="480" alt="image" src="https://github.com/user-attachments/assets/26e21e2f-66be-4fa9-9cf5-3dd77b5ad97c" />
+
+## Create New VM from Template
+
+* Right click the template and select New VM from this template
+<img width="525" height="324" alt="image" src="https://github.com/user-attachments/assets/9114be48-64e3-4630-8233-ca0384432fa1" />
+
+* assign a name and where it goes
+<img width="1123" height="256" alt="image" src="https://github.com/user-attachments/assets/3810b497-3b0c-4093-98a0-8e5377b8d32e" />
+
+* assign to super.1
+<img width="1116" height="471" alt="image" src="https://github.com/user-attachments/assets/ea11565a-124d-485e-bd1a-1f8cec909f4e" />
+
+* assign to datastore 2
+<img width="1102" height="445" alt="image" src="https://github.com/user-attachments/assets/a207dc2d-d370-48cb-9b31-a7faafd1e185" />
+
+* select customize OS and power on VM after creation
+<img width="705" height="392" alt="image" src="https://github.com/user-attachments/assets/28a5ab57-f329-4f7a-880c-f8263d7948d2" />
+
+* select specification
+<img width="1109" height="382" alt="image" src="https://github.com/user-attachments/assets/5205b489-e260-4550-9191-be71dc11c66a" />
+
+* Setup a name and networking info
+<img width="1108" height="559" alt="image" src="https://github.com/user-attachments/assets/30e05c8e-23ca-4c4f-bb6a-5b910ccff0b4" />
+
+* complete!
+<img width="836" height="490" alt="image" src="https://github.com/user-attachments/assets/a0bfb76e-24e6-4f62-8de7-0696799e37fc" />
+
+Deliverable 3.  Find the Cloning Task in the vCenter Task Console and provide a screenshot of the successful deployment similar to the one below.
+<img width="725" height="480" alt="image" src="https://github.com/user-attachments/assets/e95d4d02-81e0-4554-b442-4bfc941ee54c" />
+
 
 ## Create 2nd New VM -> Template -> Cloned VM
 
