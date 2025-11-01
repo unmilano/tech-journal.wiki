@@ -100,11 +100,13 @@ Deploying OVF Template
 
 Deliverable 2.  Provide a screenshot that shows your 4 hypervisors (the nested ones are virtual)
 
-
+<img width="372" height="208" alt="image" src="https://github.com/user-attachments/assets/e326899a-21df-4bc6-b44f-95413b9943b3" />
 
 # Templates
 
 ## Configure DHCP on AD or pfSense
+
+
 
 ## Create new VM for templating
 
