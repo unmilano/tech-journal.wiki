@@ -25,9 +25,6 @@ let's begin!
 
 # Nested Virtualization
 
-Create DNS and PTR records for the following systems
-
-
 ## DNS Entries on Domain Controller
 Create DNS and PTR Records for the following systems
 * nested1: 10.0.17.20
@@ -106,11 +103,74 @@ Deliverable 2.  Provide a screenshot that shows your 4 hypervisors (the nested o
 
 ## Configure DHCP on AD or pfSense
 
+### Install (in windows server 2019)
+* In Server Manager, go to Manage, then Add Roles and Features
+<img width="246" height="158" alt="image" src="https://github.com/user-attachments/assets/44303f00-a3fc-4fae-945b-da718fc7cf50" />
 
+* Pick defaults, then assign DHCP server as domain controller (DC1-anthony)
+<img width="816" height="573" alt="image" src="https://github.com/user-attachments/assets/725019bf-f4c1-4930-8886-58c231379309" />
+
+* in server roles, click DHCP server, and add all features
+<img width="801" height="466" alt="image" src="https://github.com/user-attachments/assets/834ce19a-258a-422e-b3a7-d8b8c87d9f55" />
+
+* skip the features tab, and you will be given a warning about the scope of the DHCP server
+    * this will remind you to have at least one static IP on the computer
+    * you will also need to plan subnets, scopes and exclusions. they will be declared **here** and in the preliminary info in the next lab.
+    * ADD DHCP PLANNING HERE
+<img width="825" height="389" alt="image" src="https://github.com/user-attachments/assets/b50b8848-4c99-461a-bf24-b4c51bf0aa81" />
+
+* install and restart the destination server automatically
+<img width="842" height="588" alt="image" src="https://github.com/user-attachments/assets/34d3254e-2ee2-4c3a-894f-35e03966aea4" />
+
+### Post-Install Config
+
+* look for the flag, it should have a caution label on it.
+<img width="125" height="85" alt="image" src="https://github.com/user-attachments/assets/1adfdd4d-588d-432b-b41f-a74cd1b7ebf8" />
+
+* Click the flag, then click Complete DHCP configuration
+<img width="424" height="149" alt="image" src="https://github.com/user-attachments/assets/1560db7e-a9ff-4460-bcfd-27940da84fa3" />
+
+* authorize the DHCP server we will need to do this as we are in an Active Directory
+    * make sure the user we use is an **Enterprise Admin**
+<img width="801" height="595" alt="image" src="https://github.com/user-attachments/assets/2668cabc-c991-4ad2-8679-1c0a8b775509" />
+
+* close and we are good!
+
+### Configuring DHCP Scope
+
+* In Server manager, click Tools then DHCP
+<img width="398" height="262" alt="image" src="https://github.com/user-attachments/assets/8c3d37e3-105a-4156-b0f4-96ba4e97a6f0" />
+
+* In the DHCP window, click the dropdown for your computer, right-click IPv4, then select New Scope
+<img width="430" height="466" alt="image" src="https://github.com/user-attachments/assets/356a701d-31d9-43cc-bbb0-df71ad361b5e" />
+
+* give a name and description for the server, then assign IPs (this server will be 101-150, with a /24 subnet)
+<img width="523" height="423" alt="image" src="https://github.com/user-attachments/assets/bc0a9a13-ebc0-444a-8972-0c81c6828b3a" />
+
+* If you were to add exclusions, they would be here. In this case, we don't need them.
+<img width="531" height="445" alt="image" src="https://github.com/user-attachments/assets/6f04143b-a7c6-49cc-85f0-0ae26e3a0f4c" />
+
+* Assign default amount (8 days) for DHCP lease
+<img width="531" height="445" alt="image" src="https://github.com/user-attachments/assets/497d48f1-b424-42b2-b300-6425c2c06345" />
+
+* click yes to configure DHCP options for scope
+    * settings: 
+    * default gateway: 10.0.17.2
+    * parent domain: anthony.local
+    * server name:  DC1-Anthony
+    * server IP: 10.0.17.4
+    * skip WINS servers
+    * activate scope now
+<img width="503" height="411" alt="image" src="https://github.com/user-attachments/assets/d7e8b79f-8bf7-4dbf-8a87-b8501dbae379" />
 
 ## Create new VM for templating
 
+* Create a VM for templating
+    * same business as before.
+
 ### Create the VM we’ll be using to make into a template in your vCenter (not on the nested ESXi VMs for this, more on those later)
+Similar process as before, but all on vCenter Server
+
 
 ## Conversion of VM to template
 
