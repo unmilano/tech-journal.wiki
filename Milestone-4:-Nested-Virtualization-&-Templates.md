@@ -41,8 +41,43 @@ Deliverable 1. Provide a screenshot showing the A records for nested 1-3 similar
 
 
 ## ESXi Auto-Start
-Using the 
-## ESXi Virtual Applicances
+Using the ESXi web console, make sure that pf, mgmt1, ad and vCenter autostart in that order
+* Under "actions" in the VMs - enable autostart in the order listed: PF, MGMT, AD, and vCenter
+<img width="933" height="684" alt="image" src="https://github.com/user-attachments/assets/6d7631a9-8ce2-4223-9622-d0e921602c4e" />
+
+<img width="789" height="284" alt="image" src="https://github.com/user-attachments/assets/fd218490-32f4-49c5-9702-f37d699d3af0" />
+
+## ESXi Virtual Appliances
+Installing ESXi appliance
+* Download nested_ESXi8..._.ova-dl
+* Upload to datashare that stores ISOs
+<img width="1202" height="552" alt="image" src="https://github.com/user-attachments/assets/ad665272-014b-4956-ab91-06874c7d0d11" />
+
+Deploying OVF Template
+
+* Download OVA locally on mgmt to use on install
+    * if blocked, enable popups in browser
+<img width="1250" height="553" alt="image" src="https://github.com/user-attachments/assets/2ca14c92-6d08-4e59-be1b-60ccece4171a" />
+
+* In vCenter Server, go to SYS-350, then actions, then Deploy OVF Template
+<img width="760" height="303" alt="image" src="https://github.com/user-attachments/assets/51dd474b-7fbb-435c-a093-9a7f752e00d7" />
+
+* Place in SYS-350, name nested1
+<img width="1113" height="537" alt="image" src="https://github.com/user-attachments/assets/c9d6f25b-116f-4cc8-b213-2a4e18ea76a6" />
+
+* assign super as compute resource
+<img width="1129" height="527" alt="image" src="https://github.com/user-attachments/assets/1e4c04db-72ba-44bd-bbde-dc99e7d55d14" />
+
+* click through defaults
+* When selecting storage, select the datastore with all other VMs installed (datastore2), thin provision, and tie to 350-internal network
+<img width="1129" height="520" alt="image" src="https://github.com/user-attachments/assets/5a51aac0-74ac-435d-9b03-8311e3e63b66" />
+<img width="1129" height="519" alt="image" src="https://github.com/user-attachments/assets/46b0ee14-3321-4aa9-889d-df3ca81d1eb1" />
+
+* Network Config should look like this, do two more times for nested 2 and 3, only changing IP to match dns records we just created
+<img width="804" height="518" alt="image" src="https://github.com/user-attachments/assets/24d43a56-8dc4-444d-877c-0fc9184aa7bc" />
+
+
+Installing 
 
 ### Adding Nested 1, 2, and 3 to sys350 Datacenter
 
