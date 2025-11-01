@@ -74,10 +74,12 @@ Deploying OVF Template
 <img width="1129" height="519" alt="image" src="https://github.com/user-attachments/assets/46b0ee14-3321-4aa9-889d-df3ca81d1eb1" />
 
 * Network Config should look like this, do two more times for nested 2 and 3, only changing IP to match dns records we just created
+    * New root user for all nested machines user: **root** password: <!-- mang0BreaksRecords. -->
 <img width="804" height="518" alt="image" src="https://github.com/user-attachments/assets/24d43a56-8dc4-444d-877c-0fc9184aa7bc" />
 
-
-Installing 
+* Change the vSwitch settings for 350-internal to allow for promiscuous mode and forged transmits to be overridden and accepted.
+    * this is done in ESXI, not vCenter Server, unless you have the correct permissions.
+<img width="861" height="524" alt="image" src="https://github.com/user-attachments/assets/f49a09ea-2922-48d9-8975-2e6b00d0724e" />
 
 ### Adding Nested 1, 2, and 3 to sys350 Datacenter
 
