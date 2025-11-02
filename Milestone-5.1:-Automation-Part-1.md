@@ -23,3 +23,50 @@
 
 let's begin!
 
+## Prerequsites
+
+* install pyvmomi
+* install visual studio to mgmt1
+* setup chrome remote desktop to your labs
+
+
+* install dependencies for pyvmomi
+
+*
+    * python3-pip
+    * wheel
+    * pyvmomi
+    * pyvim
+    * vscode -> sudo snap install code --classic
+
+
+## Interactive session
+
+
+Deliverable 2.  Demo  your own interactive session with vcenter via pyvmomi.  Print out an element of the aboutInfo object.  Similar to the one below.
+    * need passw variable and sslContext parameters
+
+## Python program
+Deliverable 3.  Provide a link to a short video that clearly demonstrates that you've met the following requirements. I’ve used a Chrome extension called [Screencastify ](https://chromewebstore.google.com/detail/screencastify-screen-vide/mmeijimgabbpbgpdklnllpncmdofkcpn?hl=en&pli=1)that works well for those looking for recording options. Some are more comfortable with OBS, whatever works.
+Ensure you share this video with your instructor. Your video must be captured at a legible quality for code on screen and must have voice. Talk through the demonstration of all deliverables/requirements and your python program.  Provide a very brief walkthrough of the python code you wrote in the execution of this milestone, explain what the code is doing. See demo video and all resources at the top of this document. Do research where necessary.
+
+* Requirement 1: Read your vmware username and vcenter hostname from a file.
+
+* Requirement 2: Provide data from your current pyvmomi session.  This must include DOMAIN/username, vcenter server and your source IP address.
+    * Pull the domain/username and source ip from the connection information and vcenter_server can be the variable you read from your configuration file.
+
+* Requirement 3:  Create a search function that filters all vms in vcenter by name. If no filter is added, return all VMs
+
+* Requirement 4: Requirement 4:  For each VM returned, provide the following meta-data
+    * VM Name
+    * Power State
+    * Number of CPUs
+    * Memory in GB
+    * IP Address (don't forget to add vmware tools to pf and any other "on" system that does not have an IP address returned.
+
+***
+
+## Reflection
+
+
+## Things I learned
