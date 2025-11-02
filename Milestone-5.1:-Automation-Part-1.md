@@ -56,6 +56,12 @@ setup chrome remote desktop on mgmt1
 * go to remotedesktop.google.com/support
 * click the remote support tab on the left, then click ready 
 
+Deliverable 1.  Figure out how to clone your course git repository.  Open the base directory in visual studio code(1), and cover in your video demo with a view similar to the screenshot below that shows a terminal with your mgmt1 IP address(2)
+
+<img width="1158" height="718" alt="image" src="https://github.com/user-attachments/assets/aaca894b-625e-448e-8c50-8e4e9557dd8c" />
+
+
+
 ## Interactive session
 
 
