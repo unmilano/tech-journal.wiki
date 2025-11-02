@@ -31,6 +31,7 @@ let's begin!
 * [pyvmomi tutorial using vCenter objects in code](https://vthinkbeyondvm.com/pyvmomi-tutorial-how-to-get-all-the-core-vcenter-server-inventory-objects-and-play-around/)
 
 ## Prerequsites
+**you should be on your mgmt box!!**
 
 * install pyvmomi
 * install visual studio to mgmt1
