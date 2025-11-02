@@ -23,6 +23,13 @@
 
 let's begin!
 
+## Helpful Resources
+
+* [Python program with menu tutorial](https://youtu.be/63nw00JqHo0)
+* [Instructor Demonstration of interactive login using pyvmomi](https://drive.google.com/file/d/1-QIQEg7N-aRdrejQRKwOO5uYOdnlOtYA/view?usp=sharing)
+* [Code/Functionality Demonstration](https://drive.google.com/file/d/1AE6b5MCmPp2fxQoV0qTbgG4ODwbp8YQo/view?usp=drive_link)
+* [pyvmomi tutorial using vCenter objects in code](https://vthinkbeyondvm.com/pyvmomi-tutorial-how-to-get-all-the-core-vcenter-server-inventory-objects-and-play-around/)
+
 ## Prerequsites
 
 * install pyvmomi
