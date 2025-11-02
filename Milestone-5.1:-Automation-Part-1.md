@@ -33,20 +33,28 @@ let's begin!
 ## Prerequsites
 **you should be on your mgmt box!!**
 
+things that should be done:
 * install pyvmomi
 * install visual studio to mgmt1
 * setup chrome remote desktop to your labs
 
 
-* install dependencies for pyvmomi
+install dependencies for pyvmomi
+    * python3-pip **sudo apt install python3-pip**
+    * wheel **pip3 install wheel**
+    * pyvmomi **pip3 install pyvmomi**
+    * pyvim **pip3 install pyvim**
 
-*
-    * python3-pip
-    * wheel
-    * pyvmomi
-    * pyvim
-    * vscode -> sudo snap install code --classic
+install visual studio on mgmt1
 
+* vscode **sudo snap install code --classic**
+* in my case I had to download the .deb file on their website and manually download that using apt get
+<img width="602" height="65" alt="image" src="https://github.com/user-attachments/assets/49bb3906-bcee-49fd-bd92-b63aa1b62353" />
+
+
+setup chrome remote desktop on mgmt1
+* go to remotedesktop.google.com/support
+* click the remote support tab on the left, then click ready 
 
 ## Interactive session
 
