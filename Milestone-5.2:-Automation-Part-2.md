@@ -23,3 +23,26 @@
 
 let's begin!
 
+***
+
+## Things that may or may not help
+
+* [Example Video demonstrating function](https://drive.google.com/file/d/17H51JYtjWP7tODwMOFR12rXOpmHQgniO/view?usp=sharing)
+* [Pyvmomi community samples](https://github.com/vmware/pyvmomi-community-samples)
+* [Ryan's power on/off code](https://drive.google.com/file/d/15qhDKTvWbA_Rnyu8jM0XZisf-P8IAbUZ/view?usp=sharing)
+
+## Demonstration
+
+Deliverable 1. Provide a Demonstration of your six functions similar to the instructor demo. Walk through your code (tell me what the important lines do, step through functions, explain your menu, which community samples you used, etc. Your code walkthrough covers the Tech Journal Requirements. Verbally discuss your Reflection on this exercise.
+
+
+
+## Pyvmomi code
+
+
+
+***
+
+## Reflection
+
+## Things I learned
