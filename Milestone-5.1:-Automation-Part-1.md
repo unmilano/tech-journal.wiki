@@ -64,9 +64,10 @@ Deliverable 1.  Figure out how to clone your course git repository.  Open the ba
 
 ## Interactive session
 
-
 Deliverable 2.  Demo  your own interactive session with vcenter via pyvmomi.  Print out an element of the aboutInfo object.  Similar to the one below.
     * need passw variable and sslContext parameters
+
+https://github.com/user-attachments/assets/6960a5d2-db58-4c97-a9ce-6f1ac4740716
 
 ## Python program
 Deliverable 3.  Provide a link to a short video that clearly demonstrates that you've met the following requirements. I’ve used a Chrome extension called [Screencastify ](https://chromewebstore.google.com/detail/screencastify-screen-vide/mmeijimgabbpbgpdklnllpncmdofkcpn?hl=en&pli=1)that works well for those looking for recording options. Some are more comfortable with OBS, whatever works.
