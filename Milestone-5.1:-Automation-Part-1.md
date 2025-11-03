@@ -80,8 +80,8 @@ Ensure you share this video with your instructor. Your video must be captured at
 
 * Requirement 3:  Create a search function that filters all vms in vcenter by name. If no filter is added, return all VMs
 
-https://drive.google.com/file/d/18dQzejJzStnLgPQVix1fA5JDu9DIGiIR/view?usp=drive_link
-
+[Script Demonstration Video for Requirement 3](https://drive.google.com/file/d/18dQzejJzStnLgPQVix1fA5JDu9DIGiIR/view?usp=drive_link)
+[Script Explanation  for Requirement 3](https://drive.google.com/file/d/1AGz1NbALQqgs_M_Jvwn4oKY_hj6lexnC/view?usp=drive_link)
 * Requirement 4: Requirement 4:  For each VM returned, provide the following meta-data
     * VM Name
     * Power State
@@ -91,7 +91,8 @@ https://drive.google.com/file/d/18dQzejJzStnLgPQVix1fA5JDu9DIGiIR/view?usp=drive
 
 ***
 
-https://drive.google.com/file/d/1AGz1NbALQqgs_M_Jvwn4oKY_hj6lexnC/view?usp=drive_link
+
+[Video for Requirement 4](https://drive.google.com/file/d/1AGz1NbALQqgs_M_Jvwn4oKY_hj6lexnC/view?usp=drive_link)
 
 ## Reflection
 
