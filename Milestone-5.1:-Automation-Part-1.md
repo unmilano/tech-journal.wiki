@@ -1,6 +1,6 @@
 # Milestone 5.1: Automation Part 1
 
-### Goal: Learn how to use python code in order to automate our builds and configs.
+### Goal: Learn how to use Python code in order to automate our builds and configs.
 
 
 ***
