@@ -1,4 +1,4 @@
-# Anthony's Tech Journal
+# Anthony's Tech Journal for Champlain College
 
 ## Course Journal
 
