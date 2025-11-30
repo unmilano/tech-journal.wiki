@@ -4,6 +4,28 @@
 
 ### Cisco Modes
 
+**Enable**
+
+Typically looks like _Router#_
+
+In this mode, you can:
+View full configurations (show running-config)
+Run powerful diagnostic commands
+Enter configuration mode
+Reload/reboot the device
+But you still cannot change the configuration yet.
+
+
+**Configure Terminal ("Conf T")**
+
+Typically looks like _Router(config)#_
+
+In this mode, you can change the router’s configuration, such as:
+Setting IP addresses
+Creating VLANs
+Setting passwords
+Creating access lists
+Configuring routing protocols
 
 ### Creating VLANS
 
