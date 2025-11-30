@@ -29,7 +29,18 @@ Configuring routing protocols
 
 ### Creating VLANS
 
+To create a VLAN on a cisco switch:
 
+You need to create the vlan itself:
+* **router(config)# vlan (number)**
+
+Then you need to assign the vlan to some ports
+* **router(config)#interface GigabitEthernet0/1**
+ switchport mode access
+ switchport access vlan 10
+
+you might need to go into a port/multiple ports on the switch
+* **(config)interface range FastEthernet 0/x-y (lets you configure multiple ports at one time)**
 
 ### Setting access and trunk ports
 
