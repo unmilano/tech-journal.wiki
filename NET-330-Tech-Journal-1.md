@@ -39,10 +39,10 @@ Then you need to assign the vlan to some ports
  switchport mode access
  switchport access vlan 10
 
-you might need to go into a port/multiple ports on the switch
-* **(config)interface range FastEthernet 0/x-y (lets you configure multiple ports at one time)**
-
 ### Setting access and trunk ports
 
 
 ### Configuring interfaces in ranges
+
+you might need to go into a port/multiple ports on the switch
+* **(config)interface range FastEthernet 0/x-y (lets you configure multiple ports at one time)**
