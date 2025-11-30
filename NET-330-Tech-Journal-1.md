@@ -41,8 +41,13 @@ Then you need to assign the vlan to some ports
 
 ### Setting access and trunk ports
 
+in an interface, set the port to trunk mode
+* **router(config)#switchport mode trunk**
+
+then enable vlans
+* **switchport trunk allowed vlan add 40**
 
 ### Configuring interfaces in ranges
 
 you might need to go into a port/multiple ports on the switch
-* **(config)interface range FastEthernet 0/x-y (lets you configure multiple ports at one time)**
+* **router(config)# interface range FastEthernet 0/x-y (lets you configure multiple ports at one time)**
