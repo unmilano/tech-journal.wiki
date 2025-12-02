@@ -28,12 +28,13 @@ Check these configurations. They should be good most of the time, unless stated 
 <img width="481" height="466" alt="image" src="https://github.com/user-attachments/assets/436c336c-f5fc-4667-81c5-19d98e4fd7ba" />
 
 In this screen, ensure that the serial line's name is changed to match the one listed in Device Manager. Also, ensure that the connection type is set to serial.
+
 <img width="497" height="496" alt="image" src="https://github.com/user-attachments/assets/0301ca0e-9f6c-4588-927d-b6ec79811606" />
 
 
 ## Lab 5-1: Network in PT
 
-in the DNS tab, set a hostname and IP for each IP you would like to host via DNS
+In the DNS tab, set a hostname and IP for each IP you would like to host via DNS
 <img width="765" height="728" alt="image" src="https://github.com/user-attachments/assets/cbd8cede-f387-4bf4-8d2c-84e40daf91a1" />
 
 To automatically allow for DHCP clients to access DNS and hostnames via DNS:
