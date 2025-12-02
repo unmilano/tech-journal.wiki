@@ -6,8 +6,8 @@ To create a DHCP pool:
 
 * Turn on the service
 * You will need to set the following
-** Default Gateway
-**
+* * Default Gateway
+* *
 
 
 Working with serverPool
