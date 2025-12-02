@@ -19,12 +19,12 @@ To create a static NAT:
 Define the "inside" and "outside" on your NAT interfaces
 
 **Example**
-(config)#interface fastEthernet 0/0
-(config-if)#ip nat inside
-(config-if)#exit
-(config)#interface serial 0/0/0
-(config-if)#ip nat outside
-(config-if)#exit
+* (config)#interface fastEthernet 0/0
+* (config-if)#ip nat inside
+* (config-if)#exit
+* (config)#interface serial 0/0/0
+* (config-if)#ip nat outside
+* (config-if)#exit
 
 Then create a static rule for your NAT
 
