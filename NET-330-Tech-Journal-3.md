@@ -1,5 +1,5 @@
 # Labs
 
-## Lab 5-1 Static NAT
+## Lab 6-1 Static NAT
 
-## Lab 5-2 NAT PAT
+## Lab 6-2 NAT PAT
