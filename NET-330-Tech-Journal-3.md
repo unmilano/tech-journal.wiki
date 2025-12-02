@@ -38,12 +38,15 @@ How to configure PAT
 Set inside and outside interfaces for your ethernet and serial ports (in lab6-1)
 
 create an IP address pool, setting a name and a range of IPs to use, under a specific network mask.
-(config)#ip nat pool [name] [ip address range beginning] [ip address range end] netmask [netmask]
+
+* (config)#ip nat pool [name] [ip address range beginning] [ip address range end] netmask [netmask]
 
 create an access-list that defines which internal IP's can use the public IP pool test
-(config)#access-list 1 permit [target internal IPS] [reverse net mask]
+
+* (config)#access-list 1 permit [target internal IPS] [reverse net mask]
 
 assigning pool and access rule, allowing ips from access list "X" can be translated to a PAT IP from the "Y" pool when going from "inside", to "outside"
-(config)#ip nat inside source list [list number/name, "X"] pool [pool name, "Y"] overload
+
+* (config)#ip nat inside source list [list number/name, "X"] pool [pool name, "Y"] overload
 
 
