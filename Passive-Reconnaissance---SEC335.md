@@ -57,13 +57,13 @@ Example of output from a exiftool command:
      ExifTool Version Number         : 12.50
      File Name                       : image.jpg
      Directory                       : .
-File Size                       : 2.3 MB
-File Modification Date/Time     : 2025:12:03 14:00:00-05:00
-File Access Date/Time           : 2025:12:03 14:05:00-05:00
-File Inode Change Date/Time     : 2025:12:03 14:00:00-05:00
-File Permissions                : -rw-r--r--
-File Type                       : JPEG
-File Type Extension             : jpg
-MIME Type                       : image/jpeg
-Exif Byte Order                 : Little-endian (Intel, II)
-Make                            : Canon
+     File Size                       : 2.3 MB
+     File Modification Date/Time     : 2025:12:03 14:00:00-05:00
+     File Access Date/Time           : 2025:12:03 14:05:00-05:00
+     File Inode Change Date/Time     : 2025:12:03 14:00:00-05:00
+     File Permissions                : -rw-r--r--
+     File Type                       : JPEG
+     File Type Extension             : jpg
+     MIME Type                       : image/jpeg
+     Exif Byte Order                 : Little-endian (Intel, II)
+     Make                            : Canon
