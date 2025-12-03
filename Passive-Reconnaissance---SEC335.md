@@ -43,5 +43,6 @@ pentester, an insight to the persons, names and emails leaked to these public do
 can be valuable for social engineering attacks.
 
 Commands typically look like this
-    metagoofil -d <domain> -t <filetypes> -l <search_limit> -n <download_limit> -o <output_dir> -f <output_file>
+
+     metagoofil -d <domain> -t <filetypes> -l <search_limit> -n <download_limit> -o <output_dir> -f <output_file>
 
