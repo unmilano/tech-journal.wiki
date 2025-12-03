@@ -17,7 +17,15 @@
         * APNIC - Asia/Pacfic
         * ARIN - North America
         * LACNIC - Latin America and Caribbean
-        *   RIPE - Europe, Middle East, Central Asia
+        * RIPE - Europe, Middle East, Central Asia
+
+* Google Dorking
+    * Google dorking leverages specific search operators to filter these results more precisely, often uncovering information that was never intended for public viewing, such as unprotected databases, configuration files, or login portals.
+        * Notable [database](https://www.exploit-db.com/google-hacking-database) of advanced search operators to find and uncover information on the internet.
+
+* Shodan
+    * A [search engine](https://www.shodan.io/) for servers
+
 ## Metagoofil
 
 ## ExifTool
