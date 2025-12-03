@@ -46,5 +46,24 @@ Commands typically look like this:
 
      metagoofil -d <domain> -t <filetypes> -l <search_limit> -n <download_limit> -o <output_dir> -f <output_file>
 
+ExifTool is a powerful open-source tool for metadata extraction with support for several filetypes
 
+Commands typically look like this:
 
+     exiftool <filename_of_a_file>
+
+Example of output from a exiftool command:
+
+     ExifTool Version Number         : 12.50
+     File Name                       : image.jpg
+     Directory                       : .
+File Size                       : 2.3 MB
+File Modification Date/Time     : 2025:12:03 14:00:00-05:00
+File Access Date/Time           : 2025:12:03 14:05:00-05:00
+File Inode Change Date/Time     : 2025:12:03 14:00:00-05:00
+File Permissions                : -rw-r--r--
+File Type                       : JPEG
+File Type Extension             : jpg
+MIME Type                       : image/jpeg
+Exif Byte Order                 : Little-endian (Intel, II)
+Make                            : Canon
