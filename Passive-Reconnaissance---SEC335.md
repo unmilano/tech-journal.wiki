@@ -35,12 +35,13 @@
 * MetaGoofil
     * Kali utility that is designed for extracting metadata from public documents
 
-## Metagoofil
+## Metagoofil & Exiftool
 
 Metagoofil is a tool developed by Christian Martorella. It features the ability to search and
 extract metadata from local files or files located in a web page. This metadata can give us, the
 pentester, an insight to the persons, names and emails leaked to these public documents, that
 can be valuable for social engineering attacks.
 
-
+Commands typically look like this
+    metagoofil -d <domain> -t <filetypes> -l <search_limit> -n <download_limit> -o <output_dir> -f <output_file>
 
