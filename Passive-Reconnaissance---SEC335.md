@@ -26,7 +26,21 @@
 * Shodan
     * A [search engine](https://www.shodan.io/) for servers
 
+### Common Passive Reconnaissance Tools
+
+* TheHarvester
+    * Command line tool to query multiple search engines (also DNS stuff), included in Kali
+* NetCraft
+    * Provides technical reports on other websites
+* MetaGoofil
+    * Kali utility that is designed for extracting metadata from public documents
+
 ## Metagoofil
 
-## ExifTool
+Metagoofil is a tool developed by Christian Martorella. It features the ability to search and
+extract metadata from local files or files located in a web page. This metadata can give us, the
+pentester, an insight to the persons, names and emails leaked to these public documents, that
+can be valuable for social engineering attacks.
+
+
 
