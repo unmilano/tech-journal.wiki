@@ -8,7 +8,17 @@ let's begin!
 
 ## Deliverable 1:
 
+Provided a screenshot similar to the one below that shows 1 outbound ping and the captured request and reply.
+
+<img width="573" height="283" alt="image" src="https://github.com/user-attachments/assets/20629e4f-5732-4460-bf8c-89960c915617" />
+
 ## Deliverable 2:
+
+Created a script to ping in the range of 10.0.5.2 - 10.0.5.50 - outputted a list of "up ip addresses" into a file called sweep.txt.
+
+'''bash
+for ip in $(seq 2 50); do ping -c 1 -W 1 10.0.5.$ip > /dev/null && echo "10.0.5.$ip" >> sweep.txt; done
+'''
 
 ## Deliverable 3:
 
