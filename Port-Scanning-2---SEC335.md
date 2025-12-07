@@ -1,6 +1,6 @@
-# Assignment 2.1 - Port Scanning 1
+# Assignment 2.2 - Port Scanning 2
 
-### Task: You will not always have tools on target, so a few other methods using native commands will also be introduced.
+### Task: You've been given a windows host, turn it on and it will get an IP address on SEC335-WAN in the same range (10.0.17.0/24) as your kali box. Make sure you change the password for champuser (or add a new administrator account and disable/delete champuser).
 
 ***
 
