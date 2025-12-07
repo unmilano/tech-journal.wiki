@@ -20,6 +20,10 @@ Created a script to ping in the range of 10.0.5.2 - 10.0.5.50 - outputted a list
 for ip in $(seq 2 50); do ping -c 1 -W 1 10.0.5.$ip > /dev/null && echo "10.0.5.$ip" >> sweep.txt; done
 ```
 
+```bash
+echo helloworld
+```
+
 ## Deliverable 3:
 
 ## Deliverable 4:
