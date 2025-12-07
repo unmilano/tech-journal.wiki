@@ -5,3 +5,17 @@
 ***
 
 let's begin!
+
+Deliverable 2:
+
+Deliverable 3:
+
+Deliverable 4:
+
+Deliverable 6:
+
+
+***
+
+# Reflections
+
