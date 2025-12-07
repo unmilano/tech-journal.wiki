@@ -20,9 +20,13 @@ Created a script to ping in the range of 10.0.5.2 - 10.0.5.50 - outputted a list
 for ip in $(seq 2 50); do ping -c 1 -W 1 10.0.5.$ip > /dev/null && echo "10.0.5.$ip" >> sweep.txt; done
 ```
 
-
-
 ## Deliverable 3:
+
+Created a script to ping in the range of 10.0.5.2 - 10.0.5.50 - outputted a list of "up ip addresses" into a file called sweep.txt, all in fping instead.
+
+```bash
+fping -a -g 10.0.5.2 10.0.5.50 2>/dev/null > sweep.txt
+```
 
 ## Deliverable 4:
 
