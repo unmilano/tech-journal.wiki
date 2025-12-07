@@ -46,8 +46,19 @@ Provided a screenshot showing my nmap output using **sudo nmap 10.0.5.31**
 
 ## Deliverable 5.
 
+With sudo
+<img width="578" height="213" alt="image" src="https://github.com/user-attachments/assets/603d8424-5b69-46d3-bdd7-7a0af39edbe7" />
+
+Without sudo
+<img width="578" height="255" alt="image" src="https://github.com/user-attachments/assets/e2dfa92c-82e8-4080-bf2a-c2aef9326fcd" />
+
 
 ## Deliverable 6:
 
+The difference between the two Wireshark captures is that with sudo, Nmap can create raw packets, meaning that Nmap can create any packet it needs to resolve the nmap as best as it can. Without sudo, nmap is limited to TCP connect scans, as it must complete the full three-way handshake using SYN, SYN-ACK, and ACK. TCP connections need to be completely established, then torn down for each port scanned without sudo.
 
 ## Deliverable 7:
+
+Provided a screenshot of Wireshark showing the results of an nmap of 10.0.5.31 using the **\-Pn** flag.
+
+<img width="577" height="287" alt="image" src="https://github.com/user-attachments/assets/b39c666f-67b0-40ea-86e4-b6ee26e400aa" />
