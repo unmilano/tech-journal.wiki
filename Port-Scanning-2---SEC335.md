@@ -17,6 +17,10 @@ Provided a screenshot that displayed the following:
 * display your wireshark capture, there should be an ARP request (this is how the host was found, not ICMP!)
 
 <img width="425" height="256" alt="image" src="https://github.com/user-attachments/assets/3fb8c1cb-7bae-49d6-b43a-81b5ba4fe054" />
+<img width="1261" height="392" alt="image" src="https://github.com/user-attachments/assets/3472d301-c780-48c1-b68c-c43891fe499b" />
+<img width="612" height="557" alt="image" src="https://github.com/user-attachments/assets/adb4a168-2e70-4e57-96d8-31174499a27b" />
+
+
 
 ## Deliverable 2:
 
