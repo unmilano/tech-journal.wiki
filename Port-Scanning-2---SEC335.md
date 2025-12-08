@@ -42,12 +42,12 @@ Added the -sV flag to the previous nmap scan against rdp on windows 10.
 ## Deliverable 5:
 Replaced -sV with -A to attempt to derive more information on the host and exposed service.
 * note: OS detection output is not very accurate at all
-* note: rdp-ntlm-info script provide a lot of info.
+* note: rdp-ntlm-info script provides a lot of info.
 <img width="879" height="545" alt="image" src="https://github.com/user-attachments/assets/74d646c3-11b1-4fad-9966-ff5ec0037413" />
 
 
 ## Deliverable 6:
-Ran an nmap scan against the windows 10 system, Targeting ctp ports 1-6000.
+Ran an nmap scan against the windows 10 system, targeting ctp ports 1-6000.
 <img width="556" height="195" alt="image" src="https://github.com/user-attachments/assets/1108878f-00a6-42de-9e50-2791bbc1ad3e" />
 
 ## Deliverable 7:
@@ -56,8 +56,16 @@ Turned on file and print sharing on the windows machine, and rescanned ports 1-6
 <img width="566" height="245" alt="image" src="https://github.com/user-attachments/assets/a90b443e-4068-45e5-bb1f-a07ffc67d1e3" />
 
 ## Deliverable 8:
+Used the same command using **-Pn** to run a version scan on any successfully discovered ports.
+<img width="548" height="247" alt="image" src="https://github.com/user-attachments/assets/1c9c287d-9849-48a7-9cb5-d998531802a4" />
+
 
 ## Deliverable 9:
+Increased the output using **-A** to run OS detection, version detection, script scanning, and traceroute against the exposed ports.
+<img width="1256" height="543" alt="image" src="https://github.com/user-attachments/assets/b4b733dd-78c8-4771-87f2-aab43dc2ec9a" />
+<img width="939" height="248" alt="image" src="https://github.com/user-attachments/assets/86eca09a-1a4d-4ceb-bb6e-26599a66e3d3" />
+
+
 
 ## Deliverable 10:
 [[Nmap Commands and Usage - SEC-335]]
