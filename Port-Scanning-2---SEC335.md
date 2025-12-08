@@ -23,6 +23,9 @@ Provided a screenshot that displayed the following:
 
 
 ## Deliverable 2:
+Enabled Remote Desktop on windows PC, then conducted an nmap scan against the rdp tcp port in your kali system.
+<img width="692" height="539" alt="image" src="https://github.com/user-attachments/assets/99515f3e-6e05-4fc9-b82c-9a599025b271" />
+<img width="549" height="254" alt="image" src="https://github.com/user-attachments/assets/4a475be2-48c6-48e5-88a2-678bd5c30cc0" />
 
 
 ## Deliverable 3:
