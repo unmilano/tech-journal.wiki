@@ -29,6 +29,9 @@ Enabled Remote Desktop on windows PC, then conducted an nmap scan against the rd
 
 
 ## Deliverable 3:
+Initiated an RDP session to the Windows box. Also provides command usage and syntax as a reminder.
+<img width="625" height="122" alt="image" src="https://github.com/user-attachments/assets/af44b2bf-bc3f-44d3-a7d8-6e1061fb6842" />
+<img width="1103" height="595" alt="image" src="https://github.com/user-attachments/assets/0e730d27-6abf-44b5-afdf-7693a498a491" />
 
 
 ## Deliverable 4:
