@@ -7,7 +7,16 @@
 let's begin!
 
 ## Deliverable 1:
+Provided a screenshot that displayed the following:
+* Determine your Windows 10 IP address (.131 in the example)
+* Ping Windows 10 from Kali (it should fail)
+* Ping Kali from Windows 10 (it should work) Use the 10.0.17.x address!
+* Wireshark on eth0 (not wg0) using a capture filter for your windows host ip address
+* nmap against tcp/9999
+* results indicate filtered
+* display your wireshark capture, there should be an ARP request (this is how the host was found, not ICMP!)
 
+<img width="425" height="256" alt="image" src="https://github.com/user-attachments/assets/3fb8c1cb-7bae-49d6-b43a-81b5ba4fe054" />
 
 ## Deliverable 2:
 
