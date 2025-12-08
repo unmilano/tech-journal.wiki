@@ -73,3 +73,5 @@ Increased the output using **-A** to run OS detection, version detection, script
 ***
 
 # Reflection
+
+This lab took a little bit, but most of the work was researching the man page in nmap, to better describe it's functionality.
