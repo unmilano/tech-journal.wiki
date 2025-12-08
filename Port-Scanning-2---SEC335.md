@@ -53,7 +53,7 @@ Ran an nmap scan against the windows 10 system, Targeting ctp ports 1-6000.
 ## Deliverable 7:
 Turned on file and print sharing on the windows machine, and rescanned ports 1-6000
 <img width="647" height="482" alt="image" src="https://github.com/user-attachments/assets/3afc8363-531a-4d0c-aa8d-3a46134ce388" />
-
+<img width="566" height="245" alt="image" src="https://github.com/user-attachments/assets/a90b443e-4068-45e5-bb1f-a07ffc67d1e3" />
 
 ## Deliverable 8:
 
