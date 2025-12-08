@@ -41,6 +41,10 @@ Added the -sV flag to the previous nmap scan against rdp on windows 10.
 
 ## Deliverable 5:
 Replaced -sV with -A to attempt to derive more information on the host and exposed service.
+* note: OS detection output is not very accurate at all
+* note: rdp-ntlm-info script provide a lot of info.
+<img width="879" height="545" alt="image" src="https://github.com/user-attachments/assets/74d646c3-11b1-4fad-9966-ff5ec0037413" />
+
 
 ## Deliverable 6:
 
@@ -50,8 +54,10 @@ Replaced -sV with -A to attempt to derive more information on the host and expos
 
 ## Deliverable 8:
 
-
 ## Deliverable 9:
+
+## Deliverable 10:
+[[Nmap Commands and Usage]]
 
 ***
 
