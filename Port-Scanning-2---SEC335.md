@@ -48,9 +48,11 @@ Replaced -sV with -A to attempt to derive more information on the host and expos
 
 ## Deliverable 6:
 Ran an nmap scan against the windows 10 system, Targeting ctp ports 1-6000.
-<img width="532" height="201" alt="image" src="https://github.com/user-attachments/assets/cc6eea74-9ae8-4a9b-83b9-7da6768696f0" />
+<img width="556" height="195" alt="image" src="https://github.com/user-attachments/assets/1108878f-00a6-42de-9e50-2791bbc1ad3e" />
 
 ## Deliverable 7:
+Turned on file and print sharing on the windows machine, and rescanned ports 1-6000
+<img width="647" height="482" alt="image" src="https://github.com/user-attachments/assets/3afc8363-531a-4d0c-aa8d-3a46134ce388" />
 
 
 ## Deliverable 8:
