@@ -47,7 +47,8 @@ Replaced -sV with -A to attempt to derive more information on the host and expos
 
 
 ## Deliverable 6:
-
+Ran an nmap scan against the windows 10 system, Targeting ctp ports 1-6000.
+<img width="532" height="201" alt="image" src="https://github.com/user-attachments/assets/cc6eea74-9ae8-4a9b-83b9-7da6768696f0" />
 
 ## Deliverable 7:
 
