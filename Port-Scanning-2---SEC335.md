@@ -35,10 +35,12 @@ Initiated an RDP session to the Windows box. Also provides command usage and syn
 
 
 ## Deliverable 4:
+Added the -sV flag to the previous nmap scan against rdp on windows 10.
+<img width="798" height="228" alt="image" src="https://github.com/user-attachments/assets/4a03e090-578b-4849-bcff-7847ecc5cab0" />
 
 
 ## Deliverable 5:
-
+Replaced -sV with -A to attempt to derive more information on the host and exposed service.
 
 ## Deliverable 6:
 
