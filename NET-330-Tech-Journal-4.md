@@ -5,9 +5,14 @@
 We are using OSPF to build routing tables - no static routes are needed
 * Remember - routing configuration is a multi-step process
    * Turn on routing (multi-layer switches only)
+       * enable + conf t
+       * Router(config)#**ip routing**
    * Create ospf instance
-   * Configure instance to advertise all directly connected networks
-   * OSPF config uses wildcard notation for subnet masks
+       * Router(config)# **router ospf [instance_number]**
+   * Configure instances to advertise all directly connected networks
+       * (for each network...)
+       * #(config-router) **[network] [network_address] wildcard_mask area [area_number]**
+       * network address means network address, not static IP address.
 
 ## Lab 9-2 Build a Network Challenge 2- BGP
 
