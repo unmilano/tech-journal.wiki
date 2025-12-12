@@ -1,6 +1,6 @@
 # Milestone 6: Hyper-V
 
-### Goal: Install a new hypervisor on out server
+### Goal: Install a new hypervisor on our micro.
 
 ***
 
