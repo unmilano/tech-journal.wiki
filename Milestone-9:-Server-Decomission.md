@@ -16,11 +16,7 @@ let's begin!
 
 ***
 
-## Parent Disk
-
-## Child Disk
-
-## Automation
+## Deleting Drive Partitions
 
 ***
 
