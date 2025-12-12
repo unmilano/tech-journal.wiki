@@ -43,7 +43,7 @@ when you select which windows install you want, select custom, delete the space 
 
 once the install is done, you will set the password for the admin account.
 * windows server user: administrator
-* windows server password: <-- password -->
+* windows server password: <!-- mang0BreaksRecords. -->
 <img width="743" height="335" alt="image" src="https://github.com/user-attachments/assets/acd6cc1a-8e72-4d6a-9ae5-6f76040a43ac" />
 
 
