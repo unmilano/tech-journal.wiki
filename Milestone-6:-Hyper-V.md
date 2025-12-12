@@ -36,11 +36,15 @@ dont forget to install the desktop experience - datacenter evaluation!
 
 <img width="572" height="240" alt="image" src="https://github.com/user-attachments/assets/2476e7e8-321e-4f07-8317-61edfab6fcdf" />
 
-when you select which windows install you want, select custom, delete the space from all partitions, then install on the drive with more space
+when you select which windows install you want, select custom, delete the space from all partitions, then install on the drive with more space. Once you click next, it will start installing
 
 <img width="715" height="528" alt="image" src="https://github.com/user-attachments/assets/df2b351d-167f-4899-b773-9b8d79e29d0f" />
 <img width="595" height="349" alt="image" src="https://github.com/user-attachments/assets/6555d326-46f7-419c-8e59-5d02a870756b" />
 
+once the install is done, you will set the password for the admin account.
+* windows server user: administrator
+* windows server password: <-- password -->
+<img width="743" height="335" alt="image" src="https://github.com/user-attachments/assets/acd6cc1a-8e72-4d6a-9ae5-6f76040a43ac" />
 
 
 ## Installing Windows Admin Center
