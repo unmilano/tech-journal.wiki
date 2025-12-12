@@ -25,9 +25,3 @@ let's begin!
 ***
 
 ## Reflection
-
-## 
-
-###
-
-###
