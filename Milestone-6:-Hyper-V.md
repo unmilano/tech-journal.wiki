@@ -92,6 +92,10 @@ when going through the installer, choose defaults except the following:
 
 once it's installed, it should be available through localhost port 6600 via https. Try 6516 as well as it is stated in the lab.
 * The real url to access is https://super1
+* The login credentials are **the same** as an existing local admin
+
+<img width="1000" height="504" alt="image" src="https://github.com/user-attachments/assets/ddf37b76-6509-4f75-bc8b-2ca4fc3ea407" />
+
 
 ## HyperV VMs
 
