@@ -146,3 +146,17 @@ similar business with windows 11.
 
 ### Windows 11
 
+configured pfsense to the following:
+domain name: anthony.local
+WAN IP: 192.168.3.11
+LAN IP: 10.0.17.2
+Default Gateway: 192.168.3.250
+
+
+configured windows 11 to the following
+added user: **administrator** pass: <!-- mang0BreaksRecords.-->
+added both freeman DNS's to local machine: 192.168.4.4, 192.168.4.5
+
+Deliverable 3.  Provide a screenshot that shows your Windows 11 Host pinging google.com via the gateway (The Internal network interface for your firewall).  Note the 10.0.17.x address of the Windows 11 host. The pfSense system should be providing dhcp!
+
+<img width="1012" height="724" alt="image" src="https://github.com/user-attachments/assets/acda3c7e-94c8-4e3a-886b-0f6681b1367c" />
