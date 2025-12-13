@@ -44,10 +44,54 @@ when you select which windows install you want, select custom, delete the space 
 once the install is done, you will set the password for the admin account.
 * windows server user: administrator
 * windows server password: <!-- mang0BreaksRecords. -->
+
 <img width="743" height="335" alt="image" src="https://github.com/user-attachments/assets/acd6cc1a-8e72-4d6a-9ae5-6f76040a43ac" />
 
+then set the networking information to the default cyber.local config for hypervisor managers.
+
+<img width="430" height="467" alt="image" src="https://github.com/user-attachments/assets/3a19039f-de66-4e27-8b05-0bcf6e496e05" />
+
+then we will install hyper-v on the server.
+go into server manager, add roles and features, click hyper-v, the click through defaults, and install
+* selected eth7 as physical port for vms
+
+<img width="1024" height="535" alt="image" src="https://github.com/user-attachments/assets/726fe543-cb29-448e-a736-e456797f4fca" />
+
+Now that we have a hyper-v manager, we are going to do the following
+creating two vswitches, HyperV-Wan and LAN-Internal
+Don't Forget to enable RDP
+For the wan:
+* set to external network
+* set to the proper port (will need to do digging in device manager, and in Ethernet settings)
+should look like this
+
+<img width="1032" height="759" alt="image" src="https://github.com/user-attachments/assets/184a526f-4d94-4b2c-8b51-f550d2c4d0db" />
+
+For LAN-Internal
+* set as internal network
+
+<img width="906" height="717" alt="image" src="https://github.com/user-attachments/assets/bfa2f53a-5861-419e-952a-9a954d01293b" />
+
+when everything is said and done it should look like this
+<img width="429" height="243" alt="image" src="https://github.com/user-attachments/assets/53e85966-8ef7-4299-9880-131741378c6a" />
+
+Deliverable 1.  Provide a screenshot similar to the one in the lab.
+
+<img width="566" height="485" alt="image" src="https://github.com/user-attachments/assets/70012d1a-c413-4237-b88c-0b4102eeff30" />
 
 ## Installing Windows Admin Center
+
+Going into google chrome, type in **https://aka.ms/WACDownload**, then download the windows admin center installer.
+<img width="1049" height="426" alt="image" src="https://github.com/user-attachments/assets/c589e851-4999-4084-bd01-ac9b4254fedc" />
+
+when going through the installer, choose defaults except the following:
+* express install
+* self signed cert
+* notify available updates
+* required diagnostic data
+
+once it's installed, it should be available through localhost port 6600 via https. Try 6516 as well as it is stated in the lab.
+* The real url to access is https://super1
 
 ## HyperV VMs
 
