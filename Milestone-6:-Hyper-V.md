@@ -114,5 +114,35 @@ Deliverable 2.  Provide a screenshot similar to the one in the lab that illustra
 
 ### pFSense
 
+you can find any vms going to **rackstation2.cyber.local** in a browser and using your cyber.local credentials to sign in. 
+<img width="1006" height="518" alt="image" src="https://github.com/user-attachments/assets/06c527cb-5ad0-4e21-abfe-b54b4cd81509" />
+
+to install:
+* in hyperV manager, click new > virtual machine
+
+<img width="963" height="299" alt="image" src="https://github.com/user-attachments/assets/8928c066-73ec-49fd-9416-d7ccee1514d5" />
+
+* then do the following (if not specified, do defaults)
+* declare hostname
+* declare generation (I am doing generation 1 for all installs unless specified otherwise)
+* declare memory (I am doing 16gb of RAM unless specified otherwise), in this case it was 8gb
+* declare network adapter (typically LAN-INTERNAL)
+* set hard disk to 50gb
+* click install operating system from bootable cd/dvd-rom, then choose your iso from the folder of your choosing
+* to add any other network adapters, go to settings under the hostname in the actions section on the right, click settings, then add new hardware in the hardware section.
+
+<img width="735" height="621" alt="image" src="https://github.com/user-attachments/assets/9636d458-7b0e-484c-a267-162ff93480f8" />
+
+similar business with windows 11.
+* generation 2
+* 2 vCPU
+* Disable secure boot
+* enable TPM
+* 4gb ram (im setting this to 8)
+
+<img width="737" height="586" alt="image" src="https://github.com/user-attachments/assets/3192573f-c9e0-4232-bb58-2ea42ab05db2" />
+
+** I am currently on disabling secure boot and enabling TPM on this machine. havn't done any work in pfsense yet **
+
 ### Windows 11
 
