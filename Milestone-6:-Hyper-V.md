@@ -96,6 +96,16 @@ once it's installed, it should be available through localhost port 6600 via http
 
 <img width="1000" height="504" alt="image" src="https://github.com/user-attachments/assets/ddf37b76-6509-4f75-bc8b-2ca4fc3ea407" />
 
+### Installing Virtual Machines Extension and Switch Extension
+Connect to the host you want to install the extensions to (double click)
+* it should look like this
+
+<img width="1054" height="765" alt="image" src="https://github.com/user-attachments/assets/b59fcbbe-e5e2-414d-aba3-d97920c5de2f" />
+
+go to settings (top right hand corner > extensions
+find the desired extensions in the "available" list, then click install
+* in my case, it was already installed!
+<img width="986" height="674" alt="image" src="https://github.com/user-attachments/assets/780016fc-b7c2-45e8-adbb-c557c1753d58" />
 
 ## HyperV VMs
 
