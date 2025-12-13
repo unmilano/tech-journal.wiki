@@ -107,6 +107,9 @@ find the desired extensions in the "available" list, then click install
 * in my case, it was already installed!
 <img width="986" height="674" alt="image" src="https://github.com/user-attachments/assets/780016fc-b7c2-45e8-adbb-c557c1753d58" />
 
+Deliverable 2.  Provide a screenshot similar to the one in the lab that illustrates that you have installed WAC and the extensions.
+<img width="347" height="708" alt="image" src="https://github.com/user-attachments/assets/eddc0b6c-f0b8-4a00-836d-dbf5005c8367" />
+
 ## HyperV VMs
 
 ### pFSense
