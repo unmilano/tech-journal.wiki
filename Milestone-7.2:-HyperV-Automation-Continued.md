@@ -18,7 +18,28 @@ let's begin!
 
 ## Information Gathering Functions
 
+### Information on all VMS
+
+### Retrieving details on a particular VM
+
 ## Automation Functions
+
+### Starting a VM
+
+
+### Stopping a VM
+
+
+### Creating a checkpoint for a VM
+
+
+### Restoring a VM to a previous checkpoint
+
+
+### Modifying a VM's CPU and RAM config
+
+
+### Executing a command on a VM
 
 ***
 
