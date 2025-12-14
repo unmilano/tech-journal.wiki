@@ -32,8 +32,23 @@ When installing go through defaults, should look like this once done with wizard
 set hostname: ubuntu-super1
 added user: anthony pass: <!-- mang0BreaksRecords. -->
 
+Install is complete! Here is the ubuntu homepage in hyper v
+
+<img width="1062" height="607" alt="image" src="https://github.com/user-attachments/assets/d244f27a-9f65-4d90-b6f9-c82a4df0fe43" />
+
+Completely executed the code in this [this github file](https://github.com/gmcyber/480share/blob/master/hyperv-ubuntu-sealer.sh) to prepare the machine for automation and cloning
+
+Created checkpoint for base ubuntu vm for cloning
+<img width="777" height="574" alt="image" src="https://github.com/user-attachments/assets/245cd92b-a9a8-4c62-a41d-062e40f5acc6" />
+
+Deliverable 1.  Hunt down the VHD file associated with your Ubuntu Base Image and give that file read only permissions. Provide a screenshot similar to the one below.
+
+<img width="716" height="696" alt="image" src="https://github.com/user-attachments/assets/39e72e80-5a49-47fd-845b-795efc123428" />
+
 
 ## Child Disk
+
+
 
 ## Automation
 
