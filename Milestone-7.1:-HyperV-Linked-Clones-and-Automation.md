@@ -48,9 +48,45 @@ Deliverable 1.  Hunt down the VHD file associated with your Ubuntu Base Image an
 
 ## Child Disk
 
+to create a difference disk for sonofubuntu:
+* go into hyperV, then click new > hard disk
+* format in vhdx
+* differencing virtual disk
+* name the file, and declare location
+* when configuring the disk, choose the original virtual disk file that is the "parent" of the new child disk
 
+should look like this in the summary
+<img width="757" height="415" alt="image" src="https://github.com/user-attachments/assets/4b83c208-5125-4fef-966e-7d8be6c82ceb" />
+
+Deliverable 2. Provide a screenshot that shows ‘sonofubuntu’ running as well as the very tiny difference disk attributes similar to the screenshot in the lab.
+
+<img width="712" height="718" alt="image" src="https://github.com/user-attachments/assets/43d1cfc1-f0f1-44a6-94f5-c4b95a4f4db7" />
 
 ## Automation
+
+Deliverables 3-6. Provide screenshots of using powershell commands to:
+
+**3\. Stop sonofubuntu**
+
+
+
+**4\. Take a checkpoint of sunofubuntu called snapshot1**
+
+
+
+**5\. Start sonofubuntu**
+
+
+
+
+**6\. Switch sonofubuntu to another network**
+
+
+
+Deliverable 7.  Create a new Base VM using an OS that is not Ubuntu.
+Research & write a script to automate the creation of a Linked Clone of your new OS base image using Powershell. Provide a screenshot of your successful script/command(s) and a screenshot of your running OS and the virtual properties of your child disk.
+
+
 
 ***
 
