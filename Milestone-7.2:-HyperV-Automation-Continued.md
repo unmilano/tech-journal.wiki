@@ -17,6 +17,200 @@
 let's begin!
 
 ***
+## Code Here:
+```bash
+# ============================================
+# Hyper-V Virtual Machine Management Script - SYS-350 - Anthony Apostol
+# ============================================
+
+# Display information for all virtual machines
+function Get-AllVirtualMachines {
+    Get-VM | ForEach-Object {
+        $_ | Select-Object -Property `
+            Name, `
+            State, `
+            @{Name='IPAddresses'; Expression={($_.NetworkAdapters).IPAddresses}}, `
+            HardDrives, `
+            @{Name='MemoryAssignedMB'; Expression={$_.MemoryAssigned / 1MB}}, `
+            Uptime, `
+            Status
+        Write-Host "----------------------"
+    }
+}
+
+# Retrieve details for a specific virtual machine
+function Get-SpecificVirtualMachine {
+    $targetVM = Read-Host "Enter VM name to search for"
+    
+    Get-VM -Name $targetVM | ForEach-Object {
+        $_ | Select-Object -Property `
+            Name, `
+            State, `
+            @{Name='IPAddresses'; Expression={($_.NetworkAdapters).IPAddresses}}, `
+            HardDrives, `
+            @{Name='MemoryAssignedMB'; Expression={$_.MemoryAssigned / 1MB}}, `
+            Uptime, `
+            Status
+        Write-Host "----------------------"
+    }
+}
+
+# Start a virtual machine
+function Start-VirtualMachine {
+    $targetVM = Read-Host "Enter VM name to power on"
+    Get-VM $targetVM | Start-VM
+}
+
+# Stop a virtual machine
+function Stop-VirtualMachine {
+    $targetVM = Read-Host "Enter VM name to power off"
+    Get-VM $targetVM | Stop-VM
+}
+
+# Create a checkpoint for a virtual machine
+function New-VirtualMachineCheckpoint {
+    $targetVM = Read-Host "Enter VM name to create a snapshot"
+    $vm = Get-VM $targetVM
+    
+    $checkpointName = Read-Host "Enter snapshot name"
+    $vm | Checkpoint-VM -SnapshotName $checkpointName
+}
+
+# Restore a virtual machine to a previous checkpoint
+function Restore-VirtualMachineCheckpoint {
+    $targetVM = Read-Host "Enter VM name to revert to a snapshot"
+    $vm = Get-VM $targetVM
+    
+    $checkpointName = Read-Host "Enter snapshot name"
+    $vm | Restore-VMSnapshot -Name $checkpointName
+}
+
+# Modify virtual machine CPU and memory configuration
+function Set-VirtualMachineResources {
+    $targetVM = Read-Host "Enter VM name to configure"
+    $vm = Get-VM $targetVM
+    
+    # Check if VM is running
+    if ($vm.State -eq "Running") {
+        $stopConfirm = Read-Host "VM must be stopped to change resources. Stop VM now? (y/n)"
+        
+        if ($stopConfirm -eq "y") {
+            Stop-VM $targetVM -Force
+            Write-Host "VM stopped successfully"
+        } else {
+            Write-Host "Resource configuration cancelled"
+            return
+        }
+    }
+    
+    # Configure CPU
+    $cpuCount = Read-Host "Enter number of virtual processors (current: $($vm.ProcessorCount))"
+    if ($cpuCount -match '^\d+$' -and [int]$cpuCount -gt 0) {
+        Set-VMProcessor -VMName $targetVM -Count ([int]$cpuCount)
+        Write-Host "CPU count set to $cpuCount"
+    }
+    
+    # Configure Memory (in MB)
+    $memoryMB = Read-Host "Enter memory in MB (current: $($vm.MemoryStartup / 1MB))"
+    if ($memoryMB -match '^\d+$' -and [int]$memoryMB -gt 0) {
+        $memoryBytes = ([int]$memoryMB * 1MB)
+        Set-VMMemory -VMName $targetVM -StartupBytes $memoryBytes
+        Write-Host "Memory set to $memoryMB MB"
+    }
+    
+    Write-Host "`nResource configuration complete!"
+    $startConfirm = Read-Host "Would you like to start the VM? (y/n)"
+    
+    if ($startConfirm -eq "y") {
+        Start-VM -Name $targetVM
+    }
+}
+
+# Execute a command on a virtual machine
+function Invoke-VirtualMachineCommand {
+    $targetVM = Read-Host "Enter VM name to execute command on"
+    $vm = Get-VM $targetVM
+    
+    # Check if VM is running
+    if ($vm.State -ne "Running") {
+        Write-Host "VM is not running. Cannot execute commands on a stopped VM."
+        $startConfirm = Read-Host "Would you like to start the VM? (y/n)"
+        
+        if ($startConfirm -eq "y") {
+            Start-VM -Name $targetVM
+            Write-Host "Waiting for VM to start..."
+            Start-Sleep -Seconds 5
+        } else {
+            Write-Host "Command execution cancelled"
+            return
+        }
+    }
+    
+    # Get credentials for the VM
+    Write-Host "`nEnter credentials for the VM"
+    $username = Read-Host "Username"
+    $securePassword = Read-Host "Password" -AsSecureString
+    $credential = New-Object System.Management.Automation.PSCredential($username, $securePassword)
+    
+    # Get the command to execute
+    $command = Read-Host "`nEnter PowerShell command to execute"
+    
+    # Execute the command
+    try {
+        Write-Host "`nExecuting command on $targetVM..."
+        $result = Invoke-Command -VMName $targetVM -Credential $credential -ScriptBlock {
+            param($cmd)
+            Invoke-Expression $cmd
+        } -ArgumentList $command
+        
+        Write-Host "`n--- Command Output ---"
+        $result | Out-String | Write-Host
+        Write-Host "--- End Output ---`n"
+    }
+    catch {
+        Write-Host "Error executing command: $_" -ForegroundColor Red
+    }
+}
+
+# Display interactive menu and process user selection
+function Show-ManagementMenu {
+    Write-Host "`n========================================" -ForegroundColor Cyan
+    Write-Host "  Hyper-V Management Menu" -ForegroundColor Cyan
+    Write-Host "========================================" -ForegroundColor Cyan
+    Write-Host "[1] Get all VMs"
+    Write-Host "[2] Search for a specific VM"
+    Write-Host "[3] Power on a VM"
+    Write-Host "[4] Power off a VM"
+    Write-Host "[5] Create a snapshot"
+    Write-Host "[6] Revert to a snapshot"
+    Write-Host "[7] Change VM CPU and Memory"
+    Write-Host "[8] Execute command on a VM"
+    Write-Host "[9] Exit"
+    Write-Host "========================================" -ForegroundColor Cyan
+    
+    $selection = Read-Host "Enter your choice"
+    
+    switch ($selection) {
+        1 { Get-AllVirtualMachines }
+        2 { Get-SpecificVirtualMachine }
+        3 { Start-VirtualMachine }
+        4 { Stop-VirtualMachine }
+        5 { New-VirtualMachineCheckpoint }
+        6 { Restore-VirtualMachineCheckpoint }
+        7 { Set-VirtualMachineResources }
+        8 { Invoke-VirtualMachineCommand }
+        9 { exit }
+    }
+}
+
+# Main execution loop
+while ($true) {
+    Show-ManagementMenu
+}
+
+
+```
+
 
 <img width="527" height="346" alt="image" src="https://github.com/user-attachments/assets/e12944d7-462d-4f3d-81f1-ac1bcef8793e" />
 
