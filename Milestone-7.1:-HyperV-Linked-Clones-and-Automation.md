@@ -1,6 +1,6 @@
 # Milestone 7:  - HyperV - Linked Clones and Automation
 
-### Goal: Create a handful of commands to automate the process of useful processes in hyper-V.
+### Goal: Create a handful of commands to automate the process of cloning machines in hyper-V.
 
 ***
 
@@ -64,23 +64,27 @@ Deliverable 2. Provide a screenshot that shows ‘sonofubuntu’ running as well
 
 ## Automation
 
+Use the documentation on HyperV commands in powershell to help with these next deliverables. 
+
+https://learn.microsoft.com/en-us/windows-server/virtualization/hyper-v/powershell
+
 Deliverables 3-6. Provide screenshots of using powershell commands to:
 
 **3\. Stop sonofubuntu**
 
-
+<img width="732" height="176" alt="image" src="https://github.com/user-attachments/assets/c6e763ca-b9ca-40cd-bdc4-9b10e685fe92" />
 
 **4\. Take a checkpoint of sunofubuntu called snapshot1**
 
-
+<img width="1043" height="406" alt="image" src="https://github.com/user-attachments/assets/d5ee54ca-6d12-4d42-ad85-b14738553182" />
 
 **5\. Start sonofubuntu**
 
-
-
+<img width="725" height="295" alt="image" src="https://github.com/user-attachments/assets/836b74da-9f35-4a19-a791-1119f6de8f86" />
 
 **6\. Switch sonofubuntu to another network**
 
+<img width="859" height="223" alt="image" src="https://github.com/user-attachments/assets/0a759e54-082b-4c9b-8492-0dd764b7f4e7" />
 
 
 Deliverable 7.  Create a new Base VM using an OS that is not Ubuntu.
