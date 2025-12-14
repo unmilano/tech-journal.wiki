@@ -18,6 +18,13 @@ let's begin!
 
 ## Deleting Drive Partitions
 
+Deliverable 1. Submit a screenshot(s) similar to the one above showing both of your drives with only unallocated space in the partition table. 
+
+<img width="810" height="410" alt="image" src="https://github.com/user-attachments/assets/38c397cd-a87d-43a7-a03c-28a81457c40a" />
+
+<img width="914" height="588" alt="image" src="https://github.com/user-attachments/assets/612ffacf-f0d4-4303-9312-e8026f99d761" />
+
+
 ***
 
 ## Reflection
