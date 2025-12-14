@@ -214,7 +214,10 @@ while ($true) {
 
 <img width="527" height="346" alt="image" src="https://github.com/user-attachments/assets/e12944d7-462d-4f3d-81f1-ac1bcef8793e" />
 
-## Information Gathering Functions
+## Deliverable 1 & 2.  Develop two “read-only” functions (functions that retrieve data but don’t modify files or VM state at all) that
+Gives you a summary view of VMs with information about IPs, PowerState, Name
+Allows you to acquire detailed information about a given VM.  Pick 5 items of information that would be useful. 
+
 
 ### Information on all VMS
 
@@ -225,7 +228,7 @@ while ($true) {
 <img width="839" height="370" alt="image" src="https://github.com/user-attachments/assets/08a6886e-bc9b-4037-a891-ee7d66468835" />
 
 
-## Automation Functions
+## Deliverable 3-8.  Develop the following actions that can be taken against a filtered set of VMs.  Usually these can be paired without too much difficulty.  The code for poweron and poweroff is quite similar.  Here are some functions you can include.
 
 ### Starting a VM
 
