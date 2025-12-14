@@ -21,6 +21,18 @@ let's begin!
 
 ## Parent Disk
 
+create a ubuntu virtual machine, and prepare it for cloning.
+* HyperV-WAN
+* 2GB Ram, 2CPU
+* Disable Secure Root
+
+When installing go through defaults, should look like this once done with wizard, continue until complete
+<img width="708" height="520" alt="image" src="https://github.com/user-attachments/assets/fc775076-8e2a-4596-89da-212e05931a6b" />
+
+set hostname: ubuntu-super1
+added user: anthony pass: <!-- mang0BreaksRecords. -->
+
+
 ## Child Disk
 
 ## Automation
