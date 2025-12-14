@@ -90,8 +90,10 @@ Deliverables 3-6. Provide screenshots of using powershell commands to:
 Deliverable 7.  Create a new Base VM using an OS that is not Ubuntu.
 Research & write a script to automate the creation of a Linked Clone of your new OS base image using Powershell. Provide a screenshot of your successful script/command(s) and a screenshot of your running OS and the virtual properties of your child disk.
 
+<img width="948" height="510" alt="image" src="https://github.com/user-attachments/assets/d1a5c369-d6f1-4b21-b079-3d3beb7aba8d" />
 
 
 ***
 
 ## Reflection
+* Definitely felt a lot easier managing all of the commands in powershell. I think a combination of knowing the commands and the commands feeling easier to navigate were very helpful, and how specific each command was as to describing it's own function, like get-vm, and start-vm. If i had the choice I would hedge all my skills in powershell. This was very fun.
