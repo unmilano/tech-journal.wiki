@@ -20,21 +20,33 @@ let's begin!
 
 # Overview and Checklist
 
-### rw01 - A computer that sits outside the organization's network
-* add sudo user
-* configure important ip information (ip, mask, gateway, etc)
-* configure ip route to direct certain traffic to the organization's DMZ
+### rw01 - A computer that sits outside the organization's network.
+* Add sudo user
+* Configure important ip information (ip, mask, gateway, etc)
+* Configure ip route to direct certain traffic to the organization's DMZ
 
 ### fw01 - A **vyos** router/firewall that connects to the WAN (SEC-350; ISP), DMZ, and LAN networks.
 * Add and set adapters in proxmox
-* Configure hostname
+* Set hostname
 * Configure ip address configuration per the 3 interfaces
 * Set default routing rules
 * Set DNS forwarding and forwarding rules
 * Set NAT rules
 
-### web01 - The organization's Rocky web server in the DMZ'
+### web01 - The organization's Rocky web server in the DMZ.
+* Add user, set password, add to sudo (wheel) group
+* Set hostname
+* Configure important ip information (ip, mask, gateway, etc)
+* Set firewall rules
+* Configure as web server
+* Configure as rsyslog client
 
+### log01 - The organization's Rocky log server (in DMZ for now)
+* Add user, set password, add to sudo (wheel) group
+* Set hostname
+* Configure important ip information (ip, mask, gateway, etc)
+* Set firewall rules
+* Configure as rsyslog server
 
 
 
