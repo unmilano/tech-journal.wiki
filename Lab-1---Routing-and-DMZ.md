@@ -49,9 +49,6 @@ let's begin!
 * Configure as rsyslog server
 
 
-
-### log01
-
 ## Configuring rw01
 
 ## Configuring basic routing on fw01
