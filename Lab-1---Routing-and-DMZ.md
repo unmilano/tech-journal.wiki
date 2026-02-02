@@ -52,7 +52,24 @@ let's begin!
 
 
 ## Configuring rw01
+Begin by logging into prox01.cyber.local from a **champlain networked** computer.
 
+Once logged in, verify that the network that the system is on is the SEC-350-01 WAN.
+
+<img width="962" height="545" alt="1" src="https://github.com/user-attachments/assets/7851e02c-c9ce-4bfa-a2ea-86bfc7cdf653" />
+
+After verification, log into rw01. You will need to do the following:
+* Secure your champuser default account by changing the password
+* Add a new sudo user called yourname
+* Set your hostname
+* Make sure you have a static ip that matches the one in the IP assignments spreadsheet.
+
+<img width="683" height="517" alt="1 2" src="https://github.com/user-attachments/assets/364d7f91-9f60-488d-9fb5-c15dcdffd62b" />
+<img width="715" height="225" alt="1 3" src="https://github.com/user-attachments/assets/92f6eaf7-4fd7-45f0-85ce-a8c00efb97a7" />
+
+_Deliverable 1:  Using rw01's web browser, go to champlain.edu.  Take a screenshot that shows your Proxmox console name and your browser window similar to the screenshot in the lab document._
+
+<img width="1278" height="669" alt="1 4" src="https://github.com/user-attachments/assets/0f726769-2973-4bd2-855e-686ea5d175b2" />
 
 
 ## Configuring basic routing on fw01
