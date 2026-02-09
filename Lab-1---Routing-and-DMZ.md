@@ -74,7 +74,14 @@ _Deliverable 1:  Using rw01's web browser, go to champlain.edu.  Take a screensh
 
 ## Configuring basic routing on fw01
 
+For fw01, we need to set the routing information so that it is connected to the WAN (SEC-350-01-WAN), LAN (SEC-350-01-LAN-firstname.lastname), and DMZ (SEC-350-01-DMZ-firstname.lastname) networks.
+
+<img width="774" height="305" alt="image" src="https://github.com/user-attachments/assets/8edc48a6-f7b5-480a-b4a6-a6904cbcd506" />
+
+
 ## Configuring web01
+
+
 
 ## Configuring fw01 DNS forwarding
 
