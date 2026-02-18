@@ -78,7 +78,15 @@ For fw01, we need to set the routing information so that it is connected to the 
 
 <img width="774" height="305" alt="image" src="https://github.com/user-attachments/assets/8edc48a6-f7b5-480a-b4a6-a6904cbcd506" />
 
+Before we do any VyOS configuration, we need to set the hostname of the machine. This is done doing the following commands below:
 
+```
+configure
+set system host-name fw01-anthony
+commit
+save
+exit
+```
 
 ## Configuring web01
 
