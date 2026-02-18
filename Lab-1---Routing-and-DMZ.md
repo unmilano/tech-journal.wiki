@@ -92,7 +92,6 @@ exit
 We need to assign the IP addresses, and label the machines. A similar process is done here:
 
 ```
-
 configure
 set interfaces ethernet eth0 description SEC350-WAN
 set interfaces ethernet eth1 description ANTHONY-DMZ
