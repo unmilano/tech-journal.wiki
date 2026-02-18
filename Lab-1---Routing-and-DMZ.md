@@ -89,6 +89,14 @@ save
 exit
 ```
 
+We need to assign the IP addresses, and label the machines. A similar process is done here:
+
+```
+
+
+
+```
+
 ## Configuring web01
 
 
