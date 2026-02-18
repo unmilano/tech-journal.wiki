@@ -15,6 +15,7 @@ Simple and basic exercise. Gets us into the rhythm of things.
     * [Default Passwords](https://docs.google.com/document/d/1fcpDM_TmJ75yYSKNXb5NnISJD7Dgw01Id0zOl6W3wAw/edit?tab=t.0#heading=h.m87nwp9nkyur)
     * rw **user**: champuser **pass**: <!-- mang0BreaksRecords. -->
     * rw admin **user**: anthonyapostol **pass**: <!-- mang0BreaksRecords. -->
+    * vyos admin **user**: vyos **pass**: <!-- Ch@mpl@1n!25 -->
     
 
 
@@ -78,7 +79,7 @@ For fw01, we need to set the routing information so that it is connected to the 
 
 <img width="774" height="305" alt="image" src="https://github.com/user-attachments/assets/8edc48a6-f7b5-480a-b4a6-a6904cbcd506" />
 
-Before we do any VyOS configuration, we need to set the hostname of the machine. This is done doing the following commands below:
+Before we do any VyOS configuration, we need to set the hostname of the machine. This is done doing the following commands below, after you log into the machine:
 
 ```
 configure
