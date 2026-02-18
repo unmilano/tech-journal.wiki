@@ -102,8 +102,11 @@ set interfaces ethernet eth2 address 172.16.150.2/24
 commit
 save
 exit
-
 ```
+
+Once complete it should look like this:
+<img width="1135" height="359" alt="image" src="https://github.com/user-attachments/assets/de06572a-7b7e-4ecb-ab0d-7370744628b2" />
+
 
 ## Configuring web01
 
