@@ -66,10 +66,9 @@ Then configure the following IP information:
 * Primary DNS: **192.168.4.4**
 * Secondary DNS: **192.168.4.5**
 * Hostname: super1
+**Custom DNS Suffixes**
+* cyber.local
 
-
-
-<img width="788" height="400" alt="image" src="https://github.com/user-attachments/assets/25831a7a-7585-4448-8dec-1c9c7ce8332d" />
 
 
 ## ISOs and Networking
