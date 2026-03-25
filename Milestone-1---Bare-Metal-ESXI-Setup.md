@@ -69,6 +69,9 @@ Then configure the following IP information:
 **Custom DNS Suffixes**
 * cyber.local
 
+Make sure to restart the network just in case anything needs to be reset!
+
+<img width="621" height="259" alt="image" src="https://github.com/user-attachments/assets/514e4175-ae8a-4fc3-b6ce-4a68da555ea5" />
 
 
 ## ISOs and Networking
