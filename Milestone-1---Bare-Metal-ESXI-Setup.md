@@ -16,4 +16,15 @@ Simple and basic exercise. Gets us into the rhythm of things.
     * NET user: **** password: <!--  -->
     * MGMT user: **** password: <!--  -->
 
+## EXSI Install
+
+
+## ISOs and Networking
+
+
+## 480-FW
+
+
+## Xubuntu
+
 
