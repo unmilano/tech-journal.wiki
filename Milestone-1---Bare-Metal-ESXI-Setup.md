@@ -53,6 +53,24 @@ Login using root and your default password to begin configuration.
 
 On this screen, navigate to **Configure Management Network**
 
+<img width="782" height="317" alt="image" src="https://github.com/user-attachments/assets/f418510a-39a4-43ec-a6ad-feb22fe82710" />
+
+Then configure the following IP information:
+
+**Network Adapter** -> select vmnic1 (connected adapter)
+**IPV4 Info**
+* IP: **192.168.3.201**
+* Subnet: **255.255.255.0**
+* Default Gateway: **192.168.3.250
+**DNS Configuration**
+* Primary DNS: **192.168.4.4**
+* Secondary DNS: **192.168.4.5**
+* Hostname: super1
+
+
+
+<img width="788" height="400" alt="image" src="https://github.com/user-attachments/assets/25831a7a-7585-4448-8dec-1c9c7ce8332d" />
+
 
 ## ISOs and Networking
 
