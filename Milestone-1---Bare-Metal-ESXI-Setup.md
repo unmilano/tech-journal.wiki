@@ -21,15 +21,27 @@ Simple and basic exercise. Gets us into the rhythm of things.
 ### Prerequistes
 Similar to our install in SYS-350. We do the following before installing into the server:
 
+* Learn your assigned IP for logging into IPMI
+* Learn your credentials for logging into IPMI
 * Create a bootable usb using rufus and the iso used to boot to ESXi: ```ESXI-Installer-8.0-20513097.x86_64.iso```
   * Notably in FAT32, not NTFS.
   * Common issue: installing in rufus using the iso while it's the device it's installing will always fail the install. Make sure to put the .iso in a separate folder before you install.
 
 ### Config
+Press enter and accept all the screens until you get to the disk install. Always choose the smaller of the two. The leftover storage might matter for later labs.
+
+<img width="743" height="410" alt="image" src="https://github.com/user-attachments/assets/b4669d79-dfc7-4783-9bd5-448e5798489e" />
+
+* Pick your language (in our case **US English Default**), and then choose your root password.
+* EXSi root password: <!-- mang0BreaksRecords. -->
+<img width="730" height="486" alt="image" src="https://github.com/user-attachments/assets/2552eb89-f480-455b-bd56-13ba3871fe54" />
+
+Continue pressing enter, accept the warning and repartition the disk.
+
+<img width="670" height="263" alt="image" src="https://github.com/user-attachments/assets/1aa1483b-650c-468a-807e-f6559131469e" />
 
 
 
-* 
 
 ## ISOs and Networking
 
