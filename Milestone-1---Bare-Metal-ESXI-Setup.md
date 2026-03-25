@@ -41,6 +41,11 @@ Continue pressing enter, accept the warning, and repartition the disk.
 
 <img width="670" height="263" alt="image" src="https://github.com/user-attachments/assets/1aa1483b-650c-468a-807e-f6559131469e" />
 
+Once that is complete, reboot the system!
+
+<img width="518" height="343" alt="image" src="https://github.com/user-attachments/assets/a32504d6-2da9-48f4-b4b9-11be5492d12d" />
+
+
 
 
 
