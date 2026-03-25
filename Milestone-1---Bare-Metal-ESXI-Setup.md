@@ -45,8 +45,13 @@ Once that is complete, reboot the system!
 
 <img width="518" height="343" alt="image" src="https://github.com/user-attachments/assets/a32504d6-2da9-48f4-b4b9-11be5492d12d" />
 
+Once the reboot is complete and the system completely boots into ESXi, press F2 to customize the system.
 
+<img width="782" height="564" alt="image" src="https://github.com/user-attachments/assets/9c88bd78-f5a1-447b-80cd-dbdd52a18a77" />
 
+Login using root and your default password to begin configuration.
+
+On this screen, navigate to **Configure Management Network**
 
 
 ## ISOs and Networking
