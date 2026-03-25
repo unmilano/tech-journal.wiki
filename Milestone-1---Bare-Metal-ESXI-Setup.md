@@ -34,6 +34,7 @@ Press enter and accept all the screens until you get to the disk install. Always
 
 Pick your language (in our case **US English Default**), and then choose your root password.
 EXSi root password: <!-- mang0BreaksRecords. -->
+
 <img width="730" height="486" alt="image" src="https://github.com/user-attachments/assets/2552eb89-f480-455b-bd56-13ba3871fe54" />
 
 Continue pressing enter, accept the warning, and repartition the disk.
