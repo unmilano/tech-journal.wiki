@@ -18,6 +18,18 @@ Simple and basic exercise. Gets us into the rhythm of things.
 
 ## EXSI Install
 
+### Prerequistes
+Similar to our install in SYS-350. We do the following before installing into the server:
+
+* Create a bootable usb using rufus and the iso used to boot to ESXi: ```ESXI-Installer-8.0-20513097.x86_64.iso```
+  * Notably in FAT32, not NTFS.
+  * Common issue: installing in rufus using the iso while it's the device it's installing will always fail the install. Make sure to put the .iso in a separate folder before you install.
+
+### Config
+
+
+
+* 
 
 ## ISOs and Networking
 
