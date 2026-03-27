@@ -79,6 +79,8 @@ Now we can access EXSi, using the IP we just assigned!
 
 
 ## ISOs and Networking
+### (Re)Creating a Datastore
+
 
 
 ## 480-FW
