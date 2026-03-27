@@ -73,6 +73,10 @@ Make sure to restart the network just in case anything needs to be reset!
 
 <img width="621" height="259" alt="image" src="https://github.com/user-attachments/assets/514e4175-ae8a-4fc3-b6ce-4a68da555ea5" />
 
+Now we can access EXSi, using the IP we just assigned!
+
+<img width="1065" height="441" alt="image" src="https://github.com/user-attachments/assets/05a808d8-a978-4922-aad6-7eded7aa6cb8" />
+
 
 ## ISOs and Networking
 
