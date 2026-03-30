@@ -107,6 +107,22 @@ exit
 Once complete it should look like this:
 <img width="1135" height="359" alt="image" src="https://github.com/user-attachments/assets/de06572a-7b7e-4ecb-ab0d-7370744628b2" />
 
+### Gateway and DNS
+The SEC350-WAN interface on fw01 needs to be informed on how to get out to the internet.  We will set both the default gateway and DNS server to the SEC350-Gateway Firewall at 10.0.17.2.
+
+```
+configure
+set protocols static route 0.0.0.0/0 next-hop 10.0.17.2
+set system name-server 10.0.17.2
+commit
+save
+exit
+```
+
+_Deliverable 2.  Successfully ping google.com and provide a screenshot similar to the one below._
+
+<img width="831" height="192" alt="image" src="https://github.com/user-attachments/assets/9d79c0db-13fe-440f-8366-4973f02ed66c" />
+
 
 ## Configuring web01
 
