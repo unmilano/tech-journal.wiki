@@ -128,6 +128,15 @@ _Deliverable 2.  Successfully ping google.com and provide a screenshot similar t
 
 Web01 is a Rocky Web Server that should be placed on the DMZ Network with the IP Address of 172.16.50.3/29.  Ensure web01’s network adapter is on the SEC350-DMZ Network.
 
+<img width="643" height="525" alt="image" src="https://github.com/user-attachments/assets/e9678ba9-6bb7-4d2c-82d4-73987d9467b0" />
+
+Complete the following:
+* set the IP to 172.16.50.3/29
+* add a sudo user named anthony
+* change the hostname to web01-anthony
+* set the gateway to
+* set the DNS servers
+* everything needs to automatically connect
 
 
 
