@@ -126,6 +126,9 @@ _Deliverable 2.  Successfully ping google.com and provide a screenshot similar t
 
 ## Configuring web01
 
+Web01 is a Rocky Web Server that should be placed on the DMZ Network with the IP Address of 172.16.50.3/29.  Ensure web01’s network adapter is on the SEC350-DMZ Network.
+
+
 
 
 ## Configuring fw01 DNS forwarding
