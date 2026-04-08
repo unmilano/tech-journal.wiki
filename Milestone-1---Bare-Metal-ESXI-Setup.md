@@ -15,6 +15,7 @@ Simple and basic exercise. Gets us into the rhythm of things.
     * SuperMicro **management** IP: **192.168.3.201**
     * NET user: **** password: <!--  -->
     * MGMT user: **** password: <!--  -->
+    * 480-fw user: **vyos** password: <!--vyos-->
 
 ## EXSI Install
 
