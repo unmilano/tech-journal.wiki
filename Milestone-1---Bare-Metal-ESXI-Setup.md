@@ -155,8 +155,12 @@ y (would you like to reboot?)
 
 Configuring IP and Networking Information
 
-```
+* Delete the current interface's networking info
 
+```
+~$configure
+#delete interfaces ethernet eth0
+#delete interfaces ethernet eth1
 
 
 ```
