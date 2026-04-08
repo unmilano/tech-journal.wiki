@@ -130,6 +130,8 @@ Vyos VM Settings:
 <img width="939" height="601" alt="image" src="https://github.com/user-attachments/assets/ffc45a74-834a-4d62-a7a4-0054c5e2f884" />
 <img width="657" height="390" alt="image" src="https://github.com/user-attachments/assets/775ff4ff-3ee4-42f5-9267-bfd6cd42876d" />
 
+### Configuration
+
 
 
 
