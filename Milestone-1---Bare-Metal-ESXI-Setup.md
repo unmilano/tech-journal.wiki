@@ -100,7 +100,7 @@ Enabling SSH to this machine for future use.
 Uploading vyos as it is necessary for this lab.
 <img width="743" height="251" alt="image" src="https://github.com/user-attachments/assets/be18577a-622e-46d5-9b2d-c72eef6fce6e" />
 
-
+## Networking and Cabling
 
 ## 480-FW
 
