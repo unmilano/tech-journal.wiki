@@ -138,7 +138,7 @@ After logging into vyos, execute the following:
 
 ```
 install image
-yes (would you like to continue?)
+vyos@vyos:~$yes (would you like to continue?)
 auto (Partition [Auto/Parted/Skip])
 sda (Install the image on [sda])
 yes (Continue? [yes/no])
