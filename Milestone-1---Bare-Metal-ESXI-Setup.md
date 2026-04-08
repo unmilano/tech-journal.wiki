@@ -165,6 +165,14 @@ Configuring IP and Networking Information
 #save
 ```
 
+Set DNS and DHCP for current network (cyber.local)
+```
+~$configure
+#set interfaces ethernet eth0 address dhcp
+#set service ssh listen-address 0.0.0.0
+#commit
+#save
+```
 
 
 
