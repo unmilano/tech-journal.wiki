@@ -144,6 +144,9 @@ sda (Install the image on [sda])
 yes (Continue? [yes/no])
 auto (How big of a root partition should i create?)
 auto (what would you like to name this image? [1.4-rolling-2023....])
+auto (which one should i copy to sda? (/opt/vyatta/etc/config/config.boot)
+type in vyos password (admin)
+sda (which drive should GRUB modify the partition for?)
 ```
 
 
