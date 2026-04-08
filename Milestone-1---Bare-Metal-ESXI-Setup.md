@@ -106,6 +106,7 @@ Adding a virtual switch; don't forget to remove the uplink
 <img width="822" height="364" alt="image" src="https://github.com/user-attachments/assets/7d8ef0e8-bd30-431f-b349-931e8adabc11" />
 
 Adding a port group; connect to 480-WAN
+
 <img width="490" height="309" alt="image" src="https://github.com/user-attachments/assets/46bb01ae-a01f-45d7-834d-7f77fc1a3aaf" />
 
 
