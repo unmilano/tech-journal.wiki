@@ -81,6 +81,11 @@ Now we can access EXSi, using the IP we just assigned!
 ## ISOs and Networking
 ### (Re)Creating a Datastore
 
+**Don't forget to create another datastore if you need. This will be used to store our vms.
+
+<img width="1542" height="648" alt="image" src="https://github.com/user-attachments/assets/c68ec7c6-8d56-4b49-9c6e-62bc735bfb9a" />
+<img width="932" height="450" alt="image" src="https://github.com/user-attachments/assets/99dd4bce-f116-4b0c-97db-cf96a77c12b0" />
+<img width="1022" height="166" alt="image" src="https://github.com/user-attachments/assets/151329f7-97fa-4627-9c76-238dd76250e7" />
 
 
 ## 480-FW
