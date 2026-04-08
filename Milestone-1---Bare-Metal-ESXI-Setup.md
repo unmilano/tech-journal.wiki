@@ -183,6 +183,8 @@ Create a snapshot for the VM
 <img width="473" height="441" alt="image" src="https://github.com/user-attachments/assets/a179d445-b808-4890-a266-bb3d11d21afe" />
 
 
+(left the fw config video at around 12:30-12:45)
+
 ## Xubuntu
 
 
