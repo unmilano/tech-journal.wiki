@@ -110,6 +110,27 @@ Adding a port group; connect to 480-WAN
 
 
 ## 480-FW
+### Installing Vyos
+Creating the VM for the firewall in our exsi interface.
+
+<img width="946" height="598" alt="image" src="https://github.com/user-attachments/assets/126863f1-f173-4d7e-ade3-1ce8a383e9d6" />
+<img width="958" height="601" alt="image" src="https://github.com/user-attachments/assets/cc8696a0-93c6-419a-992b-c77a2f51d255" />
+<img width="953" height="600" alt="image" src="https://github.com/user-attachments/assets/a178ce3e-e9eb-4fa7-863d-8e643373a493" />
+
+Vyos VM Settings:
+
+* 1 CPU
+* 2048 MB RAM
+* 16 GB HDD
+* Thinly Provisioned
+* VMWare Paravirtual
+* 2 Network Adapters on cyber.local
+* vyos ISO in CD drive, don't forget to select **Connect at power on**
+
+<img width="939" height="601" alt="image" src="https://github.com/user-attachments/assets/ffc45a74-834a-4d62-a7a4-0054c5e2f884" />
+<img width="657" height="390" alt="image" src="https://github.com/user-attachments/assets/775ff4ff-3ee4-42f5-9267-bfd6cd42876d" />
+
+
 
 
 ## Xubuntu
