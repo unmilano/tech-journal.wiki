@@ -102,6 +102,9 @@ Uploading vyos as it is necessary for this lab.
 
 ### Networking and Cabling
 
+Adding a virtual switch; don't forget to remove the uplink
+<img width="822" height="364" alt="image" src="https://github.com/user-attachments/assets/7d8ef0e8-bd30-431f-b349-931e8adabc11" />
+
 
 
 ## 480-FW
