@@ -159,11 +159,13 @@ Configuring IP and Networking Information
 
 ```
 ~$configure
-#delete interfaces ethernet eth0
-#delete interfaces ethernet eth1
-
-
+#delete interfaces ethernet eth0 hw-id
+#delete interfaces ethernet eth1 hw-id
+#commit
+#save
 ```
+
+
 
 
 ## Xubuntu
