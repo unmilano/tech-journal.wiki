@@ -138,6 +138,7 @@ After logging into vyos, execute the following:
 
 ```
 vyos@vyos:~$install image
+
 yes (would you like to continue?)
 auto (Partition [Auto/Parted/Skip])
 sda (Install the image on [sda])
@@ -147,6 +148,7 @@ auto (what would you like to name this image? [1.4-rolling-2023....])
 auto (which one should i copy to sda? (/opt/vyatta/etc/config/config.boot)
 type in vyos password (admin)
 sda (which drive should GRUB modify the partition for?)
+
 vyos@vyos:~$reboot
 y (would you like to reboot?)
 ```
