@@ -134,7 +134,17 @@ Vyos VM Settings:
 
 ### Configuration
 
+After logging into vyos, execute the following:
 
+```
+install image
+yes (would you like to continue?)
+auto (Partition [Auto/Parted/Skip])
+sda (Install the image on [sda])
+yes (Continue? [yes/no])
+auto (How big of a root partition should i create?)
+auto (what would you like to name this image? [1.4-rolling-2023....])
+```
 
 
 ## Xubuntu
