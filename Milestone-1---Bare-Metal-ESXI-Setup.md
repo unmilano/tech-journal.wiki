@@ -180,6 +180,8 @@ Set the disk drive to host device
 
 Create a snapshot for the VM
 
+<img width="473" height="441" alt="image" src="https://github.com/user-attachments/assets/a179d445-b808-4890-a266-bb3d11d21afe" />
+
 
 ## Xubuntu
 
