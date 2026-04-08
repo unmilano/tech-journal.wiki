@@ -92,15 +92,17 @@ Adding an isos folder for future use.
 <img width="626" height="152" alt="image" src="https://github.com/user-attachments/assets/2cffb0f9-6de7-4503-af49-37bc77bfecc9" />
 <img width="605" height="327" alt="image" src="https://github.com/user-attachments/assets/d391da87-ab34-4fc6-84cb-b0a034ebbfb5" />
 
-## Miscellaneous Preparations
+### Miscellaneous Preparations
 
 Enabling SSH to this machine for future use.
 <img width="1167" height="437" alt="image" src="https://github.com/user-attachments/assets/e4d03c57-34a3-4874-8189-8f206f33bb3f" />
 
 Uploading vyos as it is necessary for this lab.
-<img width="743" height="251" alt="image" src="https://github.com/user-attachments/assets/be18577a-622e-46d5-9b2d-c72eef6fce6e" />
+<img width="743" height="251" alt="image" src="https://github.com/user-attachments/assets/28de2df2-6b28-43fe-83af-9d1517220a43" />
 
-## Networking and Cabling
+### Networking and Cabling
+
+
 
 ## 480-FW
 
