@@ -153,6 +153,14 @@ vyos@vyos:~$reboot
 y (would you like to reboot?)
 ```
 
+Configuring IP and Networking Information
+
+```
+
+
+
+```
+
 
 ## Xubuntu
 
