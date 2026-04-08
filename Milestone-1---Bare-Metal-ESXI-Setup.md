@@ -174,6 +174,10 @@ Set DNS and DHCP for current network (cyber.local)
 #save
 ```
 
+Set the disk drive to host device
+
+<img width="735" height="362" alt="image" src="https://github.com/user-attachments/assets/a5fec544-7257-49cf-b242-4ec0246c795f" />
+
 
 
 ## Xubuntu
