@@ -182,8 +182,16 @@ Create a snapshot for the VM
 
 <img width="473" height="441" alt="image" src="https://github.com/user-attachments/assets/a179d445-b808-4890-a266-bb3d11d21afe" />
 
+Set the network interfaces to the ones in the network assignments
+```
+$configure
+#delete interfaces ethernet eth0 address dhcp
+#set interfaces ethernet eth0 address 192.168.3.11/24
+#set interfaces ethernet eth1 address 10.0.17.2/24
+#commit
+#save
+```
 
-(left the fw config video at around 12:30-12:45)
 
 ## Xubuntu
 
