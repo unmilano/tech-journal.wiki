@@ -192,6 +192,17 @@ $configure
 #save
 ```
 
+Set other miscellaneous networking information (static route, descriptions, DNS, etc)
+```
+$configure
+#set protocols static route 0.0.0.0/0 next-hop 192.168.3.250
+#set interfaces ethernet eth0 description CYBERLAB
+#set interfaces ethernet eth1 description 480-WAN
+#set system name-server 192.168.4.4
+#set system name-server 192.168.4.4=5
+#set service dns forwarding listen-address 10.0.17.2
+#set service dns forwarding allow-from 10.0.17.0/24
+```
 
 ## Xubuntu
 
