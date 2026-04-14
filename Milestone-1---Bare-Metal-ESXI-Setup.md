@@ -16,6 +16,7 @@ Simple and basic exercise. Gets us into the rhythm of things.
     * NET user: **** password: <!--  -->
     * MGMT user: **** password: <!--  -->
     * 480-fw user: **vyos** password: <!--vyos-->
+    * xubuntu-wan user: **anthony** password: <!--mang0BreaksRecords.-->
 
 ## EXSI Install
 
@@ -212,8 +213,21 @@ $configure
 ```
 
 ## Xubuntu
+### Creating the Xubuntu VM
+Go into Virtual Machines, then select Create / Register VM, then select the following:
 
+* Creation Type: Create a new virtual machine
+* Name & Guest OS: EXSi 8.0 Compatibility, Linux, and Ubuntu Linux (64-Bit)
+* Select Storage: Smaller of the two, or whichever has vms already installed in it
+* Customize Settings: 2 CPU, 3GB RAM, 30GB HDD, Thinly Provisioned, VM Network Adapter, xubuntu iso
+* Complete!
 
+<img width="944" height="601" alt="image" src="https://github.com/user-attachments/assets/075a975e-065f-4df0-bc88-5467532457d3" />
+<img width="1008" height="670" alt="image" src="https://github.com/user-attachments/assets/bc26bd4a-e878-4092-a28f-6b72535b7bfd" />
 
+When going through Xubuntu installation: make sure to do the **minimal installation**.
+
+* Name: Anthony
+* Hostname: xubuntu-wan
 
 
