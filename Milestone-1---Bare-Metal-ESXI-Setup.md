@@ -230,4 +230,19 @@ When going through Xubuntu installation: make sure to do the **minimal installat
 * Name: Anthony
 * Hostname: xubuntu-wan
 
+Also executed this script: [xubuntu script](https://raw.githubusercontent.com/gmcyber/RangeControl/main/src/scripts/base-vms/ubuntu-desktop.sh)
+
+Created Base Snapshot before all configuration:
+<img width="1038" height="499" alt="image" src="https://github.com/user-attachments/assets/44ee1df3-8491-498a-b1ff-29e4e1899cab" />
+
+### Configuring to demonstrate test case
+
+Created xubuntu-wan admin user:
+
+```
+
+
+```
+
+Networking Configurations:
 
