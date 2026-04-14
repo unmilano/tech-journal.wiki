@@ -245,4 +245,5 @@ Created xubuntu-wan admin user:
 ```
 
 Networking Configurations:
+**Make sure to set to 480-WAN for your network adapter in the xubuntu machine before starting anything**
 
