@@ -1,6 +1,6 @@
 # Milestone 2.1: AD
 
-### Goal: Install and set upa sysprepped windows server 19 baseline.
+### Goal: Install and set up a sysprepped windows server 19 baseline.
 
 ***
 
