@@ -16,3 +16,14 @@
     * 480-fw user: **vyos** password: <!--vyos-->
     * xubuntu-wan user: **anthony** password: <!--mang0BreaksRecords.-->
 
+
+## Installing Windows Server 2019
+
+
+### Install VMware tools
+
+
+## Configuring Windows Server 2019
+
+
+
