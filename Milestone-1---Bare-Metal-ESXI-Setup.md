@@ -237,13 +237,6 @@ Created Base Snapshot before all configuration:
 
 ### Configuring to demonstrate test case
 
-Created xubuntu-wan admin user:
-
-```
-
-
-```
-
 Networking Configurations:
 **Make sure to set to 480-WAN for your network adapter in the xubuntu machine before starting anything**
 
