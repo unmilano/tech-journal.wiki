@@ -51,8 +51,16 @@ In most cases the typical selection is fine.
 
 ## Configuring Windows Server 2019
 
+Network Config
 * Open Powershell, enter ‘sconfig’
 * Select 5: Change to manual windows updates
 * Select 9: Change timezone to Eastern
 * Select 6: Install updates - ALL (you will need an internet connection, or it will say ‘no applicable updates’)
 
+Should look like this once complete. Always check to install updates before going forward from here.
+
+<img width="856" height="458" alt="image" src="https://github.com/user-attachments/assets/f5a5d674-0093-434d-b65d-5c64a1ab0b83" />
+
+Sysprep
+Use these commands from here to sysprep the vm.
+[Windows Server 2019 Sysprep](https://raw.githubusercontent.com/gmcyber/RangeControl/main/src/scripts/base-vms/windows/windows-prep.ps1)
