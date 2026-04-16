@@ -15,13 +15,42 @@
     * MGMT user: **** password: <!--  -->
     * 480-fw user: **vyos** password: <!--vyos-->
     * xubuntu-wan user: **anthony** password: <!--mang0BreaksRecords.-->
-
+    * dc1 user: **administrator** password: <!--mang0BreaksRecords.-->
 
 ## Installing Windows Server 2019
+Similar to installing xubnutu, we will be doing the following:
+
+Installing the VM to the ESXI host
+* Don't forget to **not** enable windows virtualization based security
+<img width="692" height="455" alt="image" src="https://github.com/user-attachments/assets/bc613e02-b4c5-4c4d-83ab-bd7a350f0eaa" />
+
+
+
+Configuring the VM hardware settings
+* Should look like this (2 CPUs, 4GB RAM, 90 GB HDD, on the VM Network, with the ISO in the Disk drive)
+<img width="694" height="501" alt="image" src="https://github.com/user-attachments/assets/eb2786e7-5983-4f5f-b761-3f208c438ef3" />
+
+
+
+Preliminary Configurations in Windows Server
+Unless specified otherwise, all selections will be defaults.
+
+Select standard evaluation
+<img width="712" height="531" alt="image" src="https://github.com/user-attachments/assets/846edd0e-8d8b-4193-bf19-bd40c1a8ae2f" />
+
+Select Custom:
+<img width="698" height="552" alt="image" src="https://github.com/user-attachments/assets/4d1c6ba0-7280-4a58-9a5e-eec42354fc21" />
+
+Set admin password:
+User: Administrator Pass: <!--mang0BreaksRecords.-->
+
+Installing VMWare Tools
+
 
 
 ### Install VMware tools
-
+In the host console, click the cog in the top right -> guest OS -> install vmware tools, this mounts to VM, then run in OS.
+In most cases the typical selection is fine. 
 
 ## Configuring Windows Server 2019
 
