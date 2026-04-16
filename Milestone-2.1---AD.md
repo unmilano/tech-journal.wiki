@@ -62,5 +62,5 @@ Should look like this once complete. Always check to install updates before goin
 <img width="856" height="458" alt="image" src="https://github.com/user-attachments/assets/f5a5d674-0093-434d-b65d-5c64a1ab0b83" />
 
 Sysprep
-Use these commands from here to sysprep the vm.
+Use these commands from here in powershell to sysprep the vm.
 [Windows Server 2019 Sysprep](https://raw.githubusercontent.com/gmcyber/RangeControl/main/src/scripts/base-vms/windows/windows-prep.ps1)
