@@ -45,15 +45,14 @@ Select Custom:
 Set admin password:
 User: Administrator Pass: <!--mang0BreaksRecords.-->
 
-Installing VMWare Tools
-
-
-
 ### Install VMware tools
 In the host console, click the cog in the top right -> guest OS -> install vmware tools, this mounts to VM, then run in OS.
 In most cases the typical selection is fine. 
 
 ## Configuring Windows Server 2019
 
-
+* Open Powershell, enter ‘sconfig’
+* Select 5: Change to manual windows updates
+* Select 9: Change timezone to Eastern
+* Select 6: Install updates - ALL (you will need an internet connection, or it will say ‘no applicable updates’)
 
