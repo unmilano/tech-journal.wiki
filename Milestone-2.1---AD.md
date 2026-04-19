@@ -73,3 +73,28 @@ Edit VM settings and change CDROM to Host Device (it can remain ‘connected’)
 Make sure you’re VM is powered off and take a snapshot, name it ‘Base’
 
 ### Windows Server Config
+Change the segment to 480-WAN set an ip of 10.0.17.4/24 and a hostname of dc1, you will want DNS and Gateway pointing to vyos:10.0.17.2 initially
+Do remember to rename the computer before installing the forest if you didn't set it already.
+
+<img width="608" height="335" alt="image" src="https://github.com/user-attachments/assets/6ec0ed10-4323-4bff-9f08-ef8608ab2751" />
+<img width="542" height="277" alt="image" src="https://github.com/user-attachments/assets/5cd1d113-c5a1-444d-8d0d-f83bd423296d" />
+
+Installing ADDS
+
+Installing DNS
+* Creating A and PTR entries for:
+    * vcenter.yourname.local at 10.0.17.3
+    * 480-fw as 10.0.17.2
+    * xubuntu-wan at 10.0.17.100
+    * dc1 (just PTR needs to be added) at 10.0.17.4
+
+install dhcp services
+    * this is a good [reference](https://medium.com/@droidmlwr/install-ad-ds-dns-and-dhcp-using-powershell-on-windows-server-2016-ac331e5988a7)
+    * create a dhcp scope from 10.0.17.101-150
+    * router should be 10.0.17.2
+    * dns server should be 10.0.17.4
+    * make sure to create a named domain admin (yourname-adm.yourlastname.local)
+
+
+
+
