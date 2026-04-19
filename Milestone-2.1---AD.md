@@ -61,6 +61,15 @@ Should look like this once complete. Always check to install updates before goin
 
 <img width="856" height="458" alt="image" src="https://github.com/user-attachments/assets/f5a5d674-0093-434d-b65d-5c64a1ab0b83" />
 
-Sysprep
+### Sysprep
 Use these commands from here in powershell to sysprep the vm.
 [Windows Server 2019 Sysprep](https://raw.githubusercontent.com/gmcyber/RangeControl/main/src/scripts/base-vms/windows/windows-prep.ps1)
+
+
+Finally, shut down and remove the CD/ISO from the VM in VM settings in ESXI
+Before snapshotting, double check to make sure that your Server19 VM has no MAC address in ESXI
+If it does, edit the VM settings, remove network adapter, and readd
+Edit VM settings and change CDROM to Host Device (it can remain ‘connected’)
+Make sure you’re VM is powered off and take a snapshot, name it ‘Base’
+
+### Windows Server Config
