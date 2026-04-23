@@ -80,6 +80,13 @@ set service dns forwarding system
 
 ## Configure mgmt02
 
+Place mgmt02 on the mgmt segment
+
+<img width="832" height="57" alt="image" src="https://github.com/user-attachments/assets/61f84b53-c3ea-4f3f-9a4d-b8014e0f5d7e" />
+
+I added a new user to the admin group, changed champuser password, configured the network settings, and changed the hostname
+
+
 ## RIP on FW1 and FW-MGMT
 
 ## Configure server Wazuh
