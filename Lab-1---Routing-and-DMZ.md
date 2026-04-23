@@ -161,15 +161,29 @@ Tell fw01 to forward DNS requests from the DMZ interface.
 <img width="717" height="249" alt="image" src="https://github.com/user-attachments/assets/b41ac242-686f-417c-9a5d-fbdc12856bbd" />
 
 _Deliverable 4:  Submit a successful ping to google.com from web01, and make sure your hostname is correct as well._
-<img width="738" height="78" alt="image" src="https://github.com/user-attachments/assets/cdac510f-dc5e-42e7-b56c-41b64a92b535" />
-
+<img width="766" height="186" alt="image" src="https://github.com/user-attachments/assets/2c260eb7-5e22-4418-ad4b-8e11a6c8e5a1" />
 
 
 ## Configuring log01
 
+...
+
 ## Configuring httpd and firewall on web01
 
+set the networking information, don't forget to also edit the routing information to that any address in the DMZ routes via the firewall's WAN interface.
+
+<img width="518" height="547" alt="image" src="https://github.com/user-attachments/assets/8ab6cb79-9737-49fd-8d9a-f7bb
+
+_Deliverable 6:  Submit a screenshot showing rw01 successfully browsing the test page on your httpd server._
+
+<img width="550" height="314" alt="image" src="https://github.com/user-attachments/assets/40d4c11c-131b-4679-9d69-2074b7b50f8f" />
+
+
 ## Configuring rsyslog services on log01
+
+..
+
+## Vyos Journal Entry
 
 ___
 
