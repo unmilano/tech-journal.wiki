@@ -186,7 +186,7 @@ _Deliverable 6:  Submit a screenshot showing rw01 successfully browsing the test
 
 ## Vyos Journal Entry
 
-_Deliverable 9.  VYOS Tech Journal Entry.  Create an entry in your Tech Journal on vyos. Make sure you document the commands used throughout the course of this lab, like setting the hostname, interfaces, gateway, nat and dns forwarding. Provide a link. _
+_Deliverable 9.  VYOS Tech Journal Entry.  Create an entry in your Tech Journal on vyos. Make sure you document the commands used throughout the course of this lab, like setting the hostname, interfaces, gateway, nat and dns forwarding. Provide a link._
 
 ### Setting Interfaces
 
