@@ -141,6 +141,29 @@ Complete the following:
 
 
 ## Configuring fw01 DNS forwarding
+```
+configure
+set nat source rule 10 description "NAT FROM DMZ to WAN"
+set nat source rule 10 outbound-interface name eth0
+set nat source rule 10 source address 172.16.50.0/29
+set nat source rule 10 translation address masquerade
+commit
+save
+```
+
+<img width="775" height="282" alt="image" src="https://github.com/user-attachments/assets/1f8fb8d9-b782-4029-8b65-581d52a1b954" />
+
+_Deliverable 3:  Provide a screenshot of a successful ping from web01 to 8.8.8.8 followed by a failed DNS lookup for google.com._
+<img width="619" height="189" alt="image" src="https://github.com/user-attachments/assets/a3aa1b19-de5c-4e96-b947-78464783cd92" />
+
+Tell fw01 to forward DNS requests from the DMZ interface.
+
+<img width="717" height="249" alt="image" src="https://github.com/user-attachments/assets/b41ac242-686f-417c-9a5d-fbdc12856bbd" />
+
+_Deliverable 4:  Submit a successful ping to google.com from web01, and make sure your hostname is correct as well._
+<img width="738" height="78" alt="image" src="https://github.com/user-attachments/assets/cdac510f-dc5e-42e7-b56c-41b64a92b535" />
+
+
 
 ## Configuring log01
 
