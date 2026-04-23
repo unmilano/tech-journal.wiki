@@ -61,6 +61,8 @@ configure interfaces
 
 <img width="672" height="152" alt="image" src="https://github.com/user-attachments/assets/1c82653c-0e6a-4564-9156-73514cfdf69c" />
 
+<img width="839" height="259" alt="image" src="https://github.com/user-attachments/assets/df7342e0-d153-4f09-ab7c-6929c69d927d" />
+
 
 ## Configure mgmt02
 
