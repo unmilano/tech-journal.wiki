@@ -28,9 +28,24 @@ configured network settings
 <img width="716" height="337" alt="image" src="https://github.com/user-attachments/assets/ac139ace-745d-4efb-a422-5a30e47f8f6d" />
 
 
-
-
 ## Update fw01 - LAN Configuration
+
+creating nat rule for mgmt to wan
+
+<img width="570" height="365" alt="image" src="https://github.com/user-attachments/assets/f3f49b36-f113-4262-ad1a-00352a39ff8a" />
+
+
+_Deliverable 1:  Validate LAN access (you will test MGMT later) Provide a screenshot similar (change the IP address) to the one below.  From WKS01:_
+_show results of the whoami command_
+_hostname command_
+_ping champlain.edu_
+
+
+<img width="555" height="290" alt="image" src="https://github.com/user-attachments/assets/bc48e75e-7d3c-4ff3-b718-bcfe6eaaeb30" />
+
+_Deliverable 2:  You should also be able to get to your DMZ based web server from WKS01.  Provide a screenshot from WKS01 similar to the one below:_
+
+<img width="772" height="509" alt="image" src="https://github.com/user-attachments/assets/80569060-93bf-4b2b-aac6-c0123d08bad8" />
 
 ## Configure fw-mgmt
 
