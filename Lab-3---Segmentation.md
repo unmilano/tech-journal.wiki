@@ -48,6 +48,19 @@ _Deliverable 2:  You should also be able to get to your DMZ based web server fro
 <img width="772" height="509" alt="image" src="https://github.com/user-attachments/assets/80569060-93bf-4b2b-aac6-c0123d08bad8" />
 
 ## Configure fw-mgmt
+Set the network adapters to LAN and MGMT respectively.
+
+<img width="681" height="125" alt="image" src="https://github.com/user-attachments/assets/18244e14-1b7d-4035-b32f-04791a92a0ff" />
+
+
+set hostname, create named user with pw
+
+<img width="843" height="339" alt="image" src="https://github.com/user-attachments/assets/58098388-ad27-420d-88da-a6a3b2299a90" />
+
+configure interfaces
+
+<img width="672" height="152" alt="image" src="https://github.com/user-attachments/assets/1c82653c-0e6a-4564-9156-73514cfdf69c" />
+
 
 ## Configure mgmt02
 
