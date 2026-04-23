@@ -63,6 +63,20 @@ configure interfaces
 
 <img width="839" height="259" alt="image" src="https://github.com/user-attachments/assets/df7342e0-d153-4f09-ab7c-6929c69d927d" />
 
+set gateway next-hop and name server to the fw01's LAN interface address
+
+```
+set protocols static route 0.0.0.0/0 next-hop 172.16.150.2
+set system name-server 172.16.150.2
+```
+
+set up DNS forwarding so requests are allowed from the management subnet and interface
+
+```
+set service dns forwarding listen-address 172.16.200.2
+set service dns forwarding allow-from 172.16.200.0/28
+set service dns forwarding system
+```
 
 ## Configure mgmt02
 
