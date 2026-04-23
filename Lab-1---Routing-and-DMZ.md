@@ -183,8 +183,43 @@ _Deliverable 6:  Submit a screenshot showing rw01 successfully browsing the test
 
 ..
 
+
 ## Vyos Journal Entry
+
+_Deliverable 9.  VYOS Tech Journal Entry.  Create an entry in your Tech Journal on vyos. Make sure you document the commands used throughout the course of this lab, like setting the hostname, interfaces, gateway, nat and dns forwarding. Provide a link. _
+
+### Setting Interfaces
+
+```
+set interfaces ethernet ethX address IPADDRESS/MASK
+```
+
+### Setting Gateway and DNS
+
+```
+set protocols static route 0.0.0.0/0 next-hop 10.0.17.2
+set system name-server 10.0.17.2
+```
+
+### Setting NAT and DNS forwarding
+
+```
+set nat source rule 10 description "NAT FROM DMZ to WAN"
+set nat source rule 10 outbound-interface name eth0
+set nat source rule 10 source address 172.16.50.0/29
+set nat source rule 10 translation address masquerade
+```
+
+```
+set service dns forwarding listen-address 172.16.50.2
+set service dns forwarding allow-from 172.16.50.0/29
+set service dns forwarding system
+```
 
 ___
 
 ## Current Network Diagram
+
+_Deliverable 11.  Create your own network diagram that encompasses all of the systems and networks you have worked with thus far. This should always be included in your tech journal for each lab, and it will change over time. You can use any tool that you would like to, whether it’s Lucid Chart, Draw.io, or crayon and paper. Your network diagram should include clear representation of:_
+
+<img width="618" height="336" alt="image" src="https://github.com/user-attachments/assets/c7567432-8c83-4174-bc2b-426705257fbf" />
