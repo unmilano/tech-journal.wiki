@@ -14,4 +14,21 @@
     * rw admin **user**: anthonyapostol **pass**: <!-- mang0BreaksRecords. -->
     * vyos admin **user**: vyos **pass**: <!-- Ch@mpl@1n!25 -->
     
+## RW01
+
+### Apply changes to web01 and log01
+
+## Set up MGMT01
+
+## Log01: Log organization
+
+### 3.1 Custom rsyslog drop-in file
+
+### Restart rsyslog and test
+
+## Web01: Logging Authorization Events
+
+### rw01->ssh->web01
+
+## fw01: Logging Authorization Events
 
