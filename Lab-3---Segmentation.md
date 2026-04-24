@@ -85,6 +85,9 @@ Place mgmt02 on the mgmt segment
 <img width="832" height="57" alt="image" src="https://github.com/user-attachments/assets/61f84b53-c3ea-4f3f-9a4d-b8014e0f5d7e" />
 
 I added a new user to the admin group, changed champuser password, configured the network settings, and changed the hostname
+- dont forget to do ```sudo netplan apply``` after configuring network settings!
+
+<img width="474" height="504" alt="image" src="https://github.com/user-attachments/assets/20f7b736-9ded-4e8c-ba82-da3ca5cd56ee" />
 
 <img width="435" height="486" alt="image" src="https://github.com/user-attachments/assets/156e3709-a15d-442c-916b-16b070ffc202" />
 <img width="764" height="377" alt="image" src="https://github.com/user-attachments/assets/3e262924-8870-4491-a880-cc0521607da1" />
@@ -105,5 +108,13 @@ _Deliverable 3.  On mgmt02, provide a screenshot similar to the following one:_
 
 
 ## Configure server Wazuh
+configure IP information, hostname, named admin user
+
+
+
+<img width="437" height="323" alt="image" src="https://github.com/user-attachments/assets/6dc52a38-3509-44ea-b034-38774146beb8" />
+
+<img width="633" height="413" alt="image" src="https://github.com/user-attachments/assets/68d34e8e-1dd8-4bc9-8c6c-667d441020ff" />
+
 
 ## Update client logging configurations
