@@ -125,6 +125,7 @@ _Deliverable 5.  On mgmt1, provide a screenshot similar to the one below showing
 _ssh from mgmt1 on LAN to wazuh on MGMT_
 _another ping to google_
 _traceroute to champlain.edu with 4 hops_
+<img width="719" height="464" alt="image" src="https://github.com/user-attachments/assets/d3afad83-9793-4dde-a551-29881abb98d7" />
 
 
 _Deliverable 6.  A screenshot similar to the one below shows a ping from web01 to wazuh._
