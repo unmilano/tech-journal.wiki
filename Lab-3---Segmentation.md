@@ -86,8 +86,23 @@ Place mgmt02 on the mgmt segment
 
 I added a new user to the admin group, changed champuser password, configured the network settings, and changed the hostname
 
+<img width="435" height="486" alt="image" src="https://github.com/user-attachments/assets/156e3709-a15d-442c-916b-16b070ffc202" />
+<img width="764" height="377" alt="image" src="https://github.com/user-attachments/assets/3e262924-8870-4491-a880-cc0521607da1" />
+<img width="676" height="264" alt="image" src="https://github.com/user-attachments/assets/022dcfce-b1a6-477d-9497-72b28241bc84" />
+
 
 ## RIP on FW1 and FW-MGMT
+set RIP on FW01
+<img width="537" height="113" alt="image" src="https://github.com/user-attachments/assets/e9de5afc-77d0-4ed3-9f69-3c361949240f" />
+
+Set RIP on fw-mgmt
+
+<img width="459" height="58" alt="image" src="https://github.com/user-attachments/assets/1dab19c2-b06b-446d-8176-b1b3f69c9bce" />
+
+_Deliverable 3.  On mgmt02, provide a screenshot similar to the following one:_
+
+<img width="494" height="288" alt="image" src="https://github.com/user-attachments/assets/99012f1c-2e9e-4713-9228-634c194d6e5e" />
+
 
 ## Configure server Wazuh
 
