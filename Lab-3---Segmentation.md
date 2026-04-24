@@ -110,9 +110,25 @@ configure IP information, hostname, named admin user
 
 <img width="474" height="504" alt="image" src="https://github.com/user-attachments/assets/20f7b736-9ded-4e8c-ba82-da3ca5cd56ee" />
 
+<img width="534" height="60" alt="image" src="https://github.com/user-attachments/assets/ae3b518d-b5e1-495c-a247-9d44d9a59f69" />
+
+
 <img width="437" height="323" alt="image" src="https://github.com/user-attachments/assets/6dc52a38-3509-44ea-b034-38774146beb8" />
 
 <img width="633" height="413" alt="image" src="https://github.com/user-attachments/assets/68d34e8e-1dd8-4bc9-8c6c-667d441020ff" />
+
+_Deliverable 4.  On Wazuh, provide a screenshot similar to the one below that shows your correct hostname, named administrative (sudo) user logged in and able to ping google.com and curl your web server._
+
+<img width="859" height="494" alt="image" src="https://github.com/user-attachments/assets/23dfb75c-e202-4f3f-8490-207fe6e0d307" />
+
+_Deliverable 5.  On mgmt1, provide a screenshot similar to the one below showing:_
+_ssh from mgmt1 on LAN to wazuh on MGMT_
+_another ping to google_
+_traceroute to champlain.edu with 4 hops_
+
+
+_Deliverable 6.  A screenshot similar to the one below shows a ping from web01 to wazuh._
+<img width="510" height="129" alt="image" src="https://github.com/user-attachments/assets/948b4e1d-e57e-4ff7-8243-1f34d534569a" />
 
 
 ## Update client logging configurations
