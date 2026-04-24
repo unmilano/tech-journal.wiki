@@ -142,4 +142,5 @@ _Deliverable 7.  Export the firewall configurations at the end of Module 03 for 
 
 ## Current Network Diagram
 
+<img width="642" height="387" alt="image" src="https://github.com/user-attachments/assets/658d0546-f555-4cd2-87cf-91204383ffc8" />
 
