@@ -121,6 +121,9 @@ _Deliverable 4.  On Wazuh, provide a screenshot similar to the one below that sh
 
 <img width="859" height="494" alt="image" src="https://github.com/user-attachments/assets/23dfb75c-e202-4f3f-8490-207fe6e0d307" />
 
+
+## Update client logging configurations
+
 _Deliverable 5.  On mgmt1, provide a screenshot similar to the one below showing:_
 _ssh from mgmt1 on LAN to wazuh on MGMT_
 _another ping to google_
@@ -131,5 +134,12 @@ _traceroute to champlain.edu with 4 hops_
 _Deliverable 6.  A screenshot similar to the one below shows a ping from web01 to wazuh._
 <img width="510" height="129" alt="image" src="https://github.com/user-attachments/assets/948b4e1d-e57e-4ff7-8243-1f34d534569a" />
 
+_Deliverable 7.  Export the firewall configurations at the end of Module 03 for fw-mgmt and fw1.  The following command line will provide the most usable format.  Provide screenshots or links to your firewall configurations in github._
+<img width="380" height="277" alt="image" src="https://github.com/user-attachments/assets/886d5c3e-eaef-4a91-9f35-e7c45fdbee16" />
+<img width="738" height="479" alt="image" src="https://github.com/user-attachments/assets/3bd206ff-ed21-4695-b115-4f8d36a2a47d" />
 
-## Update client logging configurations
+
+
+## Current Network Diagram
+
+
