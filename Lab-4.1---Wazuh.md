@@ -50,12 +50,19 @@ Find the agents screen in Wazuh, Deploy a new agent with the following configura
 * Linux
 * This will give you syntax for a command that you can run on Web01 to install the agent, but first … 
 * Install chkconfig on web01
+    * ```sudo apt install initscripts```
 * Then run the wazuh provided commands on web01 
 * Use the systemctl commands provided by Wazuh to Start the Wazuh agent on web01
 
+<img width="594" height="99" alt="image" src="https://github.com/user-attachments/assets/7b2597c0-f9fe-4fe6-a50e-cd485df1250d" />
 
 
 _Deliverable 2.  Provide a wazuh screenshot that shows the registered agent on web01_
 
 _Deliverable 3.  Attempt an ssh login using an invalid user on web01 similar to the screenshot below.  Search web01's wazuh security events until you find the associated event._
 
+## Firewall Commands
+
+### Fw01
+
+### FW-MGMT
