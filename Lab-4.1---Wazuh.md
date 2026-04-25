@@ -1,4 +1,4 @@
-# Lab 4 - Wazuh
+# Lab 4 (and 4.2) - Wazuh
 
 ### Goal: Install, Configure and prepare Wazuh
 ***
@@ -61,7 +61,7 @@ _Deliverable 2.  Provide a wazuh screenshot that shows the registered agent on w
 
 _Deliverable 3.  Attempt an ssh login using an invalid user on web01 similar to the screenshot below.  Search web01's wazuh security events until you find the associated event._
 
-## Firewall Commands
+## Firewall Commands (This is Lab 4.2)
 
 ### Fw01
 
@@ -131,11 +131,58 @@ set firewall ipv4 name DMZ-to-LAN rule 10 action accept
 set firewall ipv4 name DMZ-to-LAN rule 10 destination address 172.16.200.10
 set firewall ipv4 name DMZ-to-LAN rule 10 destination port 1514-1515
 set firewall ipv4 name DMZ-to-LAN rule 10 protocol tcp
+set firewall ipv4 name LAN-to-DMZ rule 1 description "Allow packets back from LAN to DMZ"
+set firewall ipv4 name LAN-to-DMZ rule 1 action accept
+set firewall ipv4 name LAN-to-DMZ rule 1 state established
 ```
 LAN-WAN and WAN-LAN Rules
+```
+set firewall ipv4 name LAN-to-WAN default-action drop
+set firewall ipv4 name LAN-to-WAN default-log
+set firewall zone WAN from LAN firewall name LAN-to-WAN
+set firewall ipv4 name LAN-to-WAN rule 1 description "Allow LAN to WAN all connections"
+set firewall ipv4 name LAN-to-WAN rule 1 action accept
+set firewall ipv4 name WAN-to-LAN default-action drop
+set firewall ipv4 name WAN-to-LAN default-log 
+set firewall zone LAN from WAN firewall name WAN-to-LAN
+set firewall ipv4 name WAN-to-LAN rule 1 description "Allow packets back from WAN to LAN"
+set firewall ipv4 name LAN-to-WAN rule 1 action accept
+set firewall ipv4 name LAN-to-WAN rule 1 state established
+
+```
 
 LAN-DMZ and DMZ-LAN Rules
+```
+set firewall ipv4 name LAN-to-DMZ rule 20 description "Allow 80/tcp from LAN to web01"
+set firewall ipv4 name LAN-to-DMZ rule 20 action accept
+set firewall ipv4 name LAN-to-DMZ rule 20 destination address 172.16.50.3
+set firewall ipv4 name LAN-to-DMZ rule 20 destination port 80
+set firewall ipv4 name LAN-to-DMZ rule 20 protocol tcp
+set firewall ipv4 name LAN-to-DMZ rule 21 description "Allow 22/tcp from mgmt01 to DMZ"
+set firewall ipv4 name LAN-to-DMZ rule 21 action accept
+set firewall ipv4 name LAN-to-DMZ rule 21 source address 172.16.150.10
+set firewall ipv4 name LAN-to-DMZ rule 21 destination port 22
+set firewall ipv4 name LAN-to-DMZ rule 21 protocol tcp
+set firewall ipv4 name DMZ-to-LAN rule 1 description "Allow packets back from DMZ to LAN"
+set firewall ipv4 name DMZ-to-LAN rule 1 action accept
+set firewall ipv4 name DMZ-to-LAN rule 1 state established
 
+```
 ### FW-MGMT
+
+Configuration Before this Lab
+```
+
+```
+**tcp time!**
+1514-1515 from LAN to Wazuh
+
+443 from mgmt01 from LAN to Wazuh
+
+22 from mgmt01 on LAN to Wazuh
+
+Allow traffic back into the LAN-to-MGMT firewall
+
+MGMT to LAN, to DMZ, and allow traffic back
 
 LAN-MGMT and MGMT-LAN Rules
