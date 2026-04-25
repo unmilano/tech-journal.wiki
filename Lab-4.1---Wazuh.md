@@ -16,9 +16,26 @@
    
 
 ## Installation
+install wazuh using this command:
+```curl -sO https://packages.wazuh.com/4.3/wazuh-install.sh && sudo bash ./wazuh-install.sh -a -i```
+
+record the password for further use
+<img width="423" height="72" alt="image" src="https://github.com/user-attachments/assets/39d05f9b-6b08-469f-890e-699f33aa3522" />
+
+updated password for personal use -> <!-- mang0BreaksRecords. -->
+
+<img width="936" height="189" alt="image" src="https://github.com/user-attachments/assets/61bc11a8-ee96-4af7-b0a8-f0629ad0d7d5" />
+
+
+_Deliverable 1. A screenshot that clearly shows your wazuh server as accessed via mgmt01 similar to the one below_
+
 
 
 
 
 ## Wazuh/OSSEC Agent on web01
+
+_Deliverable 2.  Provide a wazuh screenshot that shows the registered agent on web01_
+
+_Deliverable 3.  Attempt an ssh login using an invalid user on web01 similar to the screenshot below.  Search web01's wazuh security events until you find the associated event._
 
