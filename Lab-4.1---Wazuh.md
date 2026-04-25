@@ -30,11 +30,30 @@ updated password for personal use -> <!-- mang0BreaksRecords. -->
 
 _Deliverable 1. A screenshot that clearly shows your wazuh server as accessed via mgmt01 similar to the one below_
 
+<img width="1277" height="386" alt="image" src="https://github.com/user-attachments/assets/f05dcdad-3bb7-4e6e-ad72-bd43540628da" />
 
 
 
 
 ## Wazuh/OSSEC Agent on web01
+
+Go to groups, then create a new group called Linux
+
+<img width="770" height="382" alt="image" src="https://github.com/user-attachments/assets/a3001e91-8393-4874-a246-84a2c24ce426" />
+<img width="1276" height="388" alt="image" src="https://github.com/user-attachments/assets/79b6baba-3baa-44bd-9b38-924fcf84570f" />
+
+Find the agents screen in Wazuh, Deploy a new agent with the following configuration.
+* Redhat/CentoS
+* CentOS 6 or higher (Note, it will work on Rocky)
+* x86_64
+* 172.16.200.10
+* Linux
+* This will give you syntax for a command that you can run on Web01 to install the agent, but first … 
+* Install chkconfig on web01
+* Then run the wazuh provided commands on web01 
+* Use the systemctl commands provided by Wazuh to Start the Wazuh agent on web01
+
+
 
 _Deliverable 2.  Provide a wazuh screenshot that shows the registered agent on web01_
 
