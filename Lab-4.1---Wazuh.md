@@ -78,9 +78,41 @@ set firewall zone LAN member interface eth2
 
 Set WAN and DMZ firewalls
 
-Allowing HTTP
+Deny traffic that doesn't match regulated rules
+```
+set firewall ipv4 name WAN-to-DMZ default-action drop
+set firewall ipv4 name DMZ-to-WAN default-action drop
+```
+
+log violations of firewall rules
+
+```
+set firewall ipv4 name WAN-to-DMZ default-log
+set firewall ipv4 name DMZ-to-WAN default-log
+```
+
+assign firewall to the respective direction of zones
+```
+set firewall zone WAN from DMZ firewall name DMZ-to-WAN
+set firewall zone DMZ from WAN firewall name WAN-to-DMZ
+```
+
+Allowing HTTP Inbound traffic from WAN to DMZ
+
+```
+set firewall ipv4 name WAN-to-DMZ rule 10 description "Allow HTTP from WAN to web01"
+set firewall ipv4 name WAN-to-DMZ rule 10 action accept
+set firewall ipv4 name WAN-to-DMZ rule 10 destination address 172.16.50.3
+set firewall ipv4 name WAN-to-DMZ rule 10 destination port 80
+set firewall ipv4 name WAN-to-DMZ rule 10 protocol tcp
+```
 
 Allowing connections back from DMZ to WAN
+```
+set firewall ipv4 name DMZ-to-WAN rule 1 description "Allow packets back from DMZ to WAN"
+set firewall ipv4 name DMZ-to-WAN rule 1 action accept
+set firewall ipv4 name DMZ-to-WAN rule 1 state established
+```
 
 creating firewalls for DMZ and LAN
 
