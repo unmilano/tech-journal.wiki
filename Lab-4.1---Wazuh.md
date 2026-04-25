@@ -1,4 +1,4 @@
-# Lab 4 (and 4.2) - Wazuh
+# Lab 4.1 (and 4.2) - Wazuh
 
 ### Goal: Install, Configure and prepare Wazuh
 ***
@@ -172,17 +172,66 @@ set firewall ipv4 name DMZ-to-LAN rule 1 state established
 
 Configuration Before this Lab
 ```
-
+set firewall zone LAN
+set firewall zone MGMT
+set firewall zone LAN member interface eth0
+set firewall zone MGMT member interface eth1
+set firewall ipv4 name LAN-to-MGMT default-action drop
+set firewall ipv4 name LAN-to-MGMT default-log
+set firewall ipv4 name MGMT-to-LAN default-action drop
+set firewall ipv4 name MGMT-to-LAN default-log
+set firewall zone MGMT from LAN firewall name LAN-to-MGMT
+set firewall zone LAN from MGMT firewall name MGMT-to-LAN
 ```
+
 **tcp time!**
 1514-1515 from LAN to Wazuh
-
+```
+set firewall ipv4 name LAN-to-MGMT rule 10 description "Allow 1514,1515/tcp from LAN to wazuh"
+set firewall ipv4 name LAN-to-MGMT rule 10 action accept
+set firewall ipv4 name LAN-to-WAN rule 10 destination address 172.16.200.10
+set firewall ipv4 name LAN-to-WAN rule 10 destination port 1514-1515
+set firewall ipv4 name LAN-to-WAN rule 10 protocol tcp
+```
 443 from mgmt01 from LAN to Wazuh
-
+```
+set firewall ipv4 name LAN-to-MGMT rule 20 description "Allow 443/tcp from mgmt01 to wazuh"
+set firewall ipv4 name LAN-to-MGMT rule 20 action accept
+set firewall ipv4 name LAN-to-MGMT rule 20 destination address 172.16.200.10
+set firewall ipv4 name LAN-to-MGMT rule 20 source address 172.16.150.10
+set firewall ipv4 name LAN-to-MGMT rule 20 destination port 443
+set firewall ipv4 name LAN-to-MGMT rule 20 protocol tcp
+```
 22 from mgmt01 on LAN to Wazuh
-
+```
+set firewall ipv4 name LAN-to-MGMT rule 21 description "Allow 22/tcp from mgmt01 to wazuh"
+set firewall ipv4 name LAN-to-MGMT rule 21 action accept
+set firewall ipv4 name LAN-to-MGMT rule 21 destination address 172.16.200.10
+set firewall ipv4 name LAN-to-MGMT rule 21 source address 172.16.150.10
+set firewall ipv4 name LAN-to-MGMT rule 21 destination port 22
+set firewall ipv4 name LAN-to-MGMT rule 21 protocol tcp
+```
 Allow traffic back into the LAN-to-MGMT firewall
-
+```
+set firewall ipv4 name LAN-to-MGMT rule 1 description "Allow packets back from LAN to MGMT"
+set firewall ipv4 name LAN-to-MGMT rule 1 action accept
+set firewall ipv4 name LAN-to-MGMT rule 1 state established
+```
 MGMT to LAN, to DMZ, and allow traffic back
+```
+set firewall ipv4 name MGMT-to-LAN rule 10 description "Allow MGMT to LAN all connections"
+set firewall ipv4 name  MGMT-to-LAN rule 10 action accept
+set firewall ipv4 name MGMT-to-LAN rule 10 destination address '172.16.150.0/24'
+```
+```
+set firewall ipv4 name MGMT-to-LAN rule 20 description "Allow MGMT to DMZ all connections"
+set firewall ipv4 name  MGMT-to-LAN rule 20 action accept
+set firewall name MGMT-to-LAN rule 20 destination address '172.16.50.0/29'
+```
+```
+set firewall ipv4 name MGMT-to-LAN rule 1 description "Allow packets back from MGMT to LAN"
+set firewall ipv4 name MGMT-to-LAN rule 1 action accept
+set firewall ipv4 name MGMT-to-LAN rule 1 state established
+```
 
 LAN-MGMT and MGMT-LAN Rules
