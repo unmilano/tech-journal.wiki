@@ -20,6 +20,7 @@ install wazuh using this command:
 ```curl -sO https://packages.wazuh.com/4.3/wazuh-install.sh && sudo bash ./wazuh-install.sh -a -i```
 
 record the password for further use
+
 <img width="423" height="72" alt="image" src="https://github.com/user-attachments/assets/39d05f9b-6b08-469f-890e-699f33aa3522" />
 
 updated password for personal use -> <!-- mang0BreaksRecords. -->
