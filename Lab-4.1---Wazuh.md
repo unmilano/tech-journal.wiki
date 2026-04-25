@@ -65,4 +65,31 @@ _Deliverable 3.  Attempt an ssh login using an invalid user on web01 similar to 
 
 ### Fw01
 
+Create firewall zone interfaces
+
+```
+set firewall zone WAN
+set firewall zone DMZ
+set firewall zone LAN
+set firewall zone WAN member interface eth0
+set firewall zone DMZ member interface eth1
+set firewall zone LAN member interface eth2
+```
+
+Set WAN and DMZ firewalls
+
+Allowing HTTP
+
+Allowing connections back from DMZ to WAN
+
+creating firewalls for DMZ and LAN
+
+Wazuh Agent Rules and Traffic
+
+LAN-WAN and WAN-LAN Rules
+
+LAN-DMZ and DMZ-LAN Rules
+
 ### FW-MGMT
+
+LAN-MGMT and MGMT-LAN Rules
