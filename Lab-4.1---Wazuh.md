@@ -115,9 +115,23 @@ set firewall ipv4 name DMZ-to-WAN rule 1 state established
 ```
 
 creating firewalls for DMZ and LAN
+```
+set firewall ipv4 name DMZ-to-LAN default-action drop
+set firewall ipv4 name LAN-to-DMZ default-action drop
+set firewall ipv4 name DMZ-to-LAN default-log
+set firewall ipv4 name LAN-to-DMZ default-log
+set firewall zone LAN from DMZ firewall name DMZ-to-LAN
+set firewall zone DMZ from LAN firewall name LAN-to-DMZ
 
+```
 Wazuh Agent Rules and Traffic
-
+```
+set firewall ipv4 name DMZ-to-LAN rule 10 description "Allow Wazuh agent communications"
+set firewall ipv4 name DMZ-to-LAN rule 10 action accept
+set firewall ipv4 name DMZ-to-LAN rule 10 destination address 172.16.200.10
+set firewall ipv4 name DMZ-to-LAN rule 10 destination port 1514-1515
+set firewall ipv4 name DMZ-to-LAN rule 10 protocol tcp
+```
 LAN-WAN and WAN-LAN Rules
 
 LAN-DMZ and DMZ-LAN Rules
