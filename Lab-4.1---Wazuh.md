@@ -220,12 +220,12 @@ set firewall ipv4 name LAN-to-MGMT rule 1 state established
 MGMT to LAN, to DMZ, and allow traffic back
 ```
 set firewall ipv4 name MGMT-to-LAN rule 10 description "Allow MGMT to LAN all connections"
-set firewall ipv4 name  MGMT-to-LAN rule 10 action accept
+set firewall ipv4 name MGMT-to-LAN rule 10 action accept
 set firewall ipv4 name MGMT-to-LAN rule 10 destination address '172.16.150.0/24'
 ```
 ```
 set firewall ipv4 name MGMT-to-LAN rule 20 description "Allow MGMT to DMZ all connections"
-set firewall ipv4 name  MGMT-to-LAN rule 20 action accept
+set firewall ipv4 name MGMT-to-LAN rule 20 action accept
 set firewall name MGMT-to-LAN rule 20 destination address '172.16.50.0/29'
 ```
 ```
@@ -233,5 +233,3 @@ set firewall ipv4 name MGMT-to-LAN rule 1 description "Allow packets back from M
 set firewall ipv4 name MGMT-to-LAN rule 1 action accept
 set firewall ipv4 name MGMT-to-LAN rule 1 state established
 ```
-
-LAN-MGMT and MGMT-LAN Rules
