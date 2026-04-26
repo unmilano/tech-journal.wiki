@@ -111,6 +111,11 @@ assign firewall to the respective direction of zones
 set firewall zone WAN from DMZ firewall name DMZ-to-WAN
 set firewall zone DMZ from WAN firewall name WAN-to-DMZ
 ```
+_Deliverable 1:  Provide a screenshot showing a [WAN-TO-DMZ-default-D]  log entry similar to the one above._
+* nothing with default-d
+* failed ping, logs look wierd
+<img width="785" height="233" alt="image" src="https://github.com/user-attachments/assets/ea10949c-5c0d-4a79-b760-2fd214660ad8" />
+
 
 Allowing HTTP Inbound traffic from WAN to DMZ
 
@@ -129,7 +134,10 @@ set firewall ipv4 name DMZ-to-WAN rule 1 action accept
 set firewall ipv4 name DMZ-to-WAN rule 1 state established
 ```
 
-creating firewalls for DMZ and LAN
+_Deliverable 2:  Take a screenshot similar to the one below that shows a failed wget or curl (1) followed by a successful connection to your web server.  Make sure you've deleted the default welcome.conf file, you've restarted httpd and have added a simple index.html banner as shown in (2). 
+creating firewalls for DMZ and LAN_
+<img width="1047" height="593" alt="image" src="https://github.com/user-attachments/assets/0e2e51b9-04e9-49ab-8ea5-de81cc902f17" />
+
 ```
 set firewall ipv4 name DMZ-to-LAN default-action drop
 set firewall ipv4 name LAN-to-DMZ default-action drop
@@ -150,6 +158,11 @@ set firewall ipv4 name LAN-to-DMZ rule 1 description "Allow packets back from LA
 set firewall ipv4 name LAN-to-DMZ rule 1 action accept
 set firewall ipv4 name LAN-to-DMZ rule 1 state established
 ```
+
+_Deliverable 3:  Provide a screenshot similar to the one above of /var/log/messages on fw01 that shows a drop message like the one below, make sure you select the message that indicated PROTO=TCP and DPT=1514 or 1515_
+* misses the DPT-1514, DPT=1515
+<img width="720" height="109" alt="image" src="https://github.com/user-attachments/assets/de9d8556-392a-40dc-b997-b5f8872a3c4a" />
+
 LAN-WAN and WAN-LAN Rules
 ```
 set firewall ipv4 name LAN-to-WAN default-action drop
@@ -165,6 +178,18 @@ set firewall ipv4 name LAN-to-WAN rule 1 action accept
 set firewall ipv4 name LAN-to-WAN rule 1 state established
 
 ```
+
+_Deliverable 4.  Provide a screenshot of your new LAN-to-DMZ rule 1 that allows established connections back through the LAN-to-DMZ firewall._
+ * got a screenshot of the rule, no log of the rule in action
+<img width="707" height="197" alt="image" src="https://github.com/user-attachments/assets/6f442d63-738d-48cc-bb9e-3f8d302e5e7c" />
+
+
+_Deliverable 5:  Submit a screenshot showing a LAN-TO-WAN browsing session between wks01 and champlain.edu_
+<img width="630" height="422" alt="image" src="https://github.com/user-attachments/assets/92bfbf9e-723a-45a2-a542-9bd8227dd118" />
+
+_Deliverable 6:  Screenshot showing web session between wks01 and web01._
+<img width="583" height="382" alt="image" src="https://github.com/user-attachments/assets/c2c0a7f6-6770-4f08-b65d-d61b3fef835a" />
+
 
 LAN-DMZ and DMZ-LAN Rules
 ```
@@ -183,6 +208,8 @@ set firewall ipv4 name DMZ-to-LAN rule 1 action accept
 set firewall ipv4 name DMZ-to-LAN rule 1 state established
 
 ```
+
+
 ### FW-MGMT
 
 Configuration Before this Lab
@@ -248,3 +275,18 @@ set firewall ipv4 name MGMT-to-LAN rule 1 description "Allow packets back from M
 set firewall ipv4 name MGMT-to-LAN rule 1 action accept
 set firewall ipv4 name MGMT-to-LAN rule 1 state established
 ```
+
+Deliverable 9.  Provide the output of:
+show zone on fw-mgmt
+<img width="778" height="142" alt="image" src="https://github.com/user-attachments/assets/c3eec94b-f6ac-42ce-acb1-dd8d5bf91d6a" />
+
+Deliverable 10.  Provide the output of: 
+show firewall name LAN-TO-MGMT
+<img width="664" height="493" alt="image" src="https://github.com/user-attachments/assets/4a87d5db-7010-4096-9720-93354963d1f8" />
+
+Deliverable 11.  Provide the output of:
+show firewall name MGMT-TO-LAN
+<img width="763" height="506" alt="image" src="https://github.com/user-attachments/assets/d7c496ef-bc03-4c59-bbd5-6c3fa5909915" />
+
+
+
