@@ -16,9 +16,29 @@
 
 
 ## WAN-to-DMZ
+Any established connections from dmz to wan are allowed back throught the wan to dmz firewall
+
+```
+set firewall ipv4 name WAN-to-DMZ rule 1 description "Allow packets back from WAN to DMZ"
+set firewall ipv4 name WAN-to-DMZ rule 1 action accept
+set firewall ipv4 name WAN-to-DMZ rule 1 state established
+```
 
 ## DMZ-to-WAN
+just-in-case rule for any software updates, can disable as needed.
+
+```
+set firewall ipv4 name DMZ-to-WAN rule 999 description "Temp rule for software updates"
+set firewall ipv4 name DMZ-to-WAN rule 999 action accept
+set firewall ipv4 name DMZ-to-WAN rule 999 source address 172.16.50.3
+```
+
 
 ## Installing Mod-security
+
+_Deliverable 1.  Restart httpd on web01.  Provide two screenshots similar to the ones below that shows that the security2_module is loaded._
+* Couldn't find logs for it, but proved that modsecurity is installed.
+<img width="951" height="102" alt="image" src="https://github.com/user-attachments/assets/8dba783e-5e90-4c00-8c29-da229ae5ebda" />
+
 
 ## Testing ModSecurity
