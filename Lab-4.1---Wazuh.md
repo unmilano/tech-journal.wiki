@@ -54,8 +54,14 @@ Find the agents screen in Wazuh, Deploy a new agent with the following configura
 * Then run the wazuh provided commands on web01 
 * Use the systemctl commands provided by Wazuh to Start the Wazuh agent on web01
 
+run commands on web01
+<img width="1304" height="144" alt="image" src="https://github.com/user-attachments/assets/32e07635-c7a1-40e4-9201-3daa5e80f822" />
+
 <img width="594" height="99" alt="image" src="https://github.com/user-attachments/assets/7b2597c0-f9fe-4fe6-a50e-cd485df1250d" />
 
+reload systemctl and enable wazuh agent
+
+<img width="817" height="259" alt="image" src="https://github.com/user-attachments/assets/840a7042-dd49-42b0-a396-8bd064b9838f" />
 
 _Deliverable 2.  Provide a wazuh screenshot that shows the registered agent on web01_
 
