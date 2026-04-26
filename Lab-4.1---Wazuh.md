@@ -69,6 +69,10 @@ _Deliverable 2.  Provide a wazuh screenshot that shows the registered agent on w
 
 
 _Deliverable 3.  Attempt an ssh login using an invalid user on web01 similar to the screenshot below.  Search web01's wazuh security events until you find the associated event._
+ * no associated event
+ * ssh failed
+
+<img width="541" height="65" alt="image" src="https://github.com/user-attachments/assets/fd7ebd4e-a253-4999-a48a-63a52c65ccc8" />
 
 
 
