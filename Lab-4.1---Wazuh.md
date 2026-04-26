@@ -65,7 +65,12 @@ reload systemctl and enable wazuh agent
 
 _Deliverable 2.  Provide a wazuh screenshot that shows the registered agent on web01_
 
+<img width="1305" height="883" alt="image" src="https://github.com/user-attachments/assets/964f15f4-5289-47e4-b812-0fd1266db42a" />
+
+
 _Deliverable 3.  Attempt an ssh login using an invalid user on web01 similar to the screenshot below.  Search web01's wazuh security events until you find the associated event._
+
+
 
 ## Firewall Commands (This is Lab 4.2)
 
