@@ -42,3 +42,9 @@ _Deliverable 1.  Restart httpd on web01.  Provide two screenshots similar to the
 
 
 ## Testing ModSecurity
+_Deliverable 2.  Provide a screenshot showing that you can get to web01 from rw01.  Make sure you show you are on rw01 (hostname).  Depending on the default rules, modsecurity may not allow you to browse by IP.  If this happens, figure out how to allow IP's in urls._
+<img width="667" height="260" alt="image" src="https://github.com/user-attachments/assets/ead855d6-f940-449d-b6d1-dde5b6c3b108" />
+_Deliverable 3.  Use the php webshell to execute a command like ifconfig, hostname or whoami.  Provide a screenshot showing remote code execution like the one below.  You may need to be explicit about the path of the commands you wish to run._
+* doesnt show in browser, google chrome assumes its a virus
+<img width="955" height="240" alt="image" src="https://github.com/user-attachments/assets/7561242c-bbd4-43d1-b327-c0c70ff46a57" />
+
