@@ -1,11 +1,11 @@
-# Lab 4.1 (and 4.2) - Wazuh
+# Lab 5 - Wazuh WAF
 
-### Goal: Install, Configure and prepare Wazuh
+### Goal: Prepare a web application firewall for wazuh
 ***
 
 # Prerequisites
 
-* Complete Lab 3
+* Complete Lab 4
 * Relevant Resources to Remember:
     * all is found on [https://prox01.cyber.local/](https://prox01.cyber.local/)
     * [IP Assignments](https://docs.google.com/spreadsheets/d/1FsDEgq2S_tPUbyH8Mv4sLxWEVsoY4lrN/edit?gid=2000835468#gid=2000835468)
@@ -13,3 +13,12 @@
     * rw **user**: champuser **pass**: <!-- mang0BreaksRecords. -->
     * rw admin **user**: anthonyapostol **pass**: <!-- mang0BreaksRecords. -->
     * vyos admin **user**: vyos **pass**: <!-- Ch@mpl@1n!25 -->
+
+
+## WAN-to-DMZ
+
+## DMZ-to-WAN
+
+## Installing Mod-security
+
+## Testing ModSecurity
