@@ -20,4 +20,8 @@
 
 ## Deliverable 2.  Provide a screenshot of your new web server on jump or practice, you can navigate to it from mgmt01
 
+<img width="1112" height="505" alt="image" src="https://github.com/user-attachments/assets/2f616443-1ea6-40e5-a9e5-3c1606963c96" />
+
+
 ## Deliverable 3.  Practice this on either mgmt02 or wks01.  Figure out how to create a keypair using either powershell or PuTTY, transfer the public portion to one of your linux systems and demonstrate a passwordless login from windows to a linux system.
+
