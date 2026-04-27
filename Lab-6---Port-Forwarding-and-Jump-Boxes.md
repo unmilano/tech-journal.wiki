@@ -100,7 +100,7 @@ create a port forward for 22/tcp and redirect to jump
 ```
 set nat destination rule 20 description "SSH->JUMP NAT"
 set nat destination rule 20 destination port 22
-set nat destination rule 2 inbound-interface name eth0
+set nat destination rule 20 inbound-interface name eth0
 set nat destination rule 20 protocol tcp
 set nat destination rule 20 translation address 172.16.50.4
 set nat destination rule 20 translation port 22
