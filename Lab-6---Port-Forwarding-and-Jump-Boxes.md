@@ -150,3 +150,14 @@ sudo systemctl start wazuh-agent
 sudo systemctl enable wazuh-agent
 sudo systemctl status wazuh-agent
 ```
+_Deliverable 5.  Figure out how to install the wazuh agent on jump.  Note, you can pull the deb package down to mgmt01, scp it to jump and then execute the installation command against the agent installation package.  In this way, you don't have to open up the DMZ-to-WAN firewall.  Provide a screenshot showing the successful registration of your jump server's agent._
+<img width="1051" height="697" alt="image" src="https://github.com/user-attachments/assets/fffef429-04e0-4397-970b-04b89629746f" />
+
+## Reflection
+Most if not all the issues in the lab were mostly due to forgetting basic aspects of the lab. For instance, I forgot to put the manager address in the .conf file for the jump box, and it stumped me for a while. I also did have some trouble installing ssh keys for windows, and dropped that deliverable for time. I'll definitely come back to it when i have this setup again on my own time.
+
+
+## Network Diagram
+<img width="708" height="401" alt="image" src="https://github.com/user-attachments/assets/86e5ecb4-7ae6-4eea-9342-a134ac163c45" />
+
+
