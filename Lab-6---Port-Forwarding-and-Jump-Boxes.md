@@ -140,6 +140,10 @@ sudo dpkg -i wazuh-agent_4.7.5-1_amd64.deb
 sudo apt-get install -f
 sudo nano /var/ossec/etc/ossec.conf
 ```
+make sure to put the address here. forgot for a bit here.
+<img width="636" height="472" alt="image" src="https://github.com/user-attachments/assets/ca12beae-e422-4201-b9c6-1217f9520a67" />
+
+
 start wazuh-agemnt
 ```
 sudo systemctl start wazuh-agent 
