@@ -85,7 +85,29 @@ set firewall ipv4 name LAN-to-DMZ rule 21 protocol tcp
 set firewall ipv4 name DMZ-to-LAN rule 1 description "Allow packets back from DMZ to LAN"
 set firewall ipv4 name DMZ-to-LAN rule 1 action accept
 set firewall ipv4 name DMZ-to-LAN rule 1 state established
-
+set firewall ipv4 name WAN-to-DMZ rule 1 description "Allow packets back from WAN to DMZ"
+set firewall ipv4 name WAN-to-DMZ rule 1 action accept
+set firewall ipv4 name WAN-to-DMZ rule 1 state established
+set firewall ipv4 name DMZ-to-WAN rule 999 description "Temp rule for software updates"
+set firewall ipv4 name DMZ-to-WAN rule 999 action accept
+set firewall ipv4 name DMZ-to-WAN rule 999 source address 172.16.50.3
+set nat destination rule 10 description HTTP->WEB01
+set nat destination rule 10 inbound-interface name eth0
+set nat destination rule 10 destination port 80
+et nat destination rule 10 protocol tcp
+set nat destination rule 10 translation address 172.16.50.3
+set nat destination rule 10 translation port 80
+set nat destination rule 20 description "SSH->JUMP NAT"
+set nat destination rule 20 destination port 22
+set nat destination rule 20 inbound-interface name eth0
+set nat destination rule 20 protocol tcp
+set nat destination rule 20 translation address 172.16.50.4
+set nat destination rule 20 translation port 22
+set firewall ipv4 name WAN-to-DMZ rule 20 description "Allow SSH from WAN to JUMP"
+set firewall ipv4 name WAN-to-DMZ rule 20 action accept
+set firewall ipv4 name WAN-to-DMZ rule 20 destination address 172.16.50.4
+set firewall ipv4 name WAN-to-DMZ rule 20 destination port 22
+set firewall ipv4 name WAN-to-DMZ rule 20 protocol tcp
 exit
 ```
 
