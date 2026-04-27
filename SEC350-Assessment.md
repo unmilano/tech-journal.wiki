@@ -24,11 +24,10 @@
 
 ## Deliverable 5.  Provide a screenshot showing a DMZ-to-WAN drop message where the protocol is TCP, DPT=443 and the Destination is the IP presumably associated with champlain.edu
 
-## Deliverable 6. 
-Run the following test on wks01:
-ipconfig /release
-ipconfig /renew
-ipconfig /all
+## Deliverable 6. Run the following test on wks01:
+### ipconfig /release
+### ipconfig /renew
+### ipconfig /all
 
 Provide a screenshot similar to the one below that shows your DHCP server information similar to the screenshot below.
 
