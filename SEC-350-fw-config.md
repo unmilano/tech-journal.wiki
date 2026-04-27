@@ -108,11 +108,14 @@ set firewall ipv4 name WAN-to-DMZ rule 20 action accept
 set firewall ipv4 name WAN-to-DMZ rule 20 destination address 172.16.50.4
 set firewall ipv4 name WAN-to-DMZ rule 20 destination port 22
 set firewall ipv4 name WAN-to-DMZ rule 20 protocol tcp
+commit
+save
 exit
 ```
 
 ## FW-MGMT
 ```
+configure
 set interfaces ethernet eth1 description SEC350-MGMT
 set interfaces ethernet eth0 description SEC350-LAN
 set interfaces ethernet eth0 address 172.16.150.3/24
@@ -165,4 +168,6 @@ set firewall name MGMT-to-LAN rule 20 destination address '172.16.50.0/29'
 set firewall ipv4 name MGMT-to-LAN rule 1 description "Allow packets back from MGMT to LAN"
 set firewall ipv4 name MGMT-to-LAN rule 1 action accept
 set firewall ipv4 name MGMT-to-LAN rule 1 state established
+commit
+save
 ```
