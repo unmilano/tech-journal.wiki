@@ -49,3 +49,9 @@ Provide a screenshot similar to the one below that shows your DHCP server inform
 ...
 ## Deliverable 8.  Demonstrate that you can functionally ssh into jump using an RSA keypair. 
 
+## Deliverable 9.  Demonstrate that wks01 can browse to nginx.  Provide a screenshot similar to the one below.
+<img width="1033" height="217" alt="image" src="https://github.com/user-attachments/assets/d43e66f9-32f7-4324-ab9d-093fa9169dab" />
+
+## Deliverable 10.  Provide a link to your edge01 configuration on github.  Your firewall will be evaluated for correctness and thoroughness.  Your firewall should be formatted as plaintext using the vyos configuration routine shown below.  This is the only github requirement.
+
+https://github.com/unmilano/tech-journal/blob/main/SEC-350%20FW%20Config.txt
