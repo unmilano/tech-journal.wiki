@@ -115,9 +115,12 @@ set firewall ipv4 name WAN-to-DMZ rule 20 protocol tcp
 ```
 verify that traffic is allowed back
 
--Deliverable 4.  Provide a screenshot similar to the one above that shows a passwordless login from rw01 to jump via tcp/22 directed to fw01's eth0 IP address._
-
-
 ## Create an account for the internal admin
+created sudo'd admin user to manage jump via ssh
+best practice is to make another one, I already have an admin account made, but this is what it would look like otherwise
+```
+sudo adduser anthony-adm
+sudo usermod -aG sudo anthony-adm
+```
 
 ## Wazuh agent on Jump
