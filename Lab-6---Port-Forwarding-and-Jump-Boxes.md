@@ -81,8 +81,20 @@ Make sure that fw01 is only listening for SSH on the LAN interface (172.16.150.2
 <img width="616" height="208" alt="image" src="https://github.com/user-attachments/assets/d6812dc0-17db-4e40-bda1-bc0cac57605e" />
 
 ## Key Generation on rw01
-
+...
 ## Passwordless User on jump
+creating user with no password
+after creating new user:
+
+```
+sudo passwd -d <user>
+```
+
+in our case, it will be **anthony-nopwd**
+
+<img width="633" height="419" alt="image" src="https://github.com/user-attachments/assets/086e52b9-2982-4b85-822b-b3dcd5b259ca" />
+
+
 
 ## Port Forward TCP/22 -> Jump
 
