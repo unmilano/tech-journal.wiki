@@ -14,7 +14,27 @@
     * rw admin **user**: anthonyapostol **pass**: <!-- mang0BreaksRecords. -->
     * vyos admin **user**: vyos **pass**: <!-- Ch@mpl@1n!25 -->
 
+## Remove static route from rw01 to DMZ
+We are going to delete the static route to the DMZ network
+
+<img width="456" height="61" alt="image" src="https://github.com/user-attachments/assets/ca0e53ce-4b37-4661-8dff-ab5aba4f30b2" />
+
+
+_Deliverable 1.  Provide a screenshot from rw01 similar to the one below that no longer shows the route to the DMZ network._
+<img width="702" height="445" alt="image" src="https://github.com/user-attachments/assets/9770dc6e-0259-43a0-a75c-b382f3a54929" />
+
+
+
 ## Port Forwarding
+create a NAT destination rule for port 80 traffic, so that it will be forwarded to web01
+```
+set nat destination rule 10 description HTTP->WEB01
+set nat destination rule 10 inbound-interface name eth0
+set nat destination rule 10 destination port 80
+et nat destination rule 10 protocol tcp
+set nat destination rule 10 translation address 172.16.50.3
+set nat destination rule 10 translation port 80
+```
 
 ## The Jump Box
 
