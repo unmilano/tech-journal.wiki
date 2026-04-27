@@ -48,7 +48,7 @@ Provide a screenshot similar to the one below that shows your DHCP server inform
 ## Deliverable 7.  On wazuh, display an agent based security event for dhcp.  You should repeat the invalid user test you did earlier.
 ...
 ## Deliverable 8.  Demonstrate that you can functionally ssh into jump using an RSA keypair. 
-
+...
 ## Deliverable 9.  Demonstrate that wks01 can browse to nginx.  Provide a screenshot similar to the one below.
 <img width="1033" height="217" alt="image" src="https://github.com/user-attachments/assets/d43e66f9-32f7-4324-ab9d-093fa9169dab" />
 
