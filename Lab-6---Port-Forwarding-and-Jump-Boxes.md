@@ -95,8 +95,28 @@ in our case, it will be **anthony-nopwd**
 <img width="633" height="419" alt="image" src="https://github.com/user-attachments/assets/086e52b9-2982-4b85-822b-b3dcd5b259ca" />
 
 
-
 ## Port Forward TCP/22 -> Jump
+create a port forward for 22/tcp and redirect to jump
+```
+set nat destination rule 20 description "SSH->JUMP NAT"
+set nat destination rule 20 destination port 22
+set nat destination rule 2 inbound-interface name eth0
+set nat destination rule 20 protocol tcp
+set nat destination rule 20 translation address 172.16.50.4
+set nat destination rule 20 translation port 22
+```
+allow SSH from WAN into JUMP on WAN-to-DMZ
+```
+set firewall ipv4 name WAN-to-DMZ rule 20 description "Allow SSH from WAN to JUMP"
+set firewall ipv4 name WAN-to-DMZ rule 20 action accept
+set firewall ipv4 name WAN-to-DMZ rule 20 destination address 172.16.50.4
+set firewall ipv4 name WAN-to-DMZ rule 20 destination port 22
+set firewall ipv4 name WAN-to-DMZ rule 20 protocol tcp
+```
+verify that traffic is allowed back
+
+-Deliverable 4.  Provide a screenshot similar to the one above that shows a passwordless login from rw01 to jump via tcp/22 directed to fw01's eth0 IP address._
+
 
 ## Create an account for the internal admin
 
