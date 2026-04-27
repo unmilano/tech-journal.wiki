@@ -124,3 +124,25 @@ sudo usermod -aG sudo anthony-adm
 ```
 
 ## Wazuh agent on Jump
+installing wazuh on jump
+
+pull the deb package to mgmt01
+```
+wget https://packages.wazuh.com/4.x/apt/pool/main/w/wazuh-agent/wazuh-agent_4.7.5-1_amd64.deb
+```
+scp the package to jump
+```
+scp wazuh-agent_4.7.5-1_amd64.deb laura-adm@172.16.50.4:/home/laura-adm
+```
+install the package
+```
+sudo dpkg -i wazuh-agent_4.7.5-1_amd64.deb
+sudo apt-get install -f
+sudo nano /var/ossec/etc/ossec.conf
+```
+start wazuh-agemnt
+```
+sudo systemctl start wazuh-agent 
+sudo systemctl enable wazuh-agent
+sudo systemctl status wazuh-agent
+```
