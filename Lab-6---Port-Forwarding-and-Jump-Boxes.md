@@ -36,7 +36,42 @@ set nat destination rule 10 translation address 172.16.50.3
 set nat destination rule 10 translation port 80
 ```
 
+_Deliverable 2.  Provide a screenshot similar to the one below that shows a curl to your fw01's eth0 interface's IP address._
+
+<img width="477" height="154" alt="image" src="https://github.com/user-attachments/assets/8a2f6ab6-44ce-450c-a1bf-9ab409e61670" />
+
+
 ## The Jump Box
+The jump box is intended to be deployed for the external web admin to use for the web server.
+
+* set network device (DMZ)
+* set ip information
+    * dont forget ```sudo netplan apply```!
+* set hostname
+    * dont forget ```sudo hostnamectl set-hostname jump-anthony```
+* create named admin user
+* set ssh configuration
+
+<img width="821" height="418" alt="image" src="https://github.com/user-attachments/assets/e704f004-9c9b-427a-8fb1-d813763bfaeb" />
+
+<img width="583" height="208" alt="image" src="https://github.com/user-attachments/assets/aff05f02-4ea3-46af-92ec-0457471ae7f7" />
+
+<img width="630" height="344" alt="image" src="https://github.com/user-attachments/assets/08606c50-d9a1-4372-9382-15c52e901c6d" />
+
+<img width="335" height="179" alt="image" src="https://github.com/user-attachments/assets/900ea702-5801-491e-9f52-4003de2edee0" />
+
+_Deliverable 3.  Configure jump to have the following characteristics_
+_Network: DMZ Network_
+_IP Address: 172.16.50.4/29_
+_hostname: jump-yourname_
+_Create named user sudo’er account_
+_Provide a screenshot similar to the one below that shows the IP address, and a curl to jump's nextdoor neighbor, web01_
+
+
+<img width="828" height="376" alt="image" src="https://github.com/user-attachments/assets/1f867569-45d5-4d5d-8908-fcd35ff204e5" />
+
+
+
 
 ## Firewalls and SSH
 
