@@ -75,6 +75,11 @@ _Provide a screenshot similar to the one below that shows the IP address, and a 
 
 ## Firewalls and SSH
 
+Adjust the firewall rules from LAN-TO-DMZ  such that mgmt01 can ssh into any server on the DMZ.
+Make sure that fw01 is only listening for SSH on the LAN interface (172.16.150.2) and not on all interfaces (0.0.0.0/0)
+
+<img width="616" height="208" alt="image" src="https://github.com/user-attachments/assets/d6812dc0-17db-4e40-bda1-bc0cac57605e" />
+
 ## Key Generation on rw01
 
 ## Passwordless User on jump
