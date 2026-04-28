@@ -1,6 +1,6 @@
 # Lab 9 - Ad hoc VPN with SSH
 
-### Goal: 
+### Goal: RDP from traveler to jump via mgmt02
 ***
 
 # Prerequisites
