@@ -84,7 +84,13 @@ set firewall ipv4 name MGMT-to-LAN rule 41 protocol udp
 set firewall ipv4 name MGMT-to-LAN rule 41 destination group port-group adUDP
 ```
 ## Domain Joining
+change wks01's DNS to mgmt02
+
+then navigate to ```Control Panel > System and Security > System > Change Computer name, domain, and workgroup settings:```
 
 ## Installing Wazuh Agents
+Create windows wazuh group
+
+add wks01 and mgmt02 to wazuh via agents
 
 ## Wazuh Tests
