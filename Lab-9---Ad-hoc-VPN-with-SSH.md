@@ -48,3 +48,12 @@ set firewall ipv4 name LAN-to-MGMT rule 30 protocol 'tcp'
 ```
 
 ## Research how to invoke an SSH connection from Traveler to Jump, such that RDP connections in that tunnel are redirected to mgmt02.
+
+* could never figure out how to do the command right. This is what i always got (I think the issue is installing sshd on one of the windows boxes, and it just doesnt install for some reason.
+
+<img width="710" height="110" alt="image" src="https://github.com/user-attachments/assets/4b22a9b2-0cac-4ffb-b245-0d0031237fc6" />
+
+
+## network diagram
+
+<img width="745" height="441" alt="image" src="https://github.com/user-attachments/assets/f0085d0a-1cf0-45b2-8383-d5b78aec5aca" />
