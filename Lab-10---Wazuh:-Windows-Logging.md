@@ -106,3 +106,5 @@ Create windows wazuh group
 add wks01 and mgmt02 to wazuh via agents
 
 ## Wazuh Tests
+
+## Reflection
