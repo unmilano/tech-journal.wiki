@@ -102,8 +102,12 @@ _Deliverable 1.  Install Active Directory Domain Services on mgmt02. Join wks1 t
 
 ## Installing Wazuh Agents
 Create windows wazuh group
+<img width="1079" height="401" alt="image" src="https://github.com/user-attachments/assets/49e2dbb9-27ec-4e5a-90d1-21812aa91282" />
+
 
 add wks01 and mgmt02 to wazuh via agents
+<img width="1047" height="367" alt="image" src="https://github.com/user-attachments/assets/77d21435-cd5f-4d88-9b3e-f9997467edaa" />
+
 
 ## Wazuh Tests
 
