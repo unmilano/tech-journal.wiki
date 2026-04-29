@@ -110,6 +110,8 @@ add wks01 and mgmt02 to wazuh via agents
 
 ```Invoke-WebRequest -Uri https://packages.wazuh.com/4.x/windows/wazuh-agent-4.3.11-1.msi -OutFile ${env:tmp}\wazuh-agent-4.3.11.msi; msiexec.exe /i ${env:tmp}\wazuh-agent-4.3.11.msi /q WAZUH_MANAGER='172.16.200.10' WAZUH_REGISTRATION_SERVER='172.16.200.10' WAZUH_AGENT_GROUP='windows'```
 
+
+_Deliverable 2.  Figure out how to install Wazuh agents on wks1 and mgmt02, remembering MGMT does not enjoy the same internet connectivity as LAN.  Provide a screenshot similar to the one below that shows these agents are registered with Wazuh.  Make sure to create a new Agent. _
 <img width="1351" height="910" alt="image" src="https://github.com/user-attachments/assets/05599e16-c7c2-4ff6-a1f4-41f654bd501b" />
 
 
