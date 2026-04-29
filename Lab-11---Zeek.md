@@ -125,10 +125,14 @@ _Deliverable 4.  Using the [http.log](https://docs.zeek.org/en/lts/logs/http.htm
 <img width="1271" height="78" alt="image" src="https://github.com/user-attachments/assets/1099ee79-aa7d-428e-a9b8-82bd96123cc1" />
 
 Deliverable 5.  Examine the http log for related traffic, provide a screenshot similar to the one below 
+<img width="1274" height="64" alt="image" src="https://github.com/user-attachments/assets/34ab68c0-c844-4561-a760-034b5f8acf36" />
 
 Deliverable 6.  Examine the [ssh.log](https://docs.zeek.org/en/lts/logs/ssh.html) for related traffic, provide a screenshot similar to the one below.  Notice how much information about the source and destination hosts are captured.
+<img width="1295" height="59" alt="image" src="https://github.com/user-attachments/assets/0d94fcd8-41af-497a-a22e-8475836296d7" />
+
 
 Deliverable 7.  Examine the [RDP.log](https://docs.zeek.org/en/lts/logs/rdp.html) and provide a screenshot similar to the one below.
+<img width="1276" height="77" alt="image" src="https://github.com/user-attachments/assets/13abcbb0-67c6-4814-9e65-ecc036a69c3e" />
 
 ## Reflection
 Lab took a bit longer than i thought but all is well. Found that declaring sudo and the entire path for zeekctl was better than just declaring zeekctl when deploying.
