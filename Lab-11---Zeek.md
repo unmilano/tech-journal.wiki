@@ -117,8 +117,21 @@ _Deliverable 2.  The following console session shows how to use zeekctl to "depl
 <img width="568" height="287" alt="image" src="https://github.com/user-attachments/assets/048773b1-718c-47e2-b856-729cf1f63307" />
 <img width="588" height="153" alt="image" src="https://github.com/user-attachments/assets/86e5114f-cb24-455b-80e0-99ae18177394" />
 
+_Deliverable 3.  Provide a screenshot that shows the entry of your dns lookup’s in the [dns.log](https://docs.zeek.org/en/lts/logs/dns.html) file similar to the one below. In this case, you are seeing WKS1 DNS lookups going through LAN and out to the internet._
+
+<img width="1296" height="275" alt="image" src="https://github.com/user-attachments/assets/af4a6cc4-a2f7-4342-8151-1af01170efc3" />
+
+_Deliverable 4.  Using the [http.log](https://docs.zeek.org/en/lts/logs/http.html), you should also be able to find the web host you went to (unless it was cached).  Provide a screenshot similar to the one below._
+<img width="1271" height="78" alt="image" src="https://github.com/user-attachments/assets/1099ee79-aa7d-428e-a9b8-82bd96123cc1" />
+
+Deliverable 5.  Examine the http log for related traffic, provide a screenshot similar to the one below 
+
+Deliverable 6.  Examine the [ssh.log](https://docs.zeek.org/en/lts/logs/ssh.html) for related traffic, provide a screenshot similar to the one below.  Notice how much information about the source and destination hosts are captured.
+
+Deliverable 7.  Examine the [RDP.log](https://docs.zeek.org/en/lts/logs/rdp.html) and provide a screenshot similar to the one below.
 
 ## Reflection
+Lab took a bit longer than i thought but all is well. Found that declaring sudo and the entire path for zeekctl was better than just declaring zeekctl when deploying.
 
 ## network diagram
 <img width="782" height="426" alt="image" src="https://github.com/user-attachments/assets/6d489810-6dc5-4de5-81b0-3c05cae3021b" />
