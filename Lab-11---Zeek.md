@@ -15,12 +15,30 @@
     * vyos admin **user**: vyos **pass**: <!-- Ch@mpl@1n!25 -->
 
 ## Zeek Prep
-give mgmt01 dmz and mgmt network adapters and set ip to new ips
+give mgmt01 dmz and mgmt network adapters and set ip to new ips, and change hostname
 
 <img width="666" height="525" alt="image" src="https://github.com/user-attachments/assets/72aad376-0a1c-4945-b35c-33bd3a60625c" />
 
+double checking so that mgmt01/zeek can access internet
+```
+set firewall ipv4 name DMZ-to-WAN rule 999 description "temp rule for internet"
+set firewall ipv4 name DMZ-to-WAN rule 999 action accept
+```
 
 ### DNS/Firewall
+create new lookup zone for mgmt02
+
+<img width="577" height="442" alt="image" src="https://github.com/user-attachments/assets/93dcfeab-ff65-4bbc-af8a-2cc73064877a" />
+<img width="814" height="600" alt="image" src="https://github.com/user-attachments/assets/7eb970bc-791e-445c-8082-1fb1f5e5404f" />
+<img width="991" height="687" alt="image" src="https://github.com/user-attachments/assets/faeb1b31-251e-4c61-92ff-d6e091fd8df3" />
+
+firewall commands to allow port 123 for dmz hosts (NTP)
+```
+set firewall ipv4 name DMZ-to-WAN rule 40 description "Allow UDP 123: NTP"
+set firewall ipv4 name DMZ-to-WAN rule 40 action accept
+set firewall ipv4 name DMZ-to-WAN rule 40 destination port 123
+set firewall ipv4 name DMZ-to-WAN rule 40 protocol tcp
+```
 
 ### NTP
 
