@@ -78,7 +78,7 @@ move the original node file and create a new one:
 sudo mv /opt/zeek/etc/node.cfg /opt/zeek/etc/node.orig
 ```
 
-<img width="692" height="546" alt="image" src="https://github.com/user-attachments/assets/49757edc-e600-4a63-a941-5da8edfe047a" />
+<img width="666" height="553" alt="image" src="https://github.com/user-attachments/assets/33d83fd1-cc2e-4418-b347-d05c069247f8" />
 
 
 ### other configurations
