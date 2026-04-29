@@ -17,6 +17,8 @@
 ## ADDS Installation and Configuration
 On Server Manager on mgmt02, navigate to Manage > Add Roles and Features > AD DS:
 
+<img width="916" height="654" alt="image" src="https://github.com/user-attachments/assets/30cbcf27-0f7a-4b96-9a14-b3244b3bb906" />
+
 
 once that is done, type in 
 
@@ -24,11 +26,15 @@ once that is done, type in
 Install-WindowsFeature AD-Domain-Services -IncludemanagementTools
 Install-ADDSForest -DomainName anthony.local
 ```
+
 safemodeadmin password: <!-- mang0BreaksRecords. -->
 
+<img width="844" height="417" alt="image" src="https://github.com/user-attachments/assets/959f04c8-0303-438a-b531-95050d24de18" />
 
 
 dont forget to create a domain named user and admin user
+
+
 
 ## Firewall Configuration
 
