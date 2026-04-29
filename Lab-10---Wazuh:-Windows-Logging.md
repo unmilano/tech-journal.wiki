@@ -108,6 +108,8 @@ Create windows wazuh group
 add wks01 and mgmt02 to wazuh via agents
 <img width="1047" height="367" alt="image" src="https://github.com/user-attachments/assets/77d21435-cd5f-4d88-9b3e-f9997467edaa" />
 
+```Invoke-WebRequest -Uri https://packages.wazuh.com/4.x/windows/wazuh-agent-4.3.11-1.msi -OutFile ${env:tmp}\wazuh-agent-4.3.11.msi; msiexec.exe /i ${env:tmp}\wazuh-agent-4.3.11.msi /q WAZUH_MANAGER='172.16.200.10' WAZUH_REGISTRATION_SERVER='172.16.200.10' WAZUH_AGENT_GROUP='windows'```
+
 
 ## Wazuh Tests
 
