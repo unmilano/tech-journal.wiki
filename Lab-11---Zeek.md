@@ -15,7 +15,10 @@
     * vyos admin **user**: vyos **pass**: <!-- Ch@mpl@1n!25 -->
 
 ## Zeek Prep
-give mgmt01 dmz and mgmt network adapters
+give mgmt01 dmz and mgmt network adapters and set ip to new ips
+
+<img width="666" height="525" alt="image" src="https://github.com/user-attachments/assets/72aad376-0a1c-4945-b35c-33bd3a60625c" />
+
 
 ### DNS/Firewall
 
