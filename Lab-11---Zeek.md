@@ -58,8 +58,25 @@ _You can ping google.com_
 <img width="997" height="666" alt="image" src="https://github.com/user-attachments/assets/48e017ef-40e4-40ec-9eeb-07878fb078ea" />
 
 ## Zeek Install
+install zeek with this:
+```
+echo 'deb http://download.opensuse.org/repositories/security:/zeek/xUbuntu_22.04/ /' | sudo tee /etc/apt/sources.list.d/security:zeek.list
+curl -fsSL https://download.opensuse.org/repositories/security:zeek/xUbuntu_22.04/Release.key | gpg --dearmor | sudo tee /etc/apt/trusted.gpg.d/zeek.gpg > /dev/null
+sudo apt update
+sudo apt install zeek
+```
+when going through first steps:
+* Select the LocalOnly config if prompted
+* Restart services if prompted
+* Zeek is located in /opt/zeek
+
+<img width="680" height="475" alt="image" src="https://github.com/user-attachments/assets/531bea86-25af-465a-a87a-40e2cb495356" />
 
 ### node.cfg
+move the original node file and create a new one:
+
+<img width="692" height="546" alt="image" src="https://github.com/user-attachments/assets/49757edc-e600-4a63-a941-5da8edfe047a" />
+
 
 ### networks.cfg
 
