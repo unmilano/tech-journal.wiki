@@ -15,6 +15,7 @@
     * vyos admin **user**: vyos **pass**: <!-- Ch@mpl@1n!25 -->
 
 ## Zeek Prep
+give mgmt01 dmz and mgmt network adapters
 
 ### DNS/Firewall
 
