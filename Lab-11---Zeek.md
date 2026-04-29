@@ -133,5 +133,7 @@ Deliverable 7.  Examine the [RDP.log](https://docs.zeek.org/en/lts/logs/rdp.html
 ## Reflection
 Lab took a bit longer than i thought but all is well. Found that declaring sudo and the entire path for zeekctl was better than just declaring zeekctl when deploying.
 
+https://github.com/unmilano/tech-journal/blob/main/SEC-350%20FW%20CONFIG%20ZEEK.txt
+
 ## network diagram
 <img width="782" height="426" alt="image" src="https://github.com/user-attachments/assets/6d489810-6dc5-4de5-81b0-3c05cae3021b" />
