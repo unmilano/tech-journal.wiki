@@ -95,6 +95,11 @@ change wks01's DNS to mgmt02
 
 then navigate to ```Control Panel > System and Security > System > Change Computer name, domain, and workgroup settings:```
 
+_Deliverable 1.  Install Active Directory Domain Services on mgmt02. Join wks1 to your new domain. Provide a screenshot showing a whoami and an ipconfig /all on wsk1 that indicates you are logged in as a domain user-adm account._
+
+<img width="693" height="433" alt="image" src="https://github.com/user-attachments/assets/2daed69a-a365-4b59-a7c3-577d84a5d12f" />
+
+
 ## Installing Wazuh Agents
 Create windows wazuh group
 
