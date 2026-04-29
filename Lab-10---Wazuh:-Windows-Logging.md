@@ -117,4 +117,29 @@ _Deliverable 2.  Figure out how to install Wazuh agents on wks1 and mgmt02, reme
 
 ## Wazuh Tests
 
+_Deliverable 3.  Login to a regular domain user account yourname@yourdomain on wks1. This should be a successfully valid connection.  You should be able find the workstation login event within the events for the wks1 agent._
+
+<img width="1274" height="579" alt="image" src="https://github.com/user-attachments/assets/2b1c37f3-515e-42fe-98af-ffeea6e0637b" />
+<img width="1348" height="726" alt="image" src="https://github.com/user-attachments/assets/fffbab1a-cd3a-4817-80a1-34ba2ee46e5d" />
+
+_Deliverable 4.  Login to a junk account ‘eviluser@yourdomain’ on wks1.  This should fail. Find the event where data.win.eventdata.targetUserName=eviluser_
+
+<img width="824" height="850" alt="image" src="https://github.com/user-attachments/assets/123632d5-422f-455d-b3fb-31f316f6b3c3" />
+
+_Deliverable 5.  RDP from wks1 to mgmt02 using your valid domain user-adm credentials.  Find the event that shows that connection._
+
+<img width="876" height="685" alt="image" src="https://github.com/user-attachments/assets/d77201af-87e4-4e09-8cf7-72b2b7532d6d" />
+<img width="488" height="468" alt="image" src="https://github.com/user-attachments/assets/20aa135a-8c5a-481f-adcc-eacf72aadd0d" />
+<img width="1140" height="272" alt="image" src="https://github.com/user-attachments/assets/1c7a2f3b-9d6d-4893-a4f9-f8c4f89a3f4f" />
+<img width="849" height="808" alt="image" src="https://github.com/user-attachments/assets/6c9c16ec-cdf7-45de-9030-a70b96293243" />
+
+
+
+_Deliverable 6.  Do the RDP test again, but use incorrect credentials.  Make sure to show that this was a remote login. Include the source address or hostname._
+
+<img width="1096" height="857" alt="image" src="https://github.com/user-attachments/assets/6f26db00-ea26-49b2-935c-35291636b182" />
+
+
 ## Reflection
+honestly, i usually just repeat the installer command on the other machine. it definitely got me messed up as the wks01 machine is on **wnidows** instead of the windows group. I should not make that mistake again LMAO
+because i dont have a DHCP server. I just set the wks01 machine back to it's static info, as I was temporarily using the jump box as a dhcp server until i didnt need it anymore
