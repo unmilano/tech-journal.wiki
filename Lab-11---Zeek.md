@@ -100,6 +100,13 @@ echo $PATH
 
 <img width="624" height="136" alt="image" src="https://github.com/user-attachments/assets/989c7f2a-28f0-4e8f-90ee-ef305e6fe803" />
 
+add this to ~/.bashrc
+```
+export PATH=$PATH:/opt/zeek/bin
+```
+
+<img width="675" height="520" alt="image" src="https://github.com/user-attachments/assets/9797fd28-be89-4450-b7c3-20e9f51bea28" />
+
 ## Zeek Logs
 deploy zeek.
 ```
@@ -107,6 +114,7 @@ zeekctl
 deploy
 status
 ```
+
 
 ## Reflection
 
