@@ -41,6 +41,21 @@ set firewall ipv4 name DMZ-to-WAN rule 40 protocol tcp
 ```
 
 ### NTP
+use the following commands to install the npt package and have it start on boot.
+
+```
+sudo apt update
+sudo apt install ntp -y
+sudo systemctl enable ntp
+sudo systemctl start ntp
+sudo systemctl status ntp
+```
+
+_Deliverable 1.  Provide a screenshot similar to the one below that shows_
+_You have given Zeek a hostname and a named sudoer user_
+_You can ping google.com_
+
+<img width="997" height="666" alt="image" src="https://github.com/user-attachments/assets/48e017ef-40e4-40ec-9eeb-07878fb078ea" />
 
 ## Zeek Install
 
