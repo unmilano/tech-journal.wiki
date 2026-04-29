@@ -37,7 +37,7 @@ dont forget to create a domain named user and admin user
 <img width="835" height="329" alt="image" src="https://github.com/user-attachments/assets/042bfed2-70d5-4dfe-8a1a-e2e3bd5b0640" />
 
 
-## Firewall Configuration
+## Firewall Configuration (in fw-mgmt)
 
 recommended tcp ports to open
 ```
