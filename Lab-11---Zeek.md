@@ -81,13 +81,32 @@ sudo mv /opt/zeek/etc/node.cfg /opt/zeek/etc/node.orig
 <img width="692" height="546" alt="image" src="https://github.com/user-attachments/assets/49757edc-e600-4a63-a941-5da8edfe047a" />
 
 
-### networks.cfg
+### other configurations
 
-### json logging and log rotation
+<img width="698" height="528" alt="image" src="https://github.com/user-attachments/assets/2f392907-8380-43fe-8f57-7b0a3e231dd2" />
+
+<img width="653" height="526" alt="image" src="https://github.com/user-attachments/assets/edfb01fe-aad2-4587-a1dc-c8271a9181d9" />
+
+<img width="642" height="540" alt="image" src="https://github.com/user-attachments/assets/db108cb7-2a4a-459b-9272-b5b36e16c0da" />
 
 ### root pathing
+this is needed so that zeek can execute all its actions efficiently as it needs root access.
+```
+sudo su
+echo 'export PATH=$PATH:/opt/zeek/bin' >> /root/.profile
+source /root/.profile
+echo $PATH
+```
+
+<img width="624" height="136" alt="image" src="https://github.com/user-attachments/assets/989c7f2a-28f0-4e8f-90ee-ef305e6fe803" />
 
 ## Zeek Logs
+deploy zeek.
+```
+zeekctl
+deploy
+status
+```
 
 ## Reflection
 
