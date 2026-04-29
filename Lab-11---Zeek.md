@@ -110,10 +110,12 @@ export PATH=$PATH:/opt/zeek/bin
 ## Zeek Logs
 deploy zeek.
 ```
-zeekctl
-deploy
-status
+sudo /opt/zeek/bin/zeekctl deploy
+sudo /opt/zeek/bin/zeekctl status
 ```
+_Deliverable 2.  The following console session shows how to use zeekctl to "deploy" a new configuration.  Deploy your configuration and provide a screenshot showing the successful deployment similar to the one below._
+<img width="568" height="287" alt="image" src="https://github.com/user-attachments/assets/048773b1-718c-47e2-b856-729cf1f63307" />
+<img width="588" height="153" alt="image" src="https://github.com/user-attachments/assets/86e5114f-cb24-455b-80e0-99ae18177394" />
 
 
 ## Reflection
