@@ -137,8 +137,8 @@ Set-DhcpServerv4OptionValue -ScopeId 10.0.17.0 -Router 10.0.17.2 -DnsServer 10.0
 
 domain admins in powershell, create new user then add to domain admins
 ```
-New-AdUser -SamAccountName anthony-adm -UserPrincipalName "anthony-adm@anthony.local" -Name "" -GivenName "anthony-adm" -Enabled $true -AccountPassword mang0BreaksRecords.
-
+New-AdUser -SamAccountName anthony-adm -UserPrincipalName "anthony-adm@anthony.local" -Name "anthony-adm" -GivenName "anthony-adm" -Enabled $true
+Set-ADAccountPassword -Identity anthony-adm -Reset -NewPassword (ConvertTo-SecureString "mang0BreaksRecords." -AsPlainText -Force)
 Add-AdGroupMember -Identity "Domain Admins" -Members anthony-adm
 ```
 
