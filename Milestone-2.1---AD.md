@@ -99,9 +99,19 @@ install dns using this command:
 Install-WindowsFeature -Name DNS -IncludeManagementTools
 ```
 
-creating A/PTR entries:
+creating A entries:
+```
+Add-DnsServerResourceRecordA -Name vcenter.anthony.local -ZoneName anthony.local -IPv4Address 10.0.17.3
+Add-DnsServerResourceRecordA -Name 480-fw -ZoneName anthony.local -IPv4Address 10.0.17.2
+Add-DnsServerResourceRecordA -Name xubuntu-wan -ZoneName anthony.local -IPv4Address 10.0.17.100
 ```
 
+creating reverse zones/PTR entries:
+```
+Add-DnsServerResourceRecordPtr -ZoneName "7.0.10.in-addr.arpa" -Name "3" -PtrDomainName "vcenter.anthony.local"
+Add-DnsServerResourceRecordPtr -ZoneName "7.0.10.in-addr.arpa" -Name "2" -PtrDomainName "480-fw.anthony.local"
+Add-DnsServerResourceRecordPtr -ZoneName "7.0.10.in-addr.arpa" -Name "100" -PtrDomainName "xubuntu-wan.anthony.local"
+Add-DnsServerResourceRecordPtr -ZoneName "7.0.10.in-addr.arpa" -Name "4" -PtrDomainName "dc.anthony.local"
 ```
 
 install dhcp services
