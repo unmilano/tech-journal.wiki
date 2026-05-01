@@ -19,4 +19,19 @@
 
 ## Installing vCenter
 
-## Configuring vCenter
+### Mount the VCSA ISO - this is good to do first while you do the rest of the install> 
+<img width="1375" height="777" alt="image" src="https://github.com/user-attachments/assets/92eb118d-05ed-4533-b8fb-d55db71d02c5" />
+
+### change ipv4 settings with 10.0.17.4 as dns server with anthony.local as domain
+<img width="612" height="546" alt="image" src="https://github.com/user-attachments/assets/e32010e6-8c4b-4c1f-9f57-9f14290d996a" />
+
+### ensure connectivity, nslookup to vcenter host
+<img width="613" height="160" alt="image" src="https://github.com/user-attachments/assets/908dc72d-7709-4d30-8ed3-2e652820f157" />
+
+### create dns records for vcenter & esxi
+
+### set time server settings
+
+### mount VCSA iso
+
+### run through installer
