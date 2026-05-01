@@ -36,6 +36,11 @@ Add-DnsServerResourceRecordPtr -ZoneName "3.168.192.in-addr.arpa" -Name "201" -P
 ```
 
 ### set time server settings
+just like in sys-350.
+
+<img width="942" height="544" alt="image" src="https://github.com/user-attachments/assets/6bc34a8f-eaa9-453a-8d11-fd784b6db5bb" />
+
+<img width="942" height="544" alt="image" src="https://github.com/user-attachments/assets/06135156-9142-4dd6-95d1-2b7596b7fb2c" />
 
 ### mount VCSA iso
 
