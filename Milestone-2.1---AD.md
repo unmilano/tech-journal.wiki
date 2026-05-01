@@ -106,6 +106,7 @@ Add-DnsServerResourceRecordA -Name 480-fw -ZoneName anthony.local -IPv4Address 1
 Add-DnsServerResourceRecordA -Name xubuntu-wan -ZoneName anthony.local -IPv4Address 10.0.17.100
 ```
 
+* this had the unfortunate side affect of naming the dns record **vcenter.anthony.local.anthony.local**. Next time change the name to just the hostname (vcenter)
 creating reverse zones/PTR entries:
 ```
 Add-DnsServerPrimaryZone -NetworkId "10.0.7.0/24" -ReplicationScope "Domain" -DynamicUpdate "Secure"
