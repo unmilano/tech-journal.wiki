@@ -29,6 +29,11 @@
 <img width="613" height="160" alt="image" src="https://github.com/user-attachments/assets/908dc72d-7709-4d30-8ed3-2e652820f157" />
 
 ### create dns records for vcenter & esxi
+(in dc1)
+```
+Add-DnsServerPrimaryZone -NetworkId "192.168.3.0/24" -ReplicationScope "Domain" -DynamicUpdate "Secure"
+Add-DnsServerResourceRecordPtr -ZoneName "3.168.192.in-addr.arpa" -Name "201" -PtrDomainName "ESXI.anthony.local"
+```
 
 ### set time server settings
 
