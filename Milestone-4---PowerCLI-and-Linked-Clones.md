@@ -17,8 +17,34 @@
     * xubuntu-wan user: **anthony** password: <!--mang0BreaksRecords.-->
     * dc1 user: **administrator** password: <!--mang0BreaksRecords.-->
 
-## Preparing Active Directory/VMs
-
 ## PowerShell PowerCli
 
+install ansible and powershell
+* using [Devin Paden's Git](https://greenmountaincyber.com/docs/topics/vmware/powercli/xubuntu-dependencies/)
+
+Ansible
+```
+sudo apt install sshpass python3-paramiko git
+sudo apt-add-repository ppa:ansible/ansible
+sudo apt update
+sudo apt install ansible
+ansible --version
+
+cat >> ~/.ansible.cfg << EOF                                                               
+[defaults]
+host_key_checking = false
+EOF
+```
+
+
+powershell
+```
+sudo snap install powershell --classic
+pwsh
+
+Write-Host $PSVersionTable
+```
+
 ## Clones
+
+
