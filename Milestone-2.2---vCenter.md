@@ -44,4 +44,20 @@ just like in sys-350.
 
 ### mount VCSA iso
 
+mount VCSA iso to xubuntu-wan and connect to vm
+<img width="492" height="339" alt="image" src="https://github.com/user-attachments/assets/700de867-3539-491b-9e74-5d003d3b2c5f" />
+
+Then, in xubuntu-wan, navigate to /media/[username]/VMWare VCSA/vcsa-ui-installer/lin64, then run ./installer
+* adding --no-sandbox was helpful
+
+<img width="1089" height="637" alt="image" src="https://github.com/user-attachments/assets/c90eb914-d539-44e9-b0c9-d6fde37e8538" />
+
 ### run through installer
+should look like this
+<img width="691" height="628" alt="image" src="https://github.com/user-attachments/assets/842e58cd-bd9c-409b-a6cf-4e5acfa918e6" />
+
+the server config should look like this
+<img width="728" height="633" alt="image" src="https://github.com/user-attachments/assets/0b699737-58df-4513-97b9-52b77cfe1624" />
+
+adding the datacenter (480-Devices) to the vcenter vm should look like this:
+<img width="493" height="446" alt="image" src="https://github.com/user-attachments/assets/c9c465ed-ce65-4d39-a048-546a4e8411fe" />
