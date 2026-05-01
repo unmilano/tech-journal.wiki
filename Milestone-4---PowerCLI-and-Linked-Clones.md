@@ -37,14 +37,24 @@ EOF
 ```
 
 
-powershell
+powershell (devin method didnt work)
 ```
-sudo snap install powershell --classic
-pwsh
+# Download the Microsoft repo key and package
+wget -q https://packages.microsoft.com/config/ubuntu/22.04/packages-microsoft-prod.deb
+sudo dpkg -i packages-microsoft-prod.deb
+sudo apt update
+sudo apt install -y powershell
 
 Write-Host $PSVersionTable
 ```
 
+powercli
+```
+Install-Module VMware.PowerCLI -Scope CurrentUser
+Get-Module VMware.PowerCLI -ListAvailable
+Set-PowerCLIConfiguration -InvalidCertificateAction Ignore
+Set-PowerCLIConfiguration -Scope User -ParticipateInCEIP $false
+```
 ## Clones
 
 
