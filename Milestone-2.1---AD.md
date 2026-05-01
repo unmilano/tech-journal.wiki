@@ -80,6 +80,12 @@ Do remember to rename the computer before installing the forest if you didn't se
 <img width="542" height="277" alt="image" src="https://github.com/user-attachments/assets/5cd1d113-c5a1-444d-8d0d-f83bd423296d" />
 
 Installing ADDS
+install using this command
+```
+Install-WindowsFeature -Name AD-Domain-Services -IncludeManagementTools
+Install-ADDSForest -DomainName anthony.local -InstallDns
+
+```
 
 Installing DNS
 * Creating A and PTR entries for:
@@ -87,6 +93,16 @@ Installing DNS
     * 480-fw as 10.0.17.2
     * xubuntu-wan at 10.0.17.100
     * dc1 (just PTR needs to be added) at 10.0.17.4
+
+install dns using this command:
+```
+Install-WindowsFeature -Name DNS -IncludeManagementTools
+```
+
+creating A/PTR entries:
+```
+
+```
 
 install dhcp services
     * this is a good [reference](https://medium.com/@droidmlwr/install-ad-ds-dns-and-dhcp-using-powershell-on-windows-server-2016-ac331e5988a7)
