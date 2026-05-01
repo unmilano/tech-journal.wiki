@@ -108,10 +108,16 @@ Add-DnsServerResourceRecordA -Name xubuntu-wan -ZoneName anthony.local -IPv4Addr
 
 creating reverse zones/PTR entries:
 ```
+Add-DnsServerPrimaryZone -NetworkId "10.0.7.0/24" -ReplicationScope "Domain" -DynamicUpdate "Secure"
 Add-DnsServerResourceRecordPtr -ZoneName "7.0.10.in-addr.arpa" -Name "3" -PtrDomainName "vcenter.anthony.local"
 Add-DnsServerResourceRecordPtr -ZoneName "7.0.10.in-addr.arpa" -Name "2" -PtrDomainName "480-fw.anthony.local"
 Add-DnsServerResourceRecordPtr -ZoneName "7.0.10.in-addr.arpa" -Name "100" -PtrDomainName "xubuntu-wan.anthony.local"
 Add-DnsServerResourceRecordPtr -ZoneName "7.0.10.in-addr.arpa" -Name "4" -PtrDomainName "dc.anthony.local"
+```
+
+remote desktop
+```
+Enable-NetFirewallRule -DisplayGroup "Remote Desktop"
 ```
 
 install dhcp services
@@ -121,6 +127,19 @@ install dhcp services
     * dns server should be 10.0.17.4
     * make sure to create a named domain admin (yourname-adm.yourlastname.local)
 
+dhcp install in powershell
+```
+Install-WindowsFeature -Name DHCP -IncludeManagementTools
+Add-DhcpServerInDC
+Add-DhcpServerv4Scope -StartRange 10.0.17.150 -EndRange 10.0.17.200 -SubnetMask 255.255.255.0 -Name "dhcp"
+Set-DhcpServerv4OptionValue -ScopeId 10.0.17.0 -Router 10.0.17.2 -DnsServer 10.0.17.4
+```
 
+domain admins in powershell, create new user then add to domain admins
+```
+New-AdUser -SamAccountName anthony-adm -UserPrincipalName "anthony-adm@anthony.local" -Name "" -GivenName "anthony-adm" -Enabled $true -AccountPassword mang0BreaksRecords.
+
+Add-AdGroupMember -Identity "Domain Admins" -Members anthony-adm
+```
 
 
