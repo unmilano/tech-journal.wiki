@@ -19,12 +19,6 @@
 
 ## SSO Integration
 
-Joining vCenter to Domain
-
-```
-
-```
-
 Synching the time server on the AD environment
 
 * In Windows CMD (run as admin), type in net stop w32time
@@ -34,5 +28,11 @@ Synching the time server on the AD environment
 * type in w32tm /config /update to apply the changes
 
 Adding anthony.local SSO as default
+
+add your domain to the vcenter client
+<img width="981" height="621" alt="image" src="https://github.com/user-attachments/assets/997edca9-da3b-43f5-9daa-dabad0fe55ce" />
+
+then reboot (using server manager, ip:5480)
+
 
 Adding anthony.local Domain Admins to the vCenter Administrators group
