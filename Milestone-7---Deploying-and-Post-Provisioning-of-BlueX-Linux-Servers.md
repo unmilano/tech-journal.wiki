@@ -95,7 +95,6 @@ rocky playbook
 * change the hostname
 * static ip addresses
 ```
-# This is for Milestone 7.3
 - name: rocky config
   hosts: rocky
   tasks:
@@ -161,7 +160,6 @@ rocky playbook
 
 associated .yaml file
 ```
-# This is for Milestone 7.3
 linux:
   hosts:
   children:
