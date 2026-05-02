@@ -59,6 +59,8 @@ Set-PowerCLIConfiguration -Scope User -ParticipateInCEIP $false
 
 cloning script
 ```
+pwsh
+Connect-VIServer -Server "192.168.3.201"
 $vm = Get-VM -Name "<name of the vm you want to clone>"
 $snapshot = Get-Snapshot -VM $vm -Name "<name of the base snapshot from before>"
 $vmhost=Get-VMHost -Name "192.168.3.201"
