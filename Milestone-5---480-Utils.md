@@ -160,3 +160,11 @@ function Select-VM([string] $folder){
     }
 }
 ```
+code for linked clones
+```
+
+```
+code for full clones
+```
+
+```
