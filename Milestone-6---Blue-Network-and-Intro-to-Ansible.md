@@ -18,7 +18,17 @@
     * dc1 user: **administrator** password: <!--mang0BreaksRecords.-->
 
 ## BlueX Networking
+more code + explaining! not my best work but it does help my understand the processes of it all more.
+
+
+IP grabber;
+
 
 ## blueX-fw and more utility functions
 
+
+
+
 ## Ansible Ping
+
+
