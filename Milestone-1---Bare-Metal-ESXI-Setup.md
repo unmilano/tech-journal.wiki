@@ -5,7 +5,6 @@
 Simple and basic exercise. Gets us into the rhythm of things.
 
 ***
-
 # Prerequisites
 
 * Begin your tech journal.
