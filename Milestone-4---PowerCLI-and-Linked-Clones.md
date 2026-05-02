@@ -71,3 +71,6 @@ $newvm = New-VM -Name "<name of the base>" -VM $linkedvm -VMHost $vmhost -Datast
 $newvm | New-Snapshot -Name "Base"
 $linkedvm | Remove-VM
 ```
+
+## Forgot to show linked machines + DHCP address pickup in video so it's here!
+<img width="1526" height="743" alt="image" src="https://github.com/user-attachments/assets/a673d1e7-a956-4e8a-9e99-4d2ac7055a76" />
