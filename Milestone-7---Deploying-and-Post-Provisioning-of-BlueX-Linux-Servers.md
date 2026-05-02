@@ -195,3 +195,4 @@ ansible-playbook -i inventories/linux.yaml --ask-pass rocky-playbook.yml -K
 ```
 
 ## Post Provisioning Ubuntu 1-2 with Ansible
+ - same exact thing as rocky
