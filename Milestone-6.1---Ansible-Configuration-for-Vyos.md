@@ -19,7 +19,7 @@
 
 ## Vyos Configurations
 
-vyos ansible configs to pull from
+vyos ansible configs to pull from. code by 
 ```
 interfaces {
     ethernet eth0 {
@@ -140,3 +140,8 @@ vyos ansible playbook by
       become: yes
       shell: nohup bash -c "/usr/bin/sleep 10 && /usr/sbin/shutdown -r now" &
 ```
+
+usage of the ansible playbook
+```ansible-playbook -i inventories/fw-blue23-vars.txt --user vyos --ask-pass vyos-config.yml```
+
+Once this is complete, the vyos machine should be configured!
