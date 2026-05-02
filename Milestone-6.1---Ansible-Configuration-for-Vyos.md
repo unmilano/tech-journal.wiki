@@ -117,7 +117,7 @@ system {
 ```
 
 
-vyos ansible playbook by dylpall](https://github.com/dylpall/SEC480/blob/main/ansible/vyos-config.yml)
+vyos ansible playbook by [dylpall](https://github.com/dylpall/SEC480/blob/main/ansible/vyos-config.yml)
 ```
 - name: vyos network config
   hosts: vyos
