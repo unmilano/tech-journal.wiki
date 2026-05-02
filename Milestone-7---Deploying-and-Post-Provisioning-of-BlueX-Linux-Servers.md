@@ -199,7 +199,7 @@ ansible-playbook -i inventories/linux.yaml --ask-pass rocky-playbook.yml -K
 * add a public key for the deployer user
 * create a sudoers drop-in file for no password elevation to root by deployer
 * change the hostname
-* change the dhcp ip address to static (10.0.5.10,11,12)
+* change the dhcp ip address to static
 
 Ubuntu playbook
 ```
