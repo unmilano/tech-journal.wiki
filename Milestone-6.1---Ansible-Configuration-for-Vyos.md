@@ -19,7 +19,9 @@
 
 ## Vyos Configurations
 
-vyos ansible configs to pull from. code by 
+jinja template to pull from. code by [dylpall](https://github.com/dylpall/SEC480/blob/main/ansible/vyos-config.yml)
+This is telling the primary config file what will be type into the vm and in which places are variable, for example {{ wan_ip }}
+
 ```
 interfaces {
     ethernet eth0 {
@@ -115,7 +117,7 @@ system {
 ```
 
 
-vyos ansible playbook by 
+vyos ansible playbook by dylpall](https://github.com/dylpall/SEC480/blob/main/ansible/vyos-config.yml)
 ```
 - name: vyos network config
   hosts: vyos
