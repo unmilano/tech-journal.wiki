@@ -18,11 +18,28 @@
     * dc1 user: **administrator** password: <!--mang0BreaksRecords.-->
 
 ## Install vscode on xubuntu-wan as well as the powershell extension
+* needed to add the microsoft gpg repo to install but otherwise successful install!
 ```
-
+pwsh
+sudo apt install code
 ```
 
 ## Connect your Github for source control
+installing git
+```
+  pwsh
+  sudo apt install git
+  git config --global user.name "your_name"
+  git config --global user.email "anthony.apostol@mymail.champlain.edu"
+  git config --list
+```
+
+installing GIT Desktop
+```
+sudo wget https://github.com/shiftkey/desktop/releases/download/release-3.1.1-linux1/GitHubDesktop-linux-3.1.1-linux1.deb
+ls
+sudo dpkg -i GitHubDesktop-linux-3.1.1-linux1.deb
+```
 
 ## Build a module skeleton as described [here](https://drive.google.com/file/d/1kbNHpB3e33u4uKJHXUu23PisHxQAWj9y/view?usp=sharing) (same as ‘module’ video linked at top of doc)
 
