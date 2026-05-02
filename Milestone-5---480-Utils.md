@@ -71,10 +71,95 @@ Signing into GitHub
 
 ## Build a module skeleton as described [here](https://drive.google.com/file/d/1kbNHpB3e33u4uKJHXUu23PisHxQAWj9y/view?usp=sharing) (same as ‘module’ video linked at top of doc)
 
+480-utils/
+    * 480-utils.psm1      
+    * 480drivers.psm1         
+    * 480config.json 
+
+
+run these commands
+```
+    cd modules
+    code $profile
+	$env:PSModulePath = $env:PSModulePath + ":<!--StartFragment--:/home/user3/milestone 5/NET-SEC-SYS-480/modules"
+```
 
 
 ## Create a linked or full clone
+The code being referenced is heavily inspired by [Hasan Hashim](https://github.com/hasanhashim1/NET-SEC-SYS-480/blob/main/Milestone%205%20-%20480.psm1%20-%20S24/lab%20solutions.md) This is purely for review purposes.
+The following code is intended to purely connect to the primary vm. There are some bells and whistles, like a json file that both the file that coutains the 480Connect variable comes from. 
+```
+# this code connects to the vm it's supposed to be communicating with.
+function 480Connect([string] $server){
+    $conn = $global:DefaultVIServer
+    #are we already connected
+    if ($conn){
+        $msg = 'Already Connected to: {0}' -f $conn
 
+        Write-Host -ForegroundColor Green $msg
+    }
+    else{
+        $conn = Connect-VIServer -Server $server
+        #if this fails, let Connect-VIServer handle the encryption
+    }
+}
+
+#480driver - some stuff to interface the user but primarily intended to obtain the 480 configuration via the modules folder
+$conf = Get-480Config -config_path ":/home/anthony"
+480Connect -server $conf.vcenter_server
+
+Write-Host "Please Select your VM"
+Select-VM -folder "BASEVM"
+
+#480json this connects the server to a variable, and gives the vm_folder variable the basevms to work with
+{
+    "vcenter_server" : "vcenter.anthony.local"
+     "vm_folder" : "BASEVM"
+
+}
+
+```
+
+this code converts json objects into powershell objects. ideal for collecting networking information.
+```
+function Get-480Config([string] $config_path){
+    Write-Host "Reading " $config_path
+    $conf = $null
+    if (Test-Path $config_path){
+        $conf = (Get-Content -Raw -Path $config_path | ConvertFrom-Json)
+        $msg = "Using configuration at {0}" -f $config_path
+        Write-Host -ForegroundColor Green $msg
+    }
+    else{
+        Write-Host -ForegroundColor "Green" "No Configurtion"
+    }
+    return $conf
+}
+```
+this code allows the user to select any vm from the current machine they are interfaced in.
+```
+function Select-VM([string] $folder){
+    $selected_vm=$null
+    try{
+        $vms = Get-VM -Location $folder
+        $index =1
+        foreach($vm in $vms){
+            Write-Host [$index] $vm.name
+            $index+=1
+        }
+        $pick_index = Read-Host "Which index number [x] do you wish to pick?"
+        #480-TODO need to deal with an invalid index (consider making this check a function)
+        $selected_vm = $vms[$pick_index -1]
+        Write-Host "You picked " $selected_vm.name
+        #note this is a full on vm object that we can interact with
+        return $selected_vm
+    }
+
+    catch{
+        Write-Host "Invalid Folder: $folder" -ForegroundColor "Red"
+    }
+}
+```
 ## The script will be able to gather other parameters either interactively (Read-Host) or via your configuration file.
 
 ## You should fail gracefully and let the user know if any parameters are in error.
