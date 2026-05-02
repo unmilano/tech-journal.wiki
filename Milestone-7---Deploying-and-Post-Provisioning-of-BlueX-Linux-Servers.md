@@ -181,7 +181,7 @@ linux:
 
   vars:
     public_key: "output from the `cat id_rsa.pub` goes here"
-    ansible_user: hasan
+    ansible_user: anthony
     prefix: 24
     gateway: 10.0.5.2
     name_server: 10.0.5.5
@@ -195,4 +195,77 @@ ansible-playbook -i inventories/linux.yaml --ask-pass rocky-playbook.yml -K
 ```
 
 ## Post Provisioning Ubuntu 1-2 with Ansible
- - same exact thing as rocky
+
+Ubuntu playbook
+```
+- name: Post-provision Ubuntu VMs
+  hosts: all
+  gather_facts: true
+  become: true
+
+  tasks:
+    - name: Add anthony public key
+      authorized_key:
+        user: anthony
+        state: present
+        key: "{{ lookup('file', '~/.ssh/ansible_key.pub') }}"
+
+    - name: Create sudoers drop-in for anthony
+      copy:
+        dest: /etc/sudoers.d/anthony
+        content: "anthony ALL=(ALL) NOPASSWD: ALL\n"
+        mode: '0440'
+        validate: 'visudo -cf %s'
+
+    - name: Set hostname
+      hostname:
+        name: "{{ target_hostname }}"
+
+    - name: Update /etc/hosts with new hostname
+      lineinfile:
+        path: /etc/hosts
+        regexp: '^127\.0\.1\.1'
+        line: "127.0.1.1 {{ target_hostname }}"
+        state: present
+
+    - name: Drop netplan config for ubuntu1
+      copy:
+        src: templates/netplan-ubuntu1.yaml
+        dest: /etc/netplan/00-installer-config.yaml
+        mode: '0600'
+      when: target_hostname == "ubuntu1-anthony"
+
+    - name: Drop netplan config for ubuntu2
+      copy:
+        src: templates/netplan-ubuntu2.yaml
+        dest: /etc/netplan/00-installer-config.yaml
+        mode: '0600'
+      when: target_hostname == "ubuntu2-anthony"
+
+    - name: Apply netplan
+      shell: netplan apply
+      async: 10
+      poll: 0
+
+
+```
+
+Ubuntu Inventory file
+```
+all:
+  vars:
+    ansible_user: anthony
+    ansible_ssh_private_key_file: ~/.ssh/ansible_key
+    ansible_become: true
+    ansible_become_method: sudo
+  hosts:
+    ubuntu1:
+      ansible_host: 10.0.5.80
+      target_hostname: ubuntu1-anthony
+      target_ip: 10.0.5.30
+    ubuntu2:
+      ansible_host: 10.0.5.79
+      target_hostname: ubuntu2-anthony
+      target_ip: 10.0.5.31
+
+```
