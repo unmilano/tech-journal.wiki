@@ -1,7 +1,6 @@
-# Milestone98: Blue.local
+# Milestone 9: Blue.local
 
-### Goal: deploy a full siem environment using 480-utils and ansible.
-
+### Goal: deploy adds services to the BLUE1-LAN server.
 ***
 
 # Prerequisites
