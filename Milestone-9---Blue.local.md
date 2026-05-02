@@ -60,7 +60,7 @@ netsh interface ip set dnsservers "Ethernet0" static $DNSServer primary
     # Execute the script inside the VM
     Invoke-VMScript -VM $VM -ScriptText $ScriptText -GuestUser $Username -GuestPassword $PlainTextPassword -ScriptType Bat
 }
-
+```
 To confirm that this is all set run ```ipconfig /all```
 
 ## ADDS Deployment over Ansible
