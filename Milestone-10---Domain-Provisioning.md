@@ -18,6 +18,12 @@
 
 ## Users and Groups
 
+you can create this data using ai, heres my example:
+https://github.com/unmilano/tech-journal/blob/main/SEC-350/misc/users.csv
+<img width="367" height="757" alt="image" src="https://github.com/user-attachments/assets/80c546d1-7e64-40ee-8003-f365f1f60335" />
+
+Ansible playbook
+
 ## File Services
 
 ## Windows Workstation
