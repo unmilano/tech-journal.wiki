@@ -6,7 +6,7 @@
 
 # Prerequisites
 
-* Complete Lab 5
+* Complete Lab 7
 * Relevant Resources to Remember:
     * [SYS480 Network Assignments](https://docs.google.com/spreadsheets/d/1rl8BrMFa16staXtScZQOiQx9QQJQ-XNm-N5b4oof9lY/edit?gid=0#gid=0)
     * SuperMicro **main** IP: **192.168.3.151**
