@@ -160,6 +160,3 @@ function Select-VM([string] $folder){
     }
 }
 ```
-## The script will be able to gather other parameters either interactively (Read-Host) or via your configuration file.
-
-## You should fail gracefully and let the user know if any parameters are in error.
