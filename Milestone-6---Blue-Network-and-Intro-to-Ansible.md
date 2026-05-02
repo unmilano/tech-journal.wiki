@@ -57,9 +57,53 @@ function Get-IP {
 
 ## blueX-fw and more utility functions
 
+These commands stop and start vms, respectively
+```
 
+function Start-MyVM {
+    param(
+        [string]$VMName
+    )
+    Start-VM -VM (Get-VM -Name $VMName) | Out-Null
+    Write-Host "Started VM: $VMName"
+}
+
+function Stop-MyVM {
+    param(
+        [string]$VMName
+    )
+    Stop-VM -VM (Get-VM -Name $VMName) -Confirm:$false | Out-Null
+    Write-Host "Stopped VM: $VMName"
+}
+
+```
+
+This code sets the network of different interfaces of a VM
+```
+function Set-Network {
+    param(
+        [string]$VMName,
+        [string]$AdapterName,
+        [string]$NewNetworkName
+    )
+
+    $adapter = Get-NetworkAdapter -VM (Get-VM -Name $VMName) | Where-Object { $_.Name -eq $AdapterName }
+    
+    if ($adapter) {
+        Set-NetworkAdapter -NetworkAdapter $adapter -NetworkName $NewNetworkName -Confirm:$false
+        Write-Host "Changed $AdapterName on $VMName to $NewNetworkName."
+    }
+    else {
+        Write-Host "Error: Adapter $AdapterName not found on $VMName."
+    }
+}
+```
 
 
 ## Ansible Ping
+using the demo as an example. 
+this has the important code on it. It is a test to see if it can ping the declared host while also attempting to ssh to it. When it fails the password was purposely not typed in, and when it succeeds, it is just the password going through.
+The vyos configuration is interesting, everything after the ip is just a hostsvariable; simply attached to that particular host.
 
-
+```ansible vyos -m ping -i inventories/fw-blue1-vars.txt --user vyos --ask-pass```
+<img width="1557" height="615" alt="image" src="https://github.com/user-attachments/assets/c71cdc70-df21-49f1-ad10-633b620d0dc0" />
