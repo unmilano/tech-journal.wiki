@@ -28,6 +28,7 @@ This function:
 5. Use netsh to set the ip address and dns server
 6. Deploy the config script to the vm
 
+```
 function Set-IP {
     # Asking the user for the VM name
     $VMName = Read-Host "Enter the name of the VM"
