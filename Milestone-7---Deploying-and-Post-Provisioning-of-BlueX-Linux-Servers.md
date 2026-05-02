@@ -93,7 +93,7 @@ rocky playbook
 * add a public key for the deployer user
 * create a sudoers drop-in file for no password elevation to root by deployer
 * change the hostname
-* change the dhcp ip address to static (10.0.5.10,11,12)
+* static ip addresses
 ```
 # This is for Milestone 7.3
 - name: rocky config
